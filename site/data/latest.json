@@ -1,168 +1,173 @@
 {
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T05:37:58Z",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T05:43:52Z",
   "mode": "written",
-  "topline": "Spain's parties close the campaign before Sunday's snap election, Zelensky tells Meloni the Libya strike on Russian ships was not coordinated with Europe, and Trump says he urged Putin to pull back from Europe as a US troop review slips.",
+  "topline": "Spain votes in a snap general election that could hand the right a majority, EU leaders regroup after a budget summit that broke up without a deal, and more than 1,100 migrants reach Crete and Gavdos from Libya in two days.",
   "stories": [
     {
       "topic": "Elections · Spain",
-      "title": "Spain's parties close the campaign ahead of Sunday's snap general election",
-      "summary": "Campaigning for Spain's 29 November general election, called after Pedro Sánchez dissolved parliament on 5 October, ended on Friday night with rival closing rallies. Sánchez filled Madrid's Caja Mágica, with more than 13,000 people according to elDiario.es, and urged left-wing voters to turn out. PP leader Alberto Núñez Feijóo closed in Seville alongside Andalusian president Juanma Moreno, telling 2023 Socialist voters they need not stop being left-wing to lend him their vote; the PP put the crowd at about 9,000. Vox's Santiago Abascal drew about 14,000 at Valencia's bullring by the party's count and repeated warnings about possible voting 'tricks'. Most polls favour the PP, which would need Vox to govern, though the PSOE has narrowed the gap in recent weeks.",
-      "why": "A PP-Vox government would put a hard-right party in government in the EU's fourth-largest economy for the first time, shifting the balance in the Council on migration, climate and the budget.",
+      "title": "Spain votes in a snap general election with PP and Vox favoured to win a majority",
+      "summary": "Spaniards vote today for all 350 seats in the Congress and 209 of the Senate's seats, in an election Pedro Sánchez called early in October amid a housing crisis. The last polls before the legal blackout gave Alberto Núñez Feijóo's Popular Party the most votes and showed PP and Vox together clearing the 176-seat majority, with projections roughly between 182 and 197 seats. Sánchez closed his campaign urging supporters to turn out, while Feijóo appealed to voters across the spectrum on honesty and management and has said he would step down if he fails to form a government. Housing tops voters' concerns, ahead of the economy; corruption cases and an October rail crash near Toledo also shaped the campaign.",
+      "why": "A PP-Vox government would end Europe's last large left-led national government and could put a far-right party in a major EU government, shifting Spain's line in Brussels on migration, climate and the budget.",
       "left": {
-        "angle": "Left-leaning coverage leads with turnout on the left and talk of a late 'remontada', contrasting packed Socialist rallies with empty seats at PP events. It frames the vote as a choice between progress and regression under a PP-Vox coalition and highlights right-wing gaffes and Vox's pledge of deep public-spending cuts.",
+        "angle": "Left-leaning coverage frames the day as a choice between a late left-wing comeback and Spain joining a wider right-wing wave in Europe. It stresses the fragmentation of the left, Sánchez's personal popularity and the risk of Vox entering government, with some outlets drawing explicit comparisons to Francoism. It reports the right's poll lead plainly but gives less space to the government's record on corruption.",
         "outlets": [
           {
             "name": "elDiario.es",
             "lean": "Left",
-            "url": "https://www.eldiario.es/politica/izquierda-cierra-campana-ilusionada-remontada-pp-vox-seguros-gobernar-pese-patinazos_1_13698983.html",
-            "note": "Left closes buoyed by hopes of a comeback while PP and Vox stay confident despite slip-ups."
+            "url": "https://www.eldiario.es/politica/espana-elige-remontada-izquierda-unirse-ola-derechista_1_13700615.html",
+            "note": "Election-eve piece casting the vote as comeback versus 'la ola derechista' (the right-wing wave)."
           },
           {
-            "name": "elDiario.es",
-            "lean": "Left",
-            "url": "https://www.eldiario.es/politica/sanchez-abarrota-caja-magica-madrid-campana-psoe-volver_1_13700400.html",
-            "note": "Stresses crowd size at Sánchez's Madrid rally and his call for mobilisation."
-          }
-        ]
-      },
-      "right": {
-        "angle": "Right-leaning coverage leads with Feijóo's promise to 'not only win but govern' and his outreach to disaffected Socialist voters, casting the election as a vote for change and clean government. It gives little space to polls narrowing and relies on party crowd estimates.",
-        "outlets": [
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record",
+            "note": "Treats the vote as a referendum on Sánchez, setting his growth story against opposition charges of corruption."
+          },
           {
-            "name": "El Independiente",
-            "lean": "Centre-right",
-            "url": "https://www.elindependiente.com/espana/2026/11/27/feijoo-cierra-campana-en-sevilla-esta-vez-si-vamos-a-conseguirlo-no-solo-ganar-sino-gobernar/",
-            "note": "Frames the Seville close around Feijóo's 'this time we will do it' and his appeal for an honest option."
-          }
-        ]
-      },
-      "differ": "The left tells a story of late mobilisation against a hard-right coalition; the right tells one of an overdue change of government, with the polls on its side.",
-      "sources": [
-        {
-          "name": "Infobae",
-          "url": "https://www.infobae.com/espana/2026/11/27/feijoo-cierra-la-campana-electoral-con-un-bano-de-masas-en-sevilla-y-se-lanza-a-por-los-socialistas-descontentos-no-os-pido-que-dejeis-de-ser-de-izquierdas-vosotros-no-votasteis-esto/"
-        },
-        {
-          "name": "Telecinco / Europa Press",
-          "url": "https://www.telecinco.es/noticias/espana/20261127/santiago-abascal-reconoce-cumplido-mision-sanchez-va-mitin-cierra-campana-valencia_18_020839510.html"
-        }
-      ]
-    },
-    {
-      "topic": "Ukraine · Italy · Mediterranean",
-      "title": "Zelensky tells Meloni the Libya strike on Russian ships was not coordinated with European partners",
-      "summary": "Ukrainian naval drones struck the Russian corvette Merkury at Benghazi's naval base on 22 November and also hit a cargo ship, MV Angara; eastern Libyan authorities say two Libyan soldiers later died of their wounds. In a BBC interview this week Zelensky called the warship a legitimate target and said Ukraine does not strike without coordinating with partners, which Italy's foreign minister Antonio Tajani flatly denied on Friday, after Rome had summoned Ukraine's military attaché. Later on Friday Zelensky told Giorgia Meloni by phone that the operation had not been coordinated with Europeans and pledged closer information-sharing with Rome. Meloni said the strike violated Libyan sovereignty and risked spreading the war to the Mediterranean, while France's foreign minister defended it as legitimate; Matteo Salvini will chair a maritime security meeting on 1 December.",
-      "why": "The episode exposes differences among EU governments over how far Ukraine's war against Russian assets can extend, and brings the conflict to the doorstep of Italy's interests in Libya.",
-      "left": {
-        "angle": "Centre-left and lean-left coverage stresses the consequences for Libya, including the soldiers' deaths, Libyan calls for a UN investigation and possible legal action, and asks whether the war is spreading geographically. Italian centre-left reporting highlights that Rome was kept in the dark while noting Italy still stands with Kyiv.",
-        "outlets": [
-          {
-            "name": "Domani",
+            "name": "Ara",
             "lean": "Centre-left",
-            "url": "https://www.editorialedomani.it/politica/mondo/militari-libici-morti-attacco-ucraina-nave-russia-zelensky-hegseth-patriot-notizie-oggi-25-novembre-hbv50jzk",
-            "note": "Leads with Tajani's line: with Kyiv, but no new flashpoints; reports Libyan deaths."
-          },
-          {
-            "name": "Al Jazeera",
-            "lean": "Lean left",
-            "url": "https://www.aljazeera.com/news/2026/11/23/russian-ships-hit-by-drones-off-libya-coast-what-do-we-know",
-            "note": "Earlier explainer (23 Nov) giving space to Libyan, Russian and UN reactions."
+            "url": "https://es.ara.cat/politica/final-sanchismo-retorno-franquismo_129_5910619.html",
+            "note": "Earlier analysis (14 Nov) warning that the end of Sánchez's era could bring the far right into government."
           }
         ]
       },
       "right": {
-        "angle": "Right-leaning Italian coverage frames it as Zelensky contradicting the Italian government and puts Italian national interest first, giving prominence to Tajani's denial and to Salvini's warning that arming Kyiv should not mean sinking ships near Italy.",
+        "angle": "Right-leaning coverage frames the election as an overdue change of government needed to clean up institutions after corruption cases and political appointments. It stresses Sánchez's mishandling of crises such as the October rail crash and argues that alternation in power is necessary. Fresh election-day pieces from major right-leaning outlets were not found in searches; the linked Vozpópuli items are earlier campaign coverage.",
         "outlets": [
           {
-            "name": "Il Tempo",
+            "name": "Vozpópuli",
             "lean": "Right",
-            "url": "https://www.iltempo.it/news/esteri/libia-zelensky-difende-lattacco-alle-navi-russe-tajani-lo-smentisce-nessun-coordinamento/",
-            "note": "Casts it as a Rome-Kyiv clash: Zelensky defends the raid, Tajani says there was no coordination."
+            "url": "https://www.vozpopuli.com/opinion/el-29-n-decide-el-futuro-de-espana.html",
+            "note": "Earlier opinion (21 Oct) arguing a change of government is 'necesaria' to fix institutions."
           },
           {
-            "name": "Il Giornale",
+            "name": "Vozpópuli",
             "lean": "Right",
-            "url": "https://www.ilgiornale.it/diretta/guerra/ucraina-tajani-dopo-il-raid-a-bengasi-evitare-una-guerra-nel-mediterraneo-zelensky-operazione-esemplare/",
-            "note": "Earlier live blog (23 Nov) on Italian alarm, Salvini's criticism and Russia's reaction."
+            "url": "https://www.vozpopuli.com/espana/politica/el-accidente-de-toledo-desbarata-la-estrategia-electoral-de-sanchez-y-deja-al-gobierno-sin-margen-para-remontar-el-29-n.html",
+            "note": "Earlier analysis (29 Oct) saying the Toledo rail crash wrecked the Socialists' campaign plan."
           }
         ]
       },
-      "differ": "The left focuses on Libyan sovereignty and the risk of a wider war; the right focuses on Italy being misled by Kyiv and on defending Italian interests.",
+      "differ": "The left asks whether Spain will let the far right into power; the right asks whether Spain will finally remove a government it sees as compromised.",
       "sources": [
         {
-          "name": "Kyiv Post",
-          "url": "https://www.kyivpost.com/post/91459"
+          "name": "Bloomberg (via Spokesman-Review)",
+          "url": "https://www.spokesman.com/stories/2026/nov/27/sanchez-seeks-unlikely-win-with-plea-for-spaniards/"
         },
         {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/zelensky-says-ukraine-aligns-naval-strikes-with-partners-italy-denies-coordination-over-libya-attack/"
+          "name": "The Insider",
+          "url": "https://theins.press/en/politics/300112"
         },
         {
-          "name": "Adnkronos",
-          "url": "https://www.adnkronos.com/internazionale/esteri/libia-attacco-ucraina-nave-zelensky-caso-oggi_3hmf9PsGBcsdZ1R2wx0LaP"
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/11/27/spain-general-election-is-vox-set-to-be-the-kingmaker-and-how-crucial-is-the-housing-issue"
+        },
+        {
+          "name": "Chatham House",
+          "url": "https://www.chathamhouse.org/2026/11/spains-election-could-see-europes-far-right-firewall-begin-fall-apart"
         }
       ]
     },
     {
-      "topic": "Security · US-Russia-Europe",
-      "title": "Trump says he urged Putin to 'pull back' aggression in Europe as US troop posture review slips",
-      "summary": "Donald Trump said on Truth Social on 26 November that he had pressed Vladimir Putin, during their meeting in China, to pull back military aggression against territories throughout Europe, calling the war a 'bloodbath' and a deal a strong possibility; he did not name specific countries. The statement followed his Mar-a-Lago meeting with NATO chief Mark Rutte, after which both urged against widening the war. US officials told allies the Pentagon's review of the roughly 80,000-strong US force presence in Europe will miss its provisional 1 December deadline and next week's NATO foreign ministers' meeting, RFE/RL reported. Zelensky warned of a new Russian mass strike and called Trump's description of Putin as a friend 'strange'.",
-      "why": "European capitals are watching whether Washington's tone toward Moscow and its troop decisions will strengthen or thin deterrence on NATO's eastern flank, days after Russian missiles came down in Poland.",
+      "topic": "EU budget · MFF 2028–2034",
+      "title": "EU leaders regroup after budget summit breaks up without a deal",
+      "summary": "A special Brussels summit on the EU's 2028–2034 budget ended after about 14 hours with no agreement, and a planned second day was cancelled. Council President António Costa's draft of about €1.78 trillion, roughly €204 billion below the Commission's proposal, was rejected from both sides: seven 'frugal' net payers led by Germany want deeper cuts, while 17 'friends of cohesion' oppose any further reductions. Friedrich Merz said cuts would go beyond €204 billion, and Emmanuel Macron called the reductions a strategic mistake and said 31 December is the absolute limit for a deal. A proposed €45 billion loan to cover Ukraine's 2027 deficit also stalled, with Slovakia, Hungary and Czechia holding out; leaders meet again on 17–18 December.",
+      "why": "The seven-year budget sets how much the EU can spend on defence, competitiveness, farming and Ukraine, and delays push talks into 2027 elections in France, Italy and Poland.",
       "left": {
-        "angle": "Lean-left coverage pairs Trump's words with Zelensky's warning of an imminent Russian strike and centres on battlefield escalation and the EU's struggle to agree new Ukraine funding, treating the statement as a hopeful but uncertain signal.",
+        "angle": "No mainstream centre-left take on the summit's outcome turned up in searches. The one left-wing piece found, from the Trotskyist World Socialist Web Site, reads the row as rivalry between European powers and a sign of the EU's turn towards militarisation, and argues workers should back neither the EU nor its right-wing opponents.",
         "outlets": [
           {
-            "name": "Al Jazeera",
-            "lean": "Lean left",
-            "url": "https://www.aljazeera.com/news/2026/11/27/zelenskyy-warns-of-major-russian-attack-as-trump-urges-putin-to-pull-back",
-            "note": "Leads with Zelensky's mass-strike warning alongside Trump's call."
+            "name": "World Socialist Web Site",
+            "lean": "Far left",
+            "url": "https://www.wsws.org/de/articles/2026/11/27/tqie-n27.html",
+            "note": "Polemic tying the failed summit to great-power rivalry and rearmament."
           }
         ]
       },
       "right": {
-        "angle": "Right-leaning US coverage presents Trump's Putin outreach as deliberate deal-making strategy, highlighting Rutte's praise and the envoys' diplomacy, and leaves aside the troop review and European unease.",
+        "angle": "Right-leaning coverage leads with the disarray: the frugals' boycott of Costa's small-group format, doubts about a year-end deal and Ukraine funding pushed to December. It is critical of the process and Costa's handling, and highlights plans for new EU-wide taxes and Marine Le Pen's pledge to cut France's contribution.",
         "outlets": [
           {
-            "name": "Townhall",
+            "name": "Brussels Signal",
             "lean": "Right",
-            "url": "https://townhall.com/news/cameron-arcand/2026/11/26/trump-drops-major-details-on-his-latest-conversation-with-putin-n2687111",
-            "note": "Frames the post as Trump revealing tough talk with Putin, endorsed by Rutte."
+            "url": "https://brusselssignal.eu/2026/11/eu-budget-summit-ends-in-disarray-as-frugals-boycott-costas-breakout-talks/",
+            "note": "Stresses the frugals' walkout and a diplomat saying there was no real movement on substance."
           }
         ]
       },
-      "differ": "The left reads the statement against continuing Russian attacks and shaky aid; the right reads it as evidence Trump's negotiating approach is working.",
+      "differ": "Right-leaning coverage treats the collapse as a failure of Costa's process and Brussels' spending ambitions; the left-wing reading available treats it as a symptom of the EU's militarised turn.",
       "sources": [
         {
-          "name": "RFE/RL",
-          "url": "https://www.rferl.org/a/trump-putin-europe-ukraine-russia-aggression/33906739.html"
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/11/28/what-now-for-the-eu-budget-after-a-chaotic-inconclusive-summit"
         },
         {
-          "name": "AFP via TheJournal.ie",
-          "url": "https://www.thejournal.ie/trump-putin-military-aggression-7239672-Nov2026/"
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/11/27/a-lot-of-political-theatre-eu-summit-ends-in-disarray-as-leaders-cling-to-red-lines"
         },
         {
-          "name": "AP via CP24",
-          "url": "https://www.cp24.com/news/world/2026/11/27/zelenskyy-urges-the-us-to-pressure-putin-calling-trumps-my-friend-remark-strange/"
+          "name": "The Parliament Magazine",
+          "url": "https://theparliamentmagazine.eu/news/article/red-lines-and-no-concessions-eu-budget-summit-ends-in-walkout"
+        },
+        {
+          "name": "bne IntelliNews (via Yahoo)",
+          "url": "https://www.yahoo.com/news/politics/articles/eu-summit-breaks-without-budget-103628690.html"
+        }
+      ]
+    },
+    {
+      "topic": "Migration · Greece · Libya route",
+      "title": "More than 1,100 migrants reach Crete and Gavdos in two days; two found dead",
+      "summary": "More than 1,100 people arriving in boats from North Africa reached the Greek islands of Crete and Gavdos over two days, according to coast guard figures reported by AP. The bodies of two people were recovered on a rocky stretch of Gavdos on Saturday, and four survivors were taken to hospital on Crete. The eastern Libya-to-Crete route has become Greece's main migration pressure point this year, even as arrivals in the eastern Aegean have fallen. The IOM counts more than 2,100 dead or missing in the Mediterranean so far in 2026.",
+      "why": "The surge tests Greece's hard-line asylum measures and EU plans for external 'return hubs', including one in Rwanda that Greece is planning with Austria, Denmark, Germany and the Netherlands.",
+      "left": {
+        "angle": "Left-leaning coverage leads with the deaths and the human toll of the crossing, placing the arrivals within the wider Mediterranean death count and the opening of a southern route. It reports causes cautiously and gives little space to the government's deterrence arguments.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours",
+            "note": "Leads with the two deaths and IOM figures on Mediterranean fatalities."
+          }
+        ]
+      },
+      "right": {
+        "angle": "No right-leaning coverage of this weekend's arrivals turned up in searches. Earlier right-leaning coverage of the Libya-Crete route, linked here and labelled as earlier, framed it as a looming wave and amplified a Greek minister's warning that hundreds of thousands of people were waiting in Libya.",
+        "outlets": [
+          {
+            "name": "GB News",
+            "lean": "Right",
+            "url": "https://www.gbnews.com/news/world/migrant-crisis-immigrants-north-africa-europe-greece",
+            "note": "Earlier (May 2026): crisis framing around a claim of half a million people massing in North Africa."
+          },
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/05/greece-warns-of-550000-migrants-massing-in-libya-ahead-of-potential-mediterranean-crossings/",
+            "note": "Earlier (May 2026): Greece's warning of 550,000 people in Libya ready to cross."
+          }
+        ]
+      },
+      "differ": "Left-leaning coverage centres the people dying at sea; right-leaning coverage of the route centres the scale of the flows and border control.",
+      "sources": [
+        {
+          "name": "AP (via ABC News)",
+          "url": "https://abcnews.com/International/wireStory/1100-migrants-reach-greek-islands-crete-gavdos-2-138499138"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/11/28/two-migrants-die-as-more-than-1100-reach-greek-islands-in-two-days"
+        },
+        {
+          "name": "To Vima",
+          "url": "https://www.tovima.com/politics/minister-crete-emerges-as-main-migration-pressure-point/"
         }
       ]
     }
   ],
   "oneSided": {
     "left": [],
-    "right": [
-      {
-        "title": "Canarias busca auxilio en Bruselas ante la llegada de ilegales a El Hierro y el desprecio de Sánchez",
-        "outlet": "Vozpópuli",
-        "lean": "Right",
-        "url": "https://www.vozpopuli.com/espana/canarias/canarias-busca-auxilio-en-bruselas-ante-la-llegada-de-ilegales-a-el-hierro-y-el-desprecio-de-sanchez.html"
-      },
-      {
-        "title": "European Right pushes Brussels to get tough on China",
-        "outlet": "Brussels Signal",
-        "lean": "Right",
-        "url": "https://brusselssignal.eu/2026/11/european-right-pushes-brussels-to-get-tough-on-china/"
-      }
-    ]
+    "right": []
   }
 }
