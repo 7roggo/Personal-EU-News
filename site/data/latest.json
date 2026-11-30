@@ -1,173 +1,164 @@
 {
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T05:43:52Z",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T05:44:10Z",
   "mode": "written",
-  "topline": "Spain votes in a snap general election that could hand the right a majority, EU leaders regroup after a budget summit that broke up without a deal, and more than 1,100 migrants reach Crete and Gavdos from Libya in two days.",
+  "topline": "Spain's right-wing bloc wins a majority and ends Sánchez's eight years in power; Albania's anti-Rama protests turn violent again; Georgians mark two years of pro-EU protest as a court weighs banning opposition parties.",
   "stories": [
     {
-      "topic": "Elections · Spain",
-      "title": "Spain votes in a snap general election with PP and Vox favoured to win a majority",
-      "summary": "Spaniards vote today for all 350 seats in the Congress and 209 of the Senate's seats, in an election Pedro Sánchez called early in October amid a housing crisis. The last polls before the legal blackout gave Alberto Núñez Feijóo's Popular Party the most votes and showed PP and Vox together clearing the 176-seat majority, with projections roughly between 182 and 197 seats. Sánchez closed his campaign urging supporters to turn out, while Feijóo appealed to voters across the spectrum on honesty and management and has said he would step down if he fails to form a government. Housing tops voters' concerns, ahead of the economy; corruption cases and an October rail crash near Toledo also shaped the campaign.",
-      "why": "A PP-Vox government would end Europe's last large left-led national government and could put a far-right party in a major EU government, shifting Spain's line in Brussels on migration, climate and the budget.",
+      "topic": "Member states · Spain election",
+      "title": "PP and Vox win a combined majority in Spain, ending Sánchez's eight years in office",
+      "summary": "Alberto Núñez Feijóo's People's Party (PP) came first in Sunday's snap general election with about 134 seats, and together with Vox (around 52 seats, up from 33) and its Navarrese ally UPN it holds roughly 186 of 350 seats, comfortably above the 176 needed for a majority. The Socialists (PSOE) held second place on about 115 seats and roughly 29% of the vote, while the left-wing Frente Amplio fell to around 10 seats and Podemos was shut out. Turnout of almost 79% was the highest since 1982. Pedro Sánchez conceded and phoned Feijóo to congratulate him, while Vox leader Santiago Abascal declared 'mission accomplished'. The new parliament convenes on 23 December, and it remains open whether Vox enters a coalition or backs a PP minority government from outside.",
+      "why": "A PP-led government reliant on Vox would move a large member state rightward and shift the balance in the European Council on migration, climate and budget files. It would also put a hard-right party in a national government of a big EU country for the first time since Franco.",
       "left": {
-        "angle": "Left-leaning coverage frames the day as a choice between a late left-wing comeback and Spain joining a wider right-wing wave in Europe. It stresses the fragmentation of the left, Sánchez's personal popularity and the risk of Vox entering government, with some outlets drawing explicit comparisons to Francoism. It reports the right's poll lead plainly but gives less space to the government's record on corruption.",
+        "angle": "Left-leaning coverage leads with the far right coming within reach of power, presenting the result as the normalisation of Vox and the end of cordons sanitaires in Europe. It stresses Vox's positions on immigration, gender violence and spending cuts, while noting that PSOE held a solid floor of support and that the collapse came mainly in the parties to its left.",
         "outlets": [
           {
             "name": "elDiario.es",
             "lean": "Left",
-            "url": "https://www.eldiario.es/politica/espana-elige-remontada-izquierda-unirse-ola-derechista_1_13700615.html",
-            "note": "Election-eve piece casting the vote as comeback versus 'la ola derechista' (the right-wing wave)."
+            "url": "https://www.eldiario.es/politica/espana-gira-derecha-acaba-ciclo-politico-sanchez_129_13702987.html",
+            "note": "Calls the result a clear rightward turn but says PSOE's floor rules out talk of a rout."
           },
           {
-            "name": "Al Jazeera",
-            "lean": "Lean left",
-            "url": "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record",
-            "note": "Treats the vote as a referendum on Sánchez, setting his growth story against opposition charges of corruption."
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/politica/abascal-crece-52-escanos-sera-clave-gobernar-pp_1_13703203.html",
+            "note": "Puts Vox's kingmaker role up front and details its xenophobic and anti-feminist campaign planks."
           },
           {
-            "name": "Ara",
+            "name": "EUobserver",
             "lean": "Centre-left",
-            "url": "https://es.ara.cat/politica/final-sanchismo-retorno-franquismo_129_5910619.html",
-            "note": "Earlier analysis (14 Nov) warning that the end of Sánchez's era could bring the far right into government."
-          }
-        ]
-      },
-      "right": {
-        "angle": "Right-leaning coverage frames the election as an overdue change of government needed to clean up institutions after corruption cases and political appointments. It stresses Sánchez's mishandling of crises such as the October rail crash and argues that alternation in power is necessary. Fresh election-day pieces from major right-leaning outlets were not found in searches; the linked Vozpópuli items are earlier campaign coverage.",
-        "outlets": [
-          {
-            "name": "Vozpópuli",
-            "lean": "Right",
-            "url": "https://www.vozpopuli.com/opinion/el-29-n-decide-el-futuro-de-espana.html",
-            "note": "Earlier opinion (21 Oct) arguing a change of government is 'necesaria' to fix institutions."
+            "url": "https://euobserver.com/252360/feijoos-pp-victory-comes-at-the-high-price-of-normalising-spains-far-right/",
+            "note": "Editorial view that Vox is the real winner and the PP's victory carries a high democratic price."
           },
           {
-            "name": "Vozpópuli",
-            "lean": "Right",
-            "url": "https://www.vozpopuli.com/espana/politica/el-accidente-de-toledo-desbarata-la-estrategia-electoral-de-sanchez-y-deja-al-gobierno-sin-margen-para-remontar-el-29-n.html",
-            "note": "Earlier analysis (29 Oct) saying the Toledo rail crash wrecked the Socialists' campaign plan."
-          }
-        ]
-      },
-      "differ": "The left asks whether Spain will let the far right into power; the right asks whether Spain will finally remove a government it sees as compromised.",
-      "sources": [
-        {
-          "name": "Bloomberg (via Spokesman-Review)",
-          "url": "https://www.spokesman.com/stories/2026/nov/27/sanchez-seeks-unlikely-win-with-plea-for-spaniards/"
-        },
-        {
-          "name": "The Insider",
-          "url": "https://theins.press/en/politics/300112"
-        },
-        {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/11/27/spain-general-election-is-vox-set-to-be-the-kingmaker-and-how-crucial-is-the-housing-issue"
-        },
-        {
-          "name": "Chatham House",
-          "url": "https://www.chathamhouse.org/2026/11/spains-election-could-see-europes-far-right-firewall-begin-fall-apart"
-        }
-      ]
-    },
-    {
-      "topic": "EU budget · MFF 2028–2034",
-      "title": "EU leaders regroup after budget summit breaks up without a deal",
-      "summary": "A special Brussels summit on the EU's 2028–2034 budget ended after about 14 hours with no agreement, and a planned second day was cancelled. Council President António Costa's draft of about €1.78 trillion, roughly €204 billion below the Commission's proposal, was rejected from both sides: seven 'frugal' net payers led by Germany want deeper cuts, while 17 'friends of cohesion' oppose any further reductions. Friedrich Merz said cuts would go beyond €204 billion, and Emmanuel Macron called the reductions a strategic mistake and said 31 December is the absolute limit for a deal. A proposed €45 billion loan to cover Ukraine's 2027 deficit also stalled, with Slovakia, Hungary and Czechia holding out; leaders meet again on 17–18 December.",
-      "why": "The seven-year budget sets how much the EU can spend on defence, competitiveness, farming and Ukraine, and delays push talks into 2027 elections in France, Italy and Poland.",
-      "left": {
-        "angle": "No mainstream centre-left take on the summit's outcome turned up in searches. The one left-wing piece found, from the Trotskyist World Socialist Web Site, reads the row as rivalry between European powers and a sign of the EU's turn towards militarisation, and argues workers should back neither the EU nor its right-wing opponents.",
-        "outlets": [
-          {
-            "name": "World Socialist Web Site",
-            "lean": "Far left",
-            "url": "https://www.wsws.org/de/articles/2026/11/27/tqie-n27.html",
-            "note": "Polemic tying the failed summit to great-power rivalry and rearmament."
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power",
+            "note": "Places the result in a Europe-wide trend of far-right normalisation and asks what it means for Israel and NATO policy."
           }
         ]
       },
       "right": {
-        "angle": "Right-leaning coverage leads with the disarray: the frugals' boycott of Costa's small-group format, doubts about a year-end deal and Ukraine funding pushed to December. It is critical of the process and Costa's handling, and highlights plans for new EU-wide taxes and Marine Le Pen's pledge to cut France's contribution.",
+        "angle": "No post-result analysis from the main right-leaning outlets on our list turned up in searches by publication time. Their pre-vote coverage, linked here and dated before the election, framed the vote as a normal democratic correction after the Sánchez years and as part of a rightward rebalancing of the European Council, and presented Vox as a party driven by immigration, housing and youth-jobs grievances rather than extremism.",
         "outlets": [
           {
             "name": "Brussels Signal",
             "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/11/eu-budget-summit-ends-in-disarray-as-frugals-boycott-costas-breakout-talks/",
-            "note": "Stresses the frugals' walkout and a diplomat saying there was no real movement on substance."
+            "url": "https://brusselssignal.eu/2026/11/spain-votes-europe-rebalances/",
+            "note": "Earlier (27 Nov) opinion: Spain's vote as a step in shifting the Council's balance rightward."
+          },
+          {
+            "name": "The Spectator",
+            "lean": "Right",
+            "url": "https://spectator.com/article/why-is-vox-doing-so-well-in-spain/",
+            "note": "Earlier (22 Nov) explainer arguing the 'fascist' label is no substitute for engaging Vox's policies."
           }
         ]
       },
-      "differ": "Right-leaning coverage treats the collapse as a failure of Costa's process and Brussels' spending ambitions; the left-wing reading available treats it as a symptom of the EU's militarised turn.",
+      "differ": "Left-leaning outlets treat Vox's rise as the headline and a democratic warning; right-leaning outlets frame the vote as ordinary alternation and a welcome rebalancing in Brussels.",
       "sources": [
         {
           "name": "Euronews",
-          "url": "https://www.euronews.com/2026/11/28/what-now-for-the-eu-budget-after-a-chaotic-inconclusive-summit"
+          "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
         },
         {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/11/27/a-lot-of-political-theatre-eu-summit-ends-in-disarray-as-leaders-cling-to-red-lines"
+          "name": "The Tribune (ANI)",
+          "url": "https://www.tribuneindia.com/news/usa-news/trump-calls-sanchezs-election-defeat-great-news-as-world-leaders-hail-spains-right-wing-victory"
         },
         {
-          "name": "The Parliament Magazine",
-          "url": "https://theparliamentmagazine.eu/news/article/red-lines-and-no-concessions-eu-budget-summit-ends-in-walkout"
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-29/spanish-conservatives-win-and-look-to-govern-with-far-right-vox"
         },
         {
-          "name": "bne IntelliNews (via Yahoo)",
-          "url": "https://www.yahoo.com/news/politics/articles/eu-summit-breaks-without-budget-103628690.html"
+          "name": "France 24",
+          "url": "https://www.france24.com/fr/europe/20261130-elections-legislatives-espagne-pp-alberto-nunez-feijoo-obtient-majorite-absolue-vox-sanchez-pedro-psoe-abascal"
         }
       ]
     },
     {
-      "topic": "Migration · Greece · Libya route",
-      "title": "More than 1,100 migrants reach Crete and Gavdos in two days; two found dead",
-      "summary": "More than 1,100 people arriving in boats from North Africa reached the Greek islands of Crete and Gavdos over two days, according to coast guard figures reported by AP. The bodies of two people were recovered on a rocky stretch of Gavdos on Saturday, and four survivors were taken to hospital on Crete. The eastern Libya-to-Crete route has become Greece's main migration pressure point this year, even as arrivals in the eastern Aegean have fallen. The IOM counts more than 2,100 dead or missing in the Mediterranean so far in 2026.",
-      "why": "The surge tests Greece's hard-line asylum measures and EU plans for external 'return hubs', including one in Rwanda that Greece is planning with Austria, Denmark, Germany and the Netherlands.",
+      "topic": "Enlargement · Albania",
+      "title": "Albania's anti-government protests turn violent again as crowds demand Rama's resignation",
+      "summary": "Thousands rallied in Tirana on Saturday, Albania's Independence Day, and again on Sunday to demand Prime Minister Edi Rama's resignation. Police used tear gas and water cannon against protesters throwing stones and petrol bombs; masked groups smashed windows at ministries and the central bank, and part of the environment ministry was set alight. The Health Ministry said 61 people, including police, protesters, journalists and bystanders, had been treated, with five still in hospital. The movement began in May against a luxury resort project on a protected coastal site linked to a Kushner-founded investment firm and widened through student protests in the autumn. The EU called for an investigation into excessive force and urged all sides to de-escalate.",
+      "why": "Albania is one of the front-runners for EU membership and has begun closing negotiating chapters, so sustained unrest and policing concerns feed directly into Brussels' rule-of-law assessment of its bid.",
       "left": {
-        "angle": "Left-leaning coverage leads with the deaths and the human toll of the crossing, placing the arrivals within the wider Mediterranean death count and the opening of a southern route. It reports causes cautiously and gives little space to the government's deterrence arguments.",
+        "angle": "Left-leaning coverage leads with the clashes but gives space to protesters' grievances: corruption, low pensions, emigration and a sense that the elite is selling off the coast. It notes the government's new limits on gatherings near public buildings and the EU's call for a probe into police conduct.",
         "outlets": [
           {
             "name": "Al Jazeera",
             "lean": "Lean left",
-            "url": "https://aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours",
-            "note": "Leads with the two deaths and IOM figures on Mediterranean fatalities."
+            "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government",
+            "note": "Centres the violence and the EU's call to investigate excessive force; little from the government side."
           }
         ]
       },
       "right": {
-        "angle": "No right-leaning coverage of this weekend's arrivals turned up in searches. Earlier right-leaning coverage of the Libya-Crete route, linked here and labelled as earlier, framed it as a looming wave and amplified a Greek minister's warning that hundreds of thousands of people were waiting in Libya.",
+        "angle": "No right-leaning coverage of this weekend's clashes turned up in searches. Earlier right-leaning coverage, linked here and labelled as earlier, largely relayed Rama's argument that the unrest threatens Albania's EU path and blamed outside interference and online disinformation.",
         "outlets": [
-          {
-            "name": "GB News",
-            "lean": "Right",
-            "url": "https://www.gbnews.com/news/world/migrant-crisis-immigrants-north-africa-europe-greece",
-            "note": "Earlier (May 2026): crisis framing around a claim of half a million people massing in North Africa."
-          },
           {
             "name": "Brussels Signal",
             "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/05/greece-warns-of-550000-migrants-massing-in-libya-ahead-of-potential-mediterranean-crossings/",
-            "note": "Earlier (May 2026): Greece's warning of 550,000 people in Libya ready to cross."
+            "url": "https://brusselssignal.eu/2026/10/albanian-government-refuses-to-resign-and-says-eu-accession-depends-on-it/",
+            "note": "Earlier (19 Oct): Rama refuses to resign and ties stability to the accession process."
           }
         ]
       },
-      "differ": "Left-leaning coverage centres the people dying at sea; right-leaning coverage of the route centres the scale of the flows and border control.",
+      "differ": "Left-leaning reporting foregrounds protesters' anger and police force; the earlier right-leaning take foregrounds the government's warning that unrest endangers EU accession.",
       "sources": [
         {
-          "name": "AP (via ABC News)",
-          "url": "https://abcnews.com/International/wireStory/1100-migrants-reach-greek-islands-crete-gavdos-2-138499138"
-        },
-        {
           "name": "Euronews",
-          "url": "https://www.euronews.com/2026/11/28/two-migrants-die-as-more-than-1100-reach-greek-islands-in-two-days"
+          "url": "https://www.euronews.com/2026/11/29/protests-continue-in-tirana-as-violent-clashes-broke-out-between-police-and-protesters"
         },
         {
-          "name": "To Vima",
-          "url": "https://www.tovima.com/politics/minister-crete-emerges-as-main-migration-pressure-point/"
+          "name": "AP via ABC News",
+          "url": "https://abcnews.com/International/wireStory/clashes-erupt-albanias-capital-protesters-call-prime-minister-138495276"
+        }
+      ]
+    },
+    {
+      "topic": "Enlargement · Georgia",
+      "title": "Tens of thousands rally in Tbilisi two years after Georgia froze its EU bid",
+      "summary": "Tens of thousands marched in Tbilisi on Saturday to mark two years of protests since the Georgian Dream government suspended EU accession talks, demanding a return to the EU path, new parliamentary elections and the release of jailed demonstrators. The rally came as the Constitutional Court resumes hearings on Monday in a case brought by 88 ruling-party MPs to ban five opposition parties; the court has until June 2027 to rule. Amnesty International says more than 150 people have been imprisoned after protest-related trials. Prime Minister Irakli Kobakhidze says his government is ready to start accession talks and accuses the EU of blackmail, while the Commission describes Georgia as a candidate in name only. The European Parliament last week called for the release of political prisoners and targeted sanctions on senior officials.",
+      "why": "Georgia's slide away from the EU path tests how far the bloc's enlargement leverage reaches, and a ban on opposition parties would deepen the rift and raise pressure for sanctions.",
+      "left": {
+        "angle": "No left-leaning coverage of this weekend's rally from the outlets we track turned up in searches; reporting so far comes mainly from wire services and RFE/RL, which lead with the opposition-ban case and the jailed protesters while including the government's rebuttals.",
+        "outlets": []
+      },
+      "right": {
+        "angle": "No right-leaning coverage of the rally turned up in searches either. The story was carried mainly by straight-news and regional outlets.",
+        "outlets": []
+      },
+      "differ": "With no partisan takes found on either side, straight-news coverage frames the rally around the threat of an opposition ban and the stalled accession process.",
+      "sources": [
+        {
+          "name": "RFE/RL",
+          "url": "https://www.rferl.org/a/georgia-tbilisi-pro-eu-rally-opposition-ban/33907919.html"
+        },
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/91538"
+        },
+        {
+          "name": "ACLED",
+          "url": "https://acleddata.com/expert-comment/what-happening-georgias-pro-european-protests-two-years-after-eu-accession-talks"
         }
       ]
     }
   ],
   "oneSided": {
     "left": [],
-    "right": []
+    "right": [
+      {
+        "title": "Brussels steps into Spanish election in Sánchez's favour over 'national priority'",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/11/brussels-steps-into-spanish-election-in-sanchezs-favour-over-national-priority/"
+      },
+      {
+        "title": "Will the elections in Spain be free and fair?",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/11/will-the-elections-in-spain-be-free-and-fair/"
+      }
+    ]
   }
 }
