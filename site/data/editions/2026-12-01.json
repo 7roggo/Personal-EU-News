@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T05:43:59Z",
+  "mode": "written",
+  "topline": "Estonia seals its land border with Russia; EU trade ministers press Washington over new tariffs and chip controls; Sánchez quits as Socialist leader as Europe's right celebrates Spain; a Paris appeals court upholds Sarkozy's Libya conviction.",
+  "stories": [
+    {
+      "topic": "Security · Estonia–Russia border",
+      "title": "Estonia closes all road crossings with Russia for at least six months after sabotage plots",
+      "summary": "Estonia shut its five road and pedestrian crossings with Russia, including Narva, at 7pm local time on Monday 30 November, for at least six months; rail freight continues for now. The government cites an attempted arson at drone maker Threod Systems and an earlier fire at Milrem Robotics, which its security service blames on Russian intelligence. Moscow denies involvement and called the move a \"new Iron Curtain\". Prime Minister Kristen Michal said rail traffic could also be halted, while President Ülle Madise and Narva's mayor opposed the closure. Latvia is now the only EU state with open land crossings into Russia.",
+      "why": "It hardens a stretch of the EU's and Schengen's external border and signals how frontline states are answering hybrid attacks ahead of Wednesday's NATO foreign ministers' meeting.",
+      "left": {
+        "angle": "Lean-left coverage leads with the closure as a widening rift, giving Estonian officials space to explain the security case while noting Moscow's warning that it will backfire. It records the condition Tallinn sets for reopening — an end to the war in Ukraine — rather than dwelling on escalation, and says little about Narva residents.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift",
+            "note": "Frames the step as deepening the Estonia–Russia rift; cites about 760,000 crossings this year."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage casts Estonia as a NATO ally on the front line and stresses its warning that other European states may need to follow. It foregrounds the risk to the Schengen area and the GRU attribution, treating Russia's denial and local hardship as secondary.",
+        "outlets": [
+          {
+            "name": "Fox News",
+            "lean": "Right",
+            "url": "https://www.foxnews.com/world/nato-ally-shuts-border-russia-warns-european-nations-follow-suit",
+            "note": "Headlines the warning that more European nations could soon follow suit."
+          }
+        ]
+      },
+      "differ": "Al Jazeera presents a bilateral rift with Estonia's conditions for reopening; Fox presents a NATO-wide escalation that others may have to join.",
+      "sources": [
+        {
+          "name": "AP via News4JAX",
+          "url": "https://www.news4jax.com/news/world/2026/11/30/estonia-closes-its-border-with-russia-after-officials-blame-moscow-for-sabotage-and-arson-plots/"
+        },
+        {
+          "name": "ABC News (AFP)",
+          "url": "https://www.abc.net.au/news/2026-12-01/estonia-closes-land-borders-to-russia/107442528"
+        },
+        {
+          "name": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/01/estonia-s-border-crossings-with-russia-sit-nearly-empty-on-their-final-day-after-people-waited-in-line-for-a-day-or-more-last-week"
+        },
+        {
+          "name": "RTÉ",
+          "url": "https://www.rte.ie/news/world/2026/1130/1601108-estonia-closes-border-last-people-cross/"
+        }
+      ]
+    },
+    {
+      "topic": "Trade · EU–US",
+      "title": "EU trade ministers get no clear assurances from Washington on tariff cap and chip controls",
+      "summary": "EU trade ministers met in Brussels on 30 November and held a video exchange with US Trade Representative Jamieson Greer, days after Washington proposed new 'excess capacity' tariffs on 14 economies including the EU. Ministers sought confirmation that the 15% ceiling agreed at Turnberry in 2025 will hold, but reports say Greer gave no firm commitment; steel and aluminium remain outside the cap. Commissioner Maroš Šefčovič rejected the claim that the EU drives global overcapacity and voiced serious concerns about the US MATCH Act, which could restrict chip-equipment sales by firms such as ASML to China. Austria's economy minister called the stream of new tariffs \"simply unacceptable\", though only a few capitals are said to favour suspending EU concessions.",
+      "why": "The EU's trade truce with the US hinges on the 15% cap, and the MATCH Act would test whether Brussels and The Hague keep control of their own export rules.",
+      "left": {
+        "angle": "No left-leaning take on Monday's ministers' meeting turned up. Earlier lean-left coverage (25 November, labelled as earlier) treated the new tariffs as legally fragile, noting they replace emergency duties struck down by the US Supreme Court, and gave more room to critics than to the US rationale.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/11/25/trump-announces-new-trade-tariffs-which-countries-will-they-target",
+            "note": "Earlier (25 Nov): explainer stressing the tariffs' legal fragility and political timing."
+          }
+        ]
+      },
+      "right": {
+        "angle": "No right-leaning piece on the ministers' meeting itself was found. Earlier right-leaning coverage (25 November, labelled as earlier) stressed the irony that the EU had backed Washington's anti-overcapacity drive at the G20, and noted the US named Germany and Ireland as main culprits.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/11/us-readies-new-tariffs-on-eu-and-china-over-overcapacity/",
+            "note": "Earlier (25 Nov): highlights Brussels' own support for the campaign now aimed at it."
+          }
+        ]
+      },
+      "differ": "The left-leaning framing questions Washington's legal footing; the right-leaning one questions Brussels' consistency in having endorsed the overcapacity agenda.",
+      "sources": [
+        {
+          "name": "Agence Europe",
+          "url": "https://agenceurope.eu/en/bulletin/article/13993/1/turnberry-agreement-eu-trade-ministers-remain-in-the-dark-regarding-us-commitments"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/11/30/eu-tells-washington-not-to-impose-its-china-chip-restrictions-on-europe"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/25/us-tariffs-trump-section-301.html"
+        },
+        {
+          "name": "Council of the EU",
+          "url": "https://consilium.europa.eu/en/meetings/fac/2026/11/30"
+        }
+      ]
+    },
+    {
+      "topic": "Member states · Spain",
+      "title": "Sánchez resigns as Socialist leader as PP and Vox open coalition talks",
+      "summary": "Pedro Sánchez stepped down as leader of Spain's Socialist party (PSOE) on 30 November, a day after the PP and Vox together won 186 of 350 seats in a snap election. He stays acting prime minister until a new government is formed and said he will not take up a parliamentary seat. Alberto Núñez Feijóo's PP is negotiating with Vox, which could enter national government for the first time. Giorgia Meloni, Marine Le Pen and Donald Trump welcomed the result, while socialist leaders across Europe lamented the loss of their most prominent head of government.",
+      "why": "Spain was the EU's largest socialist-led government; a PP–Vox executive would shift the balance in the Council on climate, migration and relations with Washington.",
+      "left": {
+        "angle": "Lean-left coverage treats Sánchez's exit as the end of a socialist exception, placing it in a wider retreat of Europe's centre-left. It stresses the housing crisis, corruption cases and a deadly train crash as context for the defeat, and highlights the far right's normalisation.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat",
+            "note": "Presents Sánchez as the last left-wing leader of a major European country."
+          },
+          {
+            "name": "CNN",
+            "lean": "Lean left",
+            "url": "https://www.cnn.com/2026/11/30/europe/spain-right-wing-vox-peoples-party-europe-intl",
+            "note": "Asks which centre-left leaders are still standing after another blow."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage leads with congratulations from allies abroad and reads the vote as momentum for Europe's conservative and national-conservative right. It echoes Trump's criticism of Sánchez over US bases and NATO spending and gives little space to Socialist arguments.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/11/meloni-hails-friends-as-spains-right-wins-majority/",
+            "note": "Leads with Meloni greeting Feijóo and Abascal as 'friends'."
+          },
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/11/trump-says-spain-has-a-chance-to-be-great-again-after-socialist-defeat/",
+            "note": "Frames Trump's welcome through his feud with Sánchez."
+          }
+        ]
+      },
+      "differ": "Left-leaning outlets mourn a shrinking centre-left and warn of normalising Vox; right-leaning outlets celebrate a cross-border conservative wave.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/11/30/europe-tonight-political-shift-in-spain-raises-questions-in-eu-as-security-risks-grow"
+        },
+        {
+          "name": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/world/after-election-loss-spanish-prime-minister-pedro-sanchez-resigns-as-leader-of-the-socialist-party"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/11/30/world-leaders-congratulate-spains-alberto-nunez-feijoo-on-election-win"
+        }
+      ]
+    },
+    {
+      "topic": "Member states · France",
+      "title": "Paris appeals court upholds Sarkozy's conspiracy conviction in Libya funding case",
+      "summary": "A Paris appeals court on 30 November confirmed former president Nicolas Sarkozy's conviction for criminal conspiracy over efforts to obtain Libyan funding for his 2007 campaign, saying he played a decisive role. Reports say the court kept a five-year prison term but did not order immediate detention, and upheld acquittals on other charges. Sarkozy, 71, who spent 20 days in La Santé prison last year before release pending appeal, denies wrongdoing and plans to take the case to the Court of Cassation.",
+      "why": "The ruling feeds France's running debate over judges and politicians, months before the presidential race, and as Marine Le Pen's own legal fate shapes the field.",
+      "left": {
+        "angle": "Lean-left coverage leads with the court rejecting the appeal and the finding that Sarkozy played a decisive role, emphasising that he could still return to prison later. It treats the ruling as accountability for a former head of state.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case",
+            "note": "Stresses the confirmed conviction and the prospect of future jail."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage headlines the prison sentence but stresses that he will not be jailed now, that other acquittals stood and that a further appeal will delay any detention. It places the case within Sarkozy's broader legal battles, including a witness-tampering trial due in 2027.",
+        "outlets": [
+          {
+            "name": "The Daily Caller",
+            "lean": "Right",
+            "url": "https://dailycaller.com/2026/11/30/former-french-president-nicolas-sarkozy-sentenced-prison-libya-campaign-financing-appeals-court-paris-france/",
+            "note": "Notes the term was shorter than prosecutors sought and no detention was ordered."
+          }
+        ]
+      },
+      "differ": "The left-leaning account centres on accountability and possible imprisonment; the right-leaning one on the limits of the ruling and Sarkozy's remaining appeals.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/11/30/france-appeal-court-says-sarkozy-guilty-in-libya-financing-case"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/sarkozy-found-guilty-on-appeal-in-libya-funding-scandal"
+        },
+        {
+          "name": "Washington Times (AP)",
+          "url": "https://www.washingtontimes.com/news/2026/nov/30/nicolas-sarkozy-loses-appeal-criminal-conspiracy-conviction-libyan/"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [
+      {
+        "title": "EU’s ‘conflict of interest’ AI envoy wants tripling of bloc’s computing power by 2030 in new blueprint",
+        "outlet": "EUobserver",
+        "lean": "Centre-left",
+        "url": "https://euobserver.com/252497/eus-conflict-of-interest-ai-envoy-wants-tripling-of-blocs-computing-power-by-2030-in-new-blueprint"
+      }
+    ],
+    "right": [
+      {
+        "title": "France slips into technical recession as S&P lowers credit outlook to negative",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/11/france-slips-into-technical-recession-as-sp-lowers-credit-outlook-to-negative/"
+      },
+      {
+        "title": "German labour chief urges emigrants to come home to fix skilled-worker shortage",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/11/german-labour-chief-urges-emigrants-to-come-home-to-fix-skilled-worker-shortage/"
+      },
+      {
+        "title": "Milei leads Latin American praise for Spain's right-wing victory",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/11/milei-leads-latin-american-praise-for-spains-right-wing-victory/"
+      }
+    ]
+  }
+}
