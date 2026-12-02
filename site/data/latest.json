@@ -1,230 +1,135 @@
 {
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T05:43:59Z",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T05:37:25Z",
   "mode": "written",
-  "topline": "Estonia seals its land border with Russia; EU trade ministers press Washington over new tariffs and chip controls; Sánchez quits as Socialist leader as Europe's right celebrates Spain; a Paris appeals court upholds Sarkozy's Libya conviction.",
+  "topline": "MEPs push the EU–UK Gibraltar treaty towards a final vote over PP and Vox objections; an EU ethics panel finds the AfD-led ESN party breached Union values; euro-area inflation eases to 3.7% ahead of an expected ECB hike.",
   "stories": [
     {
-      "topic": "Security · Estonia–Russia border",
-      "title": "Estonia closes all road crossings with Russia for at least six months after sabotage plots",
-      "summary": "Estonia shut its five road and pedestrian crossings with Russia, including Narva, at 7pm local time on Monday 30 November, for at least six months; rail freight continues for now. The government cites an attempted arson at drone maker Threod Systems and an earlier fire at Milrem Robotics, which its security service blames on Russian intelligence. Moscow denies involvement and called the move a \"new Iron Curtain\". Prime Minister Kristen Michal said rail traffic could also be halted, while President Ülle Madise and Narva's mayor opposed the closure. Latvia is now the only EU state with open land crossings into Russia.",
-      "why": "It hardens a stretch of the EU's and Schengen's external border and signals how frontline states are answering hybrid attacks ahead of Wednesday's NATO foreign ministers' meeting.",
+      "topic": "Member states · Gibraltar",
+      "title": "European Parliament committees back Gibraltar treaty, setting up a 16 December plenary vote",
+      "summary": "The Parliament's trade and foreign affairs committees voted jointly on 1 December to endorse the EU–UK agreement on Gibraltar, by 59 votes to 16 with 6 abstentions. The deal removes the border fence and passport checks between Gibraltar and Spain while keeping Schengen, single-market and customs safeguards; it has been provisionally applied since 15 July. Spanish MEPs from the PP and Vox voted against and backed a failed amendment to reject it, with the PP arguing the treaty should also go to the Spanish Cortes because it touches territorial integrity. The rapporteurs, Thijs Reuten (S&D) and Nina Carberry (EPP), said the deal has already shown its benefits. A final plenary vote is expected in Strasbourg on 16 December, after which only the Council's signature remains.",
+      "why": "It would close the last major open Brexit file and test whether Spain's incoming right-wing majority keeps pushing against a deal signed by the outgoing Sánchez government.",
       "left": {
-        "angle": "Lean-left coverage leads with the closure as a widening rift, giving Estonian officials space to explain the security case while noting Moscow's warning that it will backfire. It records the condition Tallinn sets for reopening — an end to the war in Ukraine — rather than dwelling on escalation, and says little about Narva residents.",
+        "angle": "Left-leaning Spanish coverage presents the committee vote as the deal moving ahead despite PP and Vox, and earlier pieces cast the PP as trying to sabotage an agreement that benefits cross-border workers and the Campo de Gibraltar. The emphasis is on practical gains such as trade through Algeciras and the end of the fence.",
         "outlets": [
           {
-            "name": "Al Jazeera",
-            "lean": "Lean left",
-            "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift",
-            "note": "Frames the step as deepening the Estonia–Russia rift; cites about 760,000 crossings this year."
-          }
-        ]
-      },
-      "right": {
-        "angle": "Right-leaning coverage casts Estonia as a NATO ally on the front line and stresses its warning that other European states may need to follow. It foregrounds the risk to the Schengen area and the GRU attribution, treating Russia's denial and local hardship as secondary.",
-        "outlets": [
-          {
-            "name": "Fox News",
-            "lean": "Right",
-            "url": "https://www.foxnews.com/world/nato-ally-shuts-border-russia-warns-european-nations-follow-suit",
-            "note": "Headlines the warning that more European nations could soon follow suit."
-          }
-        ]
-      },
-      "differ": "Al Jazeera presents a bilateral rift with Estonia's conditions for reopening; Fox presents a NATO-wide escalation that others may have to join.",
-      "sources": [
-        {
-          "name": "AP via News4JAX",
-          "url": "https://www.news4jax.com/news/world/2026/11/30/estonia-closes-its-border-with-russia-after-officials-blame-moscow-for-sabotage-and-arson-plots/"
-        },
-        {
-          "name": "ABC News (AFP)",
-          "url": "https://www.abc.net.au/news/2026-12-01/estonia-closes-land-borders-to-russia/107442528"
-        },
-        {
-          "name": "Meduza",
-          "url": "https://meduza.io/en/feature/2026/12/01/estonia-s-border-crossings-with-russia-sit-nearly-empty-on-their-final-day-after-people-waited-in-line-for-a-day-or-more-last-week"
-        },
-        {
-          "name": "RTÉ",
-          "url": "https://www.rte.ie/news/world/2026/1130/1601108-estonia-closes-border-last-people-cross/"
-        }
-      ]
-    },
-    {
-      "topic": "Trade · EU–US",
-      "title": "EU trade ministers get no clear assurances from Washington on tariff cap and chip controls",
-      "summary": "EU trade ministers met in Brussels on 30 November and held a video exchange with US Trade Representative Jamieson Greer, days after Washington proposed new 'excess capacity' tariffs on 14 economies including the EU. Ministers sought confirmation that the 15% ceiling agreed at Turnberry in 2025 will hold, but reports say Greer gave no firm commitment; steel and aluminium remain outside the cap. Commissioner Maroš Šefčovič rejected the claim that the EU drives global overcapacity and voiced serious concerns about the US MATCH Act, which could restrict chip-equipment sales by firms such as ASML to China. Austria's economy minister called the stream of new tariffs \"simply unacceptable\", though only a few capitals are said to favour suspending EU concessions.",
-      "why": "The EU's trade truce with the US hinges on the 15% cap, and the MATCH Act would test whether Brussels and The Hague keep control of their own export rules.",
-      "left": {
-        "angle": "No left-leaning take on Monday's ministers' meeting turned up. Earlier lean-left coverage (25 November, labelled as earlier) treated the new tariffs as legally fragile, noting they replace emergency duties struck down by the US Supreme Court, and gave more room to critics than to the US rationale.",
-        "outlets": [
-          {
-            "name": "Al Jazeera",
-            "lean": "Lean left",
-            "url": "https://www.aljazeera.com/news/2026/11/25/trump-announces-new-trade-tariffs-which-countries-will-they-target",
-            "note": "Earlier (25 Nov): explainer stressing the tariffs' legal fragility and political timing."
-          }
-        ]
-      },
-      "right": {
-        "angle": "No right-leaning piece on the ministers' meeting itself was found. Earlier right-leaning coverage (25 November, labelled as earlier) stressed the irony that the EU had backed Washington's anti-overcapacity drive at the G20, and noted the US named Germany and Ireland as main culprits.",
-        "outlets": [
-          {
-            "name": "Brussels Signal",
-            "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/11/us-readies-new-tariffs-on-eu-and-china-over-overcapacity/",
-            "note": "Earlier (25 Nov): highlights Brussels' own support for the campaign now aimed at it."
-          }
-        ]
-      },
-      "differ": "The left-leaning framing questions Washington's legal footing; the right-leaning one questions Brussels' consistency in having endorsed the overcapacity agenda.",
-      "sources": [
-        {
-          "name": "Agence Europe",
-          "url": "https://agenceurope.eu/en/bulletin/article/13993/1/turnberry-agreement-eu-trade-ministers-remain-in-the-dark-regarding-us-commitments"
-        },
-        {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/11/30/eu-tells-washington-not-to-impose-its-china-chip-restrictions-on-europe"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/25/us-tariffs-trump-section-301.html"
-        },
-        {
-          "name": "Council of the EU",
-          "url": "https://consilium.europa.eu/en/meetings/fac/2026/11/30"
-        }
-      ]
-    },
-    {
-      "topic": "Member states · Spain",
-      "title": "Sánchez resigns as Socialist leader as PP and Vox open coalition talks",
-      "summary": "Pedro Sánchez stepped down as leader of Spain's Socialist party (PSOE) on 30 November, a day after the PP and Vox together won 186 of 350 seats in a snap election. He stays acting prime minister until a new government is formed and said he will not take up a parliamentary seat. Alberto Núñez Feijóo's PP is negotiating with Vox, which could enter national government for the first time. Giorgia Meloni, Marine Le Pen and Donald Trump welcomed the result, while socialist leaders across Europe lamented the loss of their most prominent head of government.",
-      "why": "Spain was the EU's largest socialist-led government; a PP–Vox executive would shift the balance in the Council on climate, migration and relations with Washington.",
-      "left": {
-        "angle": "Lean-left coverage treats Sánchez's exit as the end of a socialist exception, placing it in a wider retreat of Europe's centre-left. It stresses the housing crisis, corruption cases and a deadly train crash as context for the defeat, and highlights the far right's normalisation.",
-        "outlets": [
-          {
-            "name": "Al Jazeera",
-            "lean": "Lean left",
-            "url": "https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat",
-            "note": "Presents Sánchez as the last left-wing leader of a major European country."
+            "name": "Público",
+            "lean": "Left",
+            "url": "https://publico.es/politica/acuerdo-sobre-gibraltar-avanza-ratificacion-eurocamara-voto-pp-vox.html",
+            "note": "Wire-based report leading with approval 'despite' PP and Vox, then quoting the rapporteurs."
           },
           {
-            "name": "CNN",
-            "lean": "Lean left",
-            "url": "https://www.cnn.com/2026/11/30/europe/spain-right-wing-vox-peoples-party-europe-intl",
-            "note": "Asks which centre-left leaders are still standing after another blow."
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/internacional/albares-acusa-pp-boicotear-acuerdo-gibraltar-parlamento-europeo_1_13652815.html",
+            "note": "Earlier coverage (10 Nov): Foreign Minister Albares accuses the PP of sabotaging the deal in Brussels."
           }
         ]
       },
       "right": {
-        "angle": "Right-leaning coverage leads with congratulations from allies abroad and reads the vote as momentum for Europe's conservative and national-conservative right. It echoes Trump's criticism of Sánchez over US bases and NATO spending and gives little space to Socialist arguments.",
+        "angle": "Centre-right coverage gives the PP's objections the most space: a 'great missed opportunity', Gibraltar still a colony, and a treaty that leaves the territory's tax model untouched and bypasses the Spanish parliament. It headlines the step as ratification and frames the vote around sovereignty rather than border logistics.",
         "outlets": [
           {
-            "name": "Brussels Signal",
-            "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/11/meloni-hails-friends-as-spains-right-wins-majority/",
-            "note": "Leads with Meloni greeting Feijóo and Abascal as 'friends'."
-          },
-          {
-            "name": "Brussels Signal",
-            "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/11/trump-says-spain-has-a-chance-to-be-great-again-after-socialist-defeat/",
-            "note": "Frames Trump's welcome through his feud with Sánchez."
+            "name": "El Español",
+            "lean": "Centre-right",
+            "url": "https://www.elespanol.com/mundo/europa/20261201/eurocamara-ratifica-acuerdo-gibraltar-votos-partido-popular-vox/1003744478795_0.html",
+            "note": "Leads with PP sources calling it a matter of 'integridad territorial' that the Cortes should ratify."
           }
         ]
       },
-      "differ": "Left-leaning outlets mourn a shrinking centre-left and warn of normalising Vox; right-leaning outlets celebrate a cross-border conservative wave.",
+      "differ": "The left frames the vote as a practical Brexit fix the PP is obstructing; the right frames it as a sovereignty question on which Madrid gave too much away.",
       "sources": [
         {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/11/30/europe-tonight-political-shift-in-spain-raises-questions-in-eu-as-security-risks-grow"
+          "name": "La Voz del Sur",
+          "url": "https://www.lavozdelsur.es/ediciones/provincia-cadiz/campo-gibraltar/el-acuerdo-de-gibraltar-se-votara-definitivamente-en-el-parlamento-europeo-el-16-de-diciembre-con-pp-y-vox-en-contra.html"
         },
         {
-          "name": "PBS NewsHour (AP)",
-          "url": "https://www.pbs.org/newshour/world/after-election-loss-spanish-prime-minister-pedro-sanchez-resigns-as-leader-of-the-socialist-party"
-        },
-        {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/11/30/world-leaders-congratulate-spains-alberto-nunez-feijoo-on-election-win"
+          "name": "Wisevoter (citing Agence Europe)",
+          "url": "https://wisevoter.com/world/2026/12/01/eu-committee-approves-gibraltar-border-agreement"
         }
       ]
     },
     {
-      "topic": "Member states · France",
-      "title": "Paris appeals court upholds Sarkozy's conspiracy conviction in Libya funding case",
-      "summary": "A Paris appeals court on 30 November confirmed former president Nicolas Sarkozy's conviction for criminal conspiracy over efforts to obtain Libyan funding for his 2007 campaign, saying he played a decisive role. Reports say the court kept a five-year prison term but did not order immediate detention, and upheld acquittals on other charges. Sarkozy, 71, who spent 20 days in La Santé prison last year before release pending appeal, denies wrongdoing and plans to take the case to the Court of Cassation.",
-      "why": "The ruling feeds France's running debate over judges and politicians, months before the presidential race, and as Marine Le Pen's own legal fate shapes the field.",
+      "topic": "EU institutions · Party funding",
+      "title": "EU expert panel finds AfD-led party ESN breached Union values, opening path to deregistration",
+      "summary": "A six-member committee of independent eminent persons advising the Authority for European Political Parties (APPF) published its first formal opinion on 30 November, finding manifest and serious breaches of the EU's founding values in two cases tied to member parties of Europe of Sovereign Nations (ESN). The cases concern 'remigration' remarks by Thierry Baudet's Dutch Forum voor Democratie and a social-media post by Poland's Podatek Dochodowy about Israelis; the panel reviewed 37 incidents, and two AfD cases were not assessed because they predated the current rules. The review followed a European Parliament vote in July (414 to 224) requesting it. The APPF can now deregister or fine ESN; deregistration takes effect unless both Parliament and Council object within three months. The party receives up to about €2m a year, plus about €1.1m for its foundation; the ESN group in Parliament and AfD's mandates are unaffected.",
+      "why": "It is the first use of the EU's values test against a European party and could cut off around €3m a year in EU funding for the far-right alliance led by Germany's AfD.",
       "left": {
-        "angle": "Lean-left coverage leads with the court rejecting the appeal and the finding that Sarkozy played a decisive role, emphasising that he could still return to prison later. It treats the ruling as accountability for a former head of state.",
+        "angle": "No fresh left-leaning take on the panel's finding was found in this run. Earlier left coverage, around the July Parliament vote, framed the procedure as a landmark step against a 'radical-right' party family and gave space to Left, Green and SPD MEPs pushing it.",
         "outlets": [
           {
-            "name": "Al Jazeera",
-            "lean": "Lean left",
-            "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case",
-            "note": "Stresses the confirmed conviction and the prospect of future jail."
+            "name": "taz",
+            "lean": "Left",
+            "url": "https://taz.de/Verstoss-gegen-EU-Werte/!6193915/",
+            "note": "Earlier coverage (July): presents the review as a first with strong political signal value."
           }
         ]
       },
       "right": {
-        "angle": "Right-leaning coverage headlines the prison sentence but stresses that he will not be jailed now, that other acquittals stood and that a further appeal will delay any detention. It places the case within Sarkozy's broader legal battles, including a witness-tampering trial due in 2027.",
+        "angle": "Right-leaning coverage stresses the unprecedented nature of the move and the threat to ESN's funding, but gives prominent space to AfD MEPs calling it an abuse of power. It questions the panel's neutrality, noting one member's past link to the socialists' think tank, and argues defunding would simply redistribute the money to other parties.",
         "outlets": [
           {
-            "name": "The Daily Caller",
+            "name": "Brussels Signal",
             "lean": "Right",
-            "url": "https://dailycaller.com/2026/11/30/former-french-president-nicolas-sarkozy-sentenced-prison-libya-campaign-financing-appeals-court-paris-france/",
-            "note": "Notes the term was shorter than prosecutors sought and no detention was ordered."
+            "url": "https://brusselssignal.eu/2026/12/eu-panel-finds-right-wing-esn-breached-union-values-opening-door-to-defunding/",
+            "note": "Reports the finding, then raises neutrality questions and quotes AfD MEPs' objections."
           }
         ]
       },
-      "differ": "The left-leaning account centres on accountability and possible imprisonment; the right-leaning one on the limits of the ruling and Sarkozy's remaining appeals.",
+      "differ": "Earlier left coverage treats the procedure as overdue democratic self-defence; right-leaning coverage treats it as a politically loaded process with questionable referees.",
       "sources": [
         {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/11/30/france-appeal-court-says-sarkozy-guilty-in-libya-financing-case"
+          "name": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/article/esn-afd-eu-parteienstatus-finanzierung-10653073"
         },
         {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/sarkozy-found-guilty-on-appeal-in-libya-funding-scandal"
+          "name": "APPF – Europe of Sovereign Nations",
+          "url": "https://appf.europa.eu/appf/de/europe-of-sovereign-nations/products-details/20240930CDT13662"
+        }
+      ]
+    },
+    {
+      "topic": "Economy · Inflation & ECB",
+      "title": "Euro-area inflation eases to 3.7% in November, but a December ECB hike is still expected",
+      "summary": "Eurostat's flash estimate put annual euro-area inflation at 3.7% in November, down from 4.0% in October and below the 3.9% economists expected. Energy remained the main driver at around 18% year on year, though it slowed from 21% as fuel prices fell; services inflation eased to 3.1%. Italy stayed among the highest at 5.6%, while Germany was around 2.7%. Markets and analysts still expect the ECB to raise its deposit rate by a quarter point to 2.75% on 17 December, with outgoing President Christine Lagarde telling MEPs she sees upside risks to inflation and downside risks to growth.",
+      "why": "The ECB is tightening into a weak economy after an energy shock, so the pace of disinflation decides how far borrowing costs rise for governments, firms and households across the eurozone.",
+      "left": {
+        "angle": "Left-leaning coverage found in this run was a short wire-based brief that leads with energy as the top price driver and notes a hike has become more likely. It offers no distinct commentary on wages or household budgets.",
+        "outlets": [
+          {
+            "name": "junge Welt",
+            "lean": "Left",
+            "url": "https://www.jungewelt.de/artikel/534451.inflation-im-euro-raum-bei-3-7-prozent.html",
+            "note": "Brief Reuters-based item in its 'Kapital & Arbeit' section, stressing energy prices."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Business-oriented, centre-right coverage leads with the point that inflation remains high, nearly double the ECB's 2% target despite the dip, and frames the story around the central bank's credibility and a likely third hike this year.",
+        "outlets": [
+          {
+            "name": "WirtschaftsWoche",
+            "lean": "Centre-right",
+            "url": "https://www.wiwo.de/politik/konjunktur/konjunktur-inflation-im-euroraum-faellt-auf-37-prozent-ezbzinserhoehung-erwartet/100274075.html",
+            "note": "Stresses inflation staying high and the ECB hike expected on 17 December."
+          }
+        ]
+      },
+      "differ": "Both sides largely ran wire copy; the right-leaning version stresses that inflation is still too high, while the left-leaning brief simply points to energy as the culprit.",
+      "sources": [
+        {
+          "name": "Irish Times (Reuters)",
+          "url": "https://www.irishtimes.com/business/2026/12/01/euro-zone-inflation-eases-but-december-rate-hike-still-likely/"
         },
         {
-          "name": "Washington Times (AP)",
-          "url": "https://www.washingtontimes.com/news/2026/nov/30/nicolas-sarkozy-loses-appeal-criminal-conspiracy-conviction-libyan/"
+          "name": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
         }
       ]
     }
   ],
   "oneSided": {
-    "left": [
-      {
-        "title": "EU’s ‘conflict of interest’ AI envoy wants tripling of bloc’s computing power by 2030 in new blueprint",
-        "outlet": "EUobserver",
-        "lean": "Centre-left",
-        "url": "https://euobserver.com/252497/eus-conflict-of-interest-ai-envoy-wants-tripling-of-blocs-computing-power-by-2030-in-new-blueprint"
-      }
-    ],
-    "right": [
-      {
-        "title": "France slips into technical recession as S&P lowers credit outlook to negative",
-        "outlet": "Brussels Signal",
-        "lean": "Right",
-        "url": "https://brusselssignal.eu/2026/11/france-slips-into-technical-recession-as-sp-lowers-credit-outlook-to-negative/"
-      },
-      {
-        "title": "German labour chief urges emigrants to come home to fix skilled-worker shortage",
-        "outlet": "Brussels Signal",
-        "lean": "Right",
-        "url": "https://brusselssignal.eu/2026/11/german-labour-chief-urges-emigrants-to-come-home-to-fix-skilled-worker-shortage/"
-      },
-      {
-        "title": "Milei leads Latin American praise for Spain's right-wing victory",
-        "outlet": "Brussels Signal",
-        "lean": "Right",
-        "url": "https://brusselssignal.eu/2026/11/milei-leads-latin-american-praise-for-spains-right-wing-victory/"
-      }
-    ]
+    "left": [],
+    "right": []
   }
 }
