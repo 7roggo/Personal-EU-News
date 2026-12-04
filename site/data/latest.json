@@ -1,199 +1,176 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T05:38:32Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T05:37:58Z",
   "mode": "written",
-  "topline": "NATO splits over Poland's plan to down Russian missiles over Ukraine; EU interior ministers weigh Russian visa curbs and the 2027 migrant-solidarity pool; Le Pen heads to Rome to meet Meloni; Brussels proposes scrapping its 90% gas-storage target.",
+  "topline": "EU ministers settle a slimmed-down 2027 migrant-solidarity pool; the 27 pledge to cut Russian visas as Estonia shuts its border; Meloni presses von der Leyen for a 'balanced' 2028-34 budget; Le Pen vows to undo France's recognition of Palestine.",
   "stories": [
     {
-      "topic": "Defence · NATO & Ukraine",
-      "title": "NATO ministers divided over Polish idea of shooting down Russian missiles above Ukraine",
-      "summary": "At a NATO foreign ministers' meeting in Brussels on 2 December, US Secretary of State Marco Rubio warned of a growing risk that the war in Ukraine could spread, after Russian missiles came down in Poland and Ukrainian drones struck Russian vessels far from the front. Rubio said it would not be controversial for Poland to intercept Russian missiles over Ukrainian territory, likely in coordination with Kyiv, though not as a NATO-wide mandate. Secretary-General Mark Rutte said there was no consensus among the 32 allies; Lithuania and Estonia welcomed the idea, while Germany's Johann Wadephul stressed proportionality and the limits of NATO's territorial mandate. EU foreign policy chief Kaja Kallas said Russia must pay a price for each hybrid attack on European soil.",
-      "why": "A Polish shoot-down over Ukraine would be the first time a NATO member fired its own weapons in the Ukrainian theatre, testing EU and NATO unity on escalation risk just as the EU builds its own response to Russian hybrid attacks.",
+      "topic": "Migration · Solidarity pool",
+      "title": "Interior ministers set 2027 migrant-sharing pool, but few states offer to take people in",
+      "summary": "At the Justice and Home Affairs Council on 3 December, ministers agreed a 2027 solidarity pool under the Migration Pact with a reference figure of 30,000 relocations or up to €600 million in payments, below the Commission's proposed 35,000. Spain, Italy, Greece and Cyprus are the beneficiaries. Only Germany (5,000), France (about 4,750), Romania (about 950), Malta and Bulgaria offered relocation places, around 11,000 in all; most others chose to pay €20,000 per person instead. Poland, Austria, Croatia, Czechia and Estonia were fully exempted, with Bulgaria partly exempt. The final distribution key still needs legal checks in the coming weeks.",
+      "why": "The pool is the core 'solidarity' trade-off of the Migration Pact, and the gap between the headline figure and actual pledges shows how thin the burden-sharing remains in its second year.",
       "left": {
-        "angle": "Left-leaning coverage leads with Rubio's escalation warning and the open split inside the alliance, casting Berlin as hesitant and Rutte's vague deterrence message as more ominous than reassuring. It stresses the risks of a widening war and the absence of any agreed line.",
+        "angle": "Centre-left coverage leads with how few governments are willing to host asylum seekers, putting 'solidarity' in scare quotes and stressing that the same southern arrival states keep carrying the load. Exemptions for eastern states are presented as part of a pattern of buying out of responsibility.",
         "outlets": [
           {
-            "name": "taz",
+            "name": "EUobserver",
+            "lean": "Centre-left",
+            "url": "https://euobserver.com/253564/most-eu-states-pay-to-avoid-hosting-migrants-in-2027-under-so-called-solidarity-mechanism/",
+            "note": "Stresses that France, Germany and Romania alone offered places while most others pay to opt out."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Centre-right Spanish coverage frames the deal as a minimal pact whose real relocation numbers fall far short of the advertised 30,000, highlighting that only around 1,300 people were moved under the 2026 pool. It also notes Spain chose to pay rather than receive, and that its interior minister called himself reasonably satisfied.",
+        "outlets": [
+          {
+            "name": "El Español",
+            "lean": "Centre-right",
+            "url": "https://www.elespanol.com/mundo/europa/20261203/ue-rebaja-apenas-plazas-repartir-refugiados-espana-italia-grecia/1003744482777_0.html",
+            "note": "Leads with the pool shrinking to about 11,000 real places and Spain opting for cash."
+          }
+        ]
+      },
+      "differ": "Left-leaning coverage treats the result as a failure of solidarity toward frontline states; right-leaning coverage focuses on the mechanism's weak delivery and on national exemptions as a win for sovereignty.",
+      "sources": [
+        {
+          "name": "Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/03/pact-on-migration-and-asylum-council-agrees-on-solidarity-contributions-for-2027/"
+        },
+        {
+          "name": "Notes from Poland",
+          "url": "https://notesfrompoland.com/2026/12/03/poland-exempted-from-migrant-relocations-by-eu-for-a-further-year/"
+        },
+        {
+          "name": "Infobae (Europa Press)",
+          "url": "https://www.infobae.com/america/agencias/2026/12/03/los-27-pactan-reubicar-hasta-30000-migrantes-de-espana-y-3-paises-mas-o-compensar-con-hasta-600-millones-en-ayudas/"
+        }
+      ]
+    },
+    {
+      "topic": "Security · Russia & Schengen",
+      "title": "EU pledges to cut Russian visas 'to the minimum' as Estonia closes its land border",
+      "summary": "Interior ministers on 3 December agreed eight non-binding commitments, proposed by the Irish presidency, to reduce Schengen visas for Russians to a minimum, targeting tourists, athletes and former combatants and adding Schengen-wide security alerts; a Visa Code revision is due in early 2027. Visas issued to Russians had climbed from about 462,000 in 2023 to roughly 632,000 in 2025, with France, Italy and Spain issuing most. The move follows Estonia's closure of all road crossings with Russia from 30 November for at least six months, after a foiled arson attack on drone maker Threod Systems that Tallinn blames on Russian military intelligence. Estonian Foreign Minister Margus Tsahkna urged allies to follow suit; Moscow called the closure an anti-Russian stunt.",
+      "why": "Hybrid attacks are pushing the EU toward collective restrictions on Russian travel, testing how far Schengen states are willing to align policies that have so far been set nationally.",
+      "left": {
+        "angle": "Lean-left international coverage explains Estonia's decision in measured terms, giving Tallinn's security rationale first, then analysts and the Kremlin's reply. It adds context on how little cross-border traffic and trade remained and on the human cost for divided families.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia",
+            "note": "Explainer weighing Estonia's sabotage claims, falling crossings and Moscow's response."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage frames the closure as a NATO ally sounding the alarm, leading with Estonian warnings that open borders make Europe less safe and that others may follow. Russian protests appear mainly as a counterpoint.",
+        "outlets": [
+          {
+            "name": "Fox News",
+            "lean": "Right",
+            "url": "https://www.foxnews.com/world/nato-ally-shuts-border-russia-warns-european-nations-follow-suit",
+            "note": "Leads with Tallinn's warning to other Europeans and Moscow's 'Iron Curtain' jibe."
+          }
+        ]
+      },
+      "differ": "Left-leaning outlets present the border and visa moves as a contested security response with costs; right-leaning outlets present them as an overdue stand against Russian aggression.",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/eu-agrees-on-8-steps-to-choke-off-schengen-visas-for-russians/"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/03/europe-mulls-rolling-out-the-unwelcome-mat-for-russian-visitors"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://euronews.com/2026/12/02/russia-is-attacking-europe-estonian-foreign-minister-calls-for-wider-border-closures"
+        }
+      ]
+    },
+    {
+      "topic": "Budget · MFF 2028-2034",
+      "title": "Meloni tells von der Leyen Italy wants a 'balanced' long-term budget before the December summit",
+      "summary": "Ursula von der Leyen met Giorgia Meloni for about an hour at Palazzo Chigi on 3 December to discuss the 2028-2034 EU budget. Meloni asked for a deal that protects cohesion and farm funding; Italian government sources say Council President Costa's revised plan, about 10% below the Commission's and around €1.78 trillion, would worsen Italy's net position by more than €20 billion. Meloni also questioned automatic future funding for Ukraine within the budget. The Commission certified all 572 targets of Italy's recovery plan, unlocking a final €28.4 billion. Leaders aim for a deal at the European Council on 17-18 December.",
+      "why": "Italy is a net contributor whose backing is needed for the unanimous budget deal, and the talks are tied to the unresolved €45 billion Ukraine funding question.",
+      "left": {
+        "angle": "Left-leaning Italian papers describe the meeting as a stalemate, presenting Meloni's red lines as obstruction rather than negotiation. Commentary casts both leaders as opportunists: Meloni riding a rightward European tide, von der Leyen needing her as a bridge to the right.",
+        "outlets": [
+          {
+            "name": "il manifesto",
             "lean": "Left",
-            "url": "https://taz.de/Treffen-der-Nato-Aussenminister/!6235207/",
-            "note": "Centres Rubio's warning that the war is spreading and the lack of agreement, with Germany evasive."
+            "url": "https://ilmanifesto.it/meloni-detta-le-sue-linee-rosse-stallo-con-von-der-leyen",
+            "note": "Leads with 'deadlock' and calls the budget row a farce."
           },
           {
-            "name": "EUobserver",
+            "name": "Domani",
             "lean": "Centre-left",
-            "url": "https://euobserver.com/253298/nato-split-over-polish-plan-to-shoot-down-russian-missiles-while-they-are-still-in-ukrainian-airspace/",
-            "note": "Frames it as an unprecedented step and highlights French and German silence when asked."
+            "url": "https://www.editorialedomani.it/politica/europa/meloni-von-der-leyen-perche-si-incontrano-domani-roma-jezven6z",
+            "note": "Analysis arguing the visit serves both leaders' political interests beyond the budget."
           }
         ]
       },
       "right": {
-        "angle": "Right-leaning coverage leads with Washington backing Warsaw and presents the plan as a legitimate act of self-defence, with Germany cast as the brake. It gives more room to the hawkish case that Russia, not NATO, is escalating and must face consequences.",
+        "angle": "Right-leaning coverage reads like a government readout: it leads with Italy's conditions on cohesion, agriculture and fair burden-sharing, and celebrates the recovery-plan payout. The Commission's view appears mainly via von der Leyen's own social-media post.",
         "outlets": [
           {
-            "name": "eXXpress",
+            "name": "Il Giornale",
             "lean": "Right",
-            "url": "https://exxpress.at/politik/polen-raketen-ukraine-abschiessen-rubio-nato/",
-            "note": "Headlines US support for Poland and portrays Berlin's legal caution as holding NATO back."
-          },
-          {
-            "name": "Brussels Signal",
-            "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/12/kallas-says-russia-must-pay-a-price-for-every-hybrid-attack/",
-            "note": "Focuses on Kallas's hard line on Russian sabotage and her exclusion from peace-talk teams."
+            "url": "https://www.ilgiornale.it/news/europa/meloni-faccia-a-faccia-con-von-der-leyen-la-partita-sui-miliardi-dellue-e-le-condizioni-dellitalia/",
+            "note": "Frames the meeting as Italy setting terms in a battle over EU billions."
           }
         ]
       },
-      "differ": "Left-leaning outlets frame the shoot-down idea mainly as an escalation risk exposing allied disunity; right-leaning ones frame it as justified deterrence that hesitant capitals are slowing.",
+      "differ": "Left-leaning outlets emphasise deadlock and political manoeuvring; right-leaning outlets present Meloni as firmly defending national interests and securing results.",
       "sources": [
         {
           "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/02/rubio-says-not-controversial-if-poland-wants-to-shoot-down-russian-missiles-over-ukraine"
-        },
-        {
-          "name": "RTÉ (Reuters/AFP)",
-          "url": "https://www.rte.ie/news/ukraine/2026/1202/1601406-nato-alliance-meeting-brussels/"
-        },
-        {
-          "name": "Washington Post",
-          "url": "https://www.washingtonpost.com/world/2026/12/02/rubio-warns-growing-risk-war-ukraine-spreading-other-countries/"
-        }
-      ]
-    },
-    {
-      "topic": "Migration · Home affairs Council",
-      "title": "EU interior ministers meet on Russian visa curbs and the 2027 migrant-solidarity pool",
-      "summary": "Interior ministers gather in Brussels on 3 December for the last Justice and Home Affairs Council of Ireland's presidency. The presidency has tabled eight non-binding measures to tighten visas for Russian tourists, athletes and soldiers, citing a run of sabotage and other hybrid incidents blamed on Moscow; around 478,000 Russian tourist visas were issued last year, mostly by France, Italy and Spain. Ministers also aim to agree the size and national shares of the 2027 solidarity pool under the migration pact, with deductions for several states; a diplomatic source cited about 30,000 relocations as the legal minimum. Reporting notes that this year's pledges were far from met, with only a small number of relocations actually carried out.",
-      "why": "The meeting tests whether the EU can turn security alarm over Russia into a common visa line, and whether the migration pact's solidarity mechanism can work in its second year.",
-      "left": {
-        "angle": "Centre-left coverage frames the solidarity pool as a gap between promises and delivery, stressing that relocation pledges went largely unmet, that Germany chose take-backs instead, and that deaths at sea rose even as irregular entries fell. Rights groups are quoted on the system's fragility.",
-        "outlets": [
-          {
-            "name": "EUobserver",
-            "lean": "Centre-left",
-            "url": "https://euobserver.com/253146/eu-home-affairs-ministers-bid-for-pact-on-migrant-sharing-and-financing/",
-            "note": "Leads on reluctance to share asylum seekers and the shortfall against last year's targets."
-          }
-        ]
-      },
-      "right": {
-        "angle": "No right-leaning take on this week's Council was found at the time of writing. For context only, earlier Brussels Signal coverage of last year's December deal framed the pact as a tightening of migration policy that nonetheless pushes Brussels-led burden-sharing.",
-        "outlets": [
-          {
-            "name": "Brussels Signal (earlier, Dec 2025)",
-            "lean": "Right",
-            "url": "https://brusselssignal.eu/2025/12/eu-tightens-migration-policies-with-jha-council-deal/",
-            "note": "Earlier coverage of the 2025 JHA deal, not of this week's meeting."
-          }
-        ]
-      },
-      "differ": "The available left-leaning coverage questions whether solidarity is real in practice; a current right-leaning framing of this meeting was not found.",
-      "sources": [
-        {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/02/rise-in-hybrid-attacks-drives-eu-push-to-curb-visas-for-russians"
-        },
-        {
-          "name": "Agence Europe",
-          "url": "https://agenceurope.eu/en/bulletin/article/13995/13/home-affairs-ministers-to-discuss-russian-visas-solidarity-pool-and-migrant-readmissions"
-        },
-        {
-          "name": "Kyiv Post",
-          "url": "https://www.kyivpost.com/post/91910"
-        }
-      ]
-    },
-    {
-      "topic": "Member states · France & Italy",
-      "title": "Le Pen to meet Meloni in Rome as the European right eyes 2027 elections",
-      "summary": "Marine Le Pen will meet Italian Prime Minister Giorgia Meloni in Rome on Sunday 6 December and speak at Atreju, the annual festival of Meloni's Brothers of Italy, the National Rally confirmed on 1 December. She is also expected to see Matteo Salvini, while Vox leader Santiago Abascal speaks later in the festival. The two leaders have been at odds for years over Ukraine, Russia and their dealings with Brussels, and sit in different European Parliament groups (ECR and Patriots for Europe). Le Pen leads polls for France's presidential election in April 2027 and has pledged to end aid to Kyiv and cut France's EU budget contribution; Italy votes in 2027 too.",
-      "why": "A rapprochement between the EU's most powerful national-conservative leader and the front-runner for the French presidency could reshape alliances in the Council and Parliament after 2027.",
-      "left": {
-        "angle": "No direct take from the listed left-leaning outlets was found at the time of writing. Italian reporting citing la Repubblica describes the thaw as electoral calculation, with parallel campaigns timed to the French calendar, but the original article could not be accessed here.",
-        "outlets": []
-      },
-      "right": {
-        "angle": "Right-leaning coverage presents the meeting as a credibility boost for Le Pen and a possible change of course for the EU, foregrounding her budget and immigration pledges. It plays down the Ukraine divide and notes only briefly unease in Salvini's League.",
-        "outlets": [
-          {
-            "name": "Brussels Signal",
-            "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/12/le-pen-heads-to-rome-to-discuss-a-change-of-course-for-the-eu-with-meloni/",
-            "note": "Frames the trip as a step towards a realigned, EU-critical right."
-          },
-          {
-            "name": "Europe 1",
-            "lean": "Right",
-            "url": "https://www.europe1.fr/international/apres-la-distance-le-rapprochement-marine-le-pen-et-giorgia-meloni-se-rencontrent-ce-week-end-un-gage-de-credibilite-pour-la-candidate-du-rn-1249289",
-            "note": "Headline casts the meeting as a pledge of credibility for the RN candidate."
-          },
-          {
-            "name": "Le JDD",
-            "lean": "Right",
-            "url": "https://www.lejdd.fr/politique/presidentielle-marine-le-pen-rencontrera-giorgia-meloni-ce-dimanche-en-italie-190173",
-            "note": "Treats the Rome meeting through the lens of Le Pen's presidential campaign."
-          }
-        ]
-      },
-      "differ": "Right-leaning outlets frame the meeting as a sign of rising legitimacy and a new EU direction; centrist and wire coverage puts more weight on the unresolved Ukraine and EU-budget rifts between the two.",
-      "sources": [
-        {
-          "name": "Reuters (via Internazionale)",
-          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/01/le-pen-to-meet-meloni-in-rome-on-sunday-national-rally-official-says"
-        },
-        {
-          "name": "Euronews (via Yahoo)",
-          "url": "https://sg.news.yahoo.com/le-pen-share-rome-stage-085102508.html"
+          "url": "https://www.euronews.com/2026/12/04/meloni-to-von-der-leyen-eu-2028-2034-budget-must-be-more-balanced"
         },
         {
           "name": "ANSA",
-          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/01/le-pen-e-abascal-ad-atreju-tra-gli-ospiti-internazionali-della-festa-di-fdi_a82742d7-7c6d-4e10-8032-b04d88dca2db.html"
-        },
-        {
-          "name": "Open",
-          "url": "https://www.open.online/2026/12/02/giorgia-meloni-marine-le-pen-atreju-vannacci-salvini/"
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/03/fonti-chigi-meloni-a-von-der-leyen-serve-accordo-equilibrato-sul_be20bbe3-891c-4cd9-8887-938cc1d68abc.html"
         }
       ]
     },
     {
-      "topic": "Energy · Security of supply",
-      "title": "Commission proposes replacing the 90% gas-storage target with a risk-based system",
-      "summary": "On 2 December the Commission unveiled an energy security package that would let the mandatory 90% gas-storage filling target lapse when the current rules end in 2027. It would be replaced by joint national risk assessments and an obligation on suppliers to cover protected customers such as households, small businesses and hospitals. The move follows Germany's decision to drop its own filling rules in favour of a strategic reserve. EU storage stood at roughly 72% in October, the lowest start-of-winter level since 2011, and Energy Commissioner Dan Jørgensen said the new approach would reflect national needs rather than one rule for all.",
-      "why": "The gas-storage mandate was a centrepiece of the EU's response to the 2022 energy crisis; dropping it shifts risk from governments to markets and suppliers at a time of tight supply.",
+      "topic": "France · Foreign policy",
+      "title": "Le Pen says she would withdraw France's recognition of a Palestinian state if elected",
+      "summary": "Marine Le Pen told reporters on 3 December that, if she wins the 2027 presidential election, she would revoke the recognition of Palestine that Emmanuel Macron granted in September 2025. She said she still backs a two-state solution but would recognise Palestine only once it is no longer controlled by Hamas, arguing Macron's move had strengthened the group. More than 150 countries recognise Palestine; Israel and the US criticised France's decision at the time. Le Pen leads polls for the April 2027 vote.",
+      "why": "France was the leading EU voice behind the 2025 wave of recognitions; a reversal by a future French president would reshape the EU's already divided Middle East stance.",
       "left": {
-        "angle": "Centre-left coverage leads with the timing, stressing that the target is being scrapped despite near-record-low stocks. It questions the Commission's assumption of falling gas demand and highlights the exposure of landlocked states such as Hungary, Slovakia and Austria.",
+        "angle": "Lean-left coverage reports the pledge straight but surrounds it with context on settlement growth since Oslo and on the National Rally's efforts to shed its antisemitic legacy, including a fresh row over past posts attributed to Jordan Bardella.",
         "outlets": [
           {
-            "name": "EUobserver",
-            "lean": "Centre-left",
-            "url": "https://euobserver.com/253074/eu-commission-scraps-gas-storage-target-despite-record-low-stocks-ahead-of-winter",
-            "note": "Critical of the decision, citing analysts who doubt demand is really declining."
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/3/le-pen-vows-to-revoke-frances-recognition-of-palestinian-state-if-elected",
+            "note": "Pairs the pledge with occupation figures and scrutiny of the party's past."
           }
         ]
       },
       "right": {
-        "angle": "No right-leaning take on the 2 December proposal was found at the time of writing. Earlier right-leaning coverage, from September, was sceptical of Brussels' reassurances that supply was stable despite depleted reserves.",
+        "angle": "Right-leaning French coverage presents the move as a clear campaign commitment and a break with Macron's diplomacy, leading with the presidential framing. We could only read the headline, not the full article.",
         "outlets": [
           {
-            "name": "Brussels Signal (earlier, Sep 2026)",
+            "name": "Le JDD",
             "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/09/brussels-insists-eu-gas-supply-is-stable-despite-depleted-reserves/",
-            "note": "Earlier piece doubting official calm over low storage, not about this proposal."
+            "url": "https://www.lejdd.fr/politique/presidentielle-marine-le-pen-denoncera-la-reconnaissance-de-letat-palestinien-en-cas-de-victoire-190371",
+            "note": "Headline casts it as a firm presidential promise to renounce the recognition."
           }
         ]
       },
-      "differ": "The left-leaning take questions the safety of loosening rules in a tight winter; the only right-leaning coverage found predates the proposal and was likewise sceptical of Brussels' assurances.",
+      "differ": "Left-leaning coverage weighs the pledge against the situation on the ground and the RN's past; right-leaning coverage treats it as a straightforward policy marker for 2027.",
       "sources": [
         {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/02/eu-to-scrap-mandatory-gas-storage-targets-in-energy-security-overhaul"
+          "name": "France 24 (AFP)",
+          "url": "https://www.france24.com/en/live-news/20261203-le-pen-says-would-revoke-french-recognition-of-palestinian-state-if-elected-president"
         },
         {
-          "name": "European Commission",
-          "url": "https://commission.europa.eu/news-and-media/news/future-proofing-europes-energy-system-2026-12-02_en"
-        },
-        {
-          "name": "Bloomberg",
-          "url": "https://bloomberg.com/news/articles/2026-12-02/eu-to-end-gas-storage-targets-in-shift-to-market-led-system"
+          "name": "LCP",
+          "url": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d"
         }
       ]
     }
@@ -202,10 +179,22 @@
     "left": [],
     "right": [
       {
-        "title": "Belgium naturalises record number of foreigners",
+        "title": "Belgium naturalises record number of foreigners, led by Moroccans",
         "outlet": "Brussels Signal",
         "lean": "Right",
         "url": "https://brusselssignal.eu/2026/12/belgium-naturalises-record-number-of-foreigners-led-by-moroccans/"
+      },
+      {
+        "title": "Foreign nationals make up 84 per cent of France's shelter residents",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/foreign-nationals-make-up-84-per-cent-of-frances-shelter-residents/"
+      },
+      {
+        "title": "Burnham vows not to 'break bread' with Marine Le Pen if she wins French presidency",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/burnham-vows-not-to-break-bread-with-marine-le-pen-if-she-wins-french-presidency/"
       }
     ]
   }

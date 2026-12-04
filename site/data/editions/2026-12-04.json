@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T05:37:58Z",
+  "mode": "written",
+  "topline": "EU ministers settle a slimmed-down 2027 migrant-solidarity pool; the 27 pledge to cut Russian visas as Estonia shuts its border; Meloni presses von der Leyen for a 'balanced' 2028-34 budget; Le Pen vows to undo France's recognition of Palestine.",
+  "stories": [
+    {
+      "topic": "Migration · Solidarity pool",
+      "title": "Interior ministers set 2027 migrant-sharing pool, but few states offer to take people in",
+      "summary": "At the Justice and Home Affairs Council on 3 December, ministers agreed a 2027 solidarity pool under the Migration Pact with a reference figure of 30,000 relocations or up to €600 million in payments, below the Commission's proposed 35,000. Spain, Italy, Greece and Cyprus are the beneficiaries. Only Germany (5,000), France (about 4,750), Romania (about 950), Malta and Bulgaria offered relocation places, around 11,000 in all; most others chose to pay €20,000 per person instead. Poland, Austria, Croatia, Czechia and Estonia were fully exempted, with Bulgaria partly exempt. The final distribution key still needs legal checks in the coming weeks.",
+      "why": "The pool is the core 'solidarity' trade-off of the Migration Pact, and the gap between the headline figure and actual pledges shows how thin the burden-sharing remains in its second year.",
+      "left": {
+        "angle": "Centre-left coverage leads with how few governments are willing to host asylum seekers, putting 'solidarity' in scare quotes and stressing that the same southern arrival states keep carrying the load. Exemptions for eastern states are presented as part of a pattern of buying out of responsibility.",
+        "outlets": [
+          {
+            "name": "EUobserver",
+            "lean": "Centre-left",
+            "url": "https://euobserver.com/253564/most-eu-states-pay-to-avoid-hosting-migrants-in-2027-under-so-called-solidarity-mechanism/",
+            "note": "Stresses that France, Germany and Romania alone offered places while most others pay to opt out."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Centre-right Spanish coverage frames the deal as a minimal pact whose real relocation numbers fall far short of the advertised 30,000, highlighting that only around 1,300 people were moved under the 2026 pool. It also notes Spain chose to pay rather than receive, and that its interior minister called himself reasonably satisfied.",
+        "outlets": [
+          {
+            "name": "El Español",
+            "lean": "Centre-right",
+            "url": "https://www.elespanol.com/mundo/europa/20261203/ue-rebaja-apenas-plazas-repartir-refugiados-espana-italia-grecia/1003744482777_0.html",
+            "note": "Leads with the pool shrinking to about 11,000 real places and Spain opting for cash."
+          }
+        ]
+      },
+      "differ": "Left-leaning coverage treats the result as a failure of solidarity toward frontline states; right-leaning coverage focuses on the mechanism's weak delivery and on national exemptions as a win for sovereignty.",
+      "sources": [
+        {
+          "name": "Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/03/pact-on-migration-and-asylum-council-agrees-on-solidarity-contributions-for-2027/"
+        },
+        {
+          "name": "Notes from Poland",
+          "url": "https://notesfrompoland.com/2026/12/03/poland-exempted-from-migrant-relocations-by-eu-for-a-further-year/"
+        },
+        {
+          "name": "Infobae (Europa Press)",
+          "url": "https://www.infobae.com/america/agencias/2026/12/03/los-27-pactan-reubicar-hasta-30000-migrantes-de-espana-y-3-paises-mas-o-compensar-con-hasta-600-millones-en-ayudas/"
+        }
+      ]
+    },
+    {
+      "topic": "Security · Russia & Schengen",
+      "title": "EU pledges to cut Russian visas 'to the minimum' as Estonia closes its land border",
+      "summary": "Interior ministers on 3 December agreed eight non-binding commitments, proposed by the Irish presidency, to reduce Schengen visas for Russians to a minimum, targeting tourists, athletes and former combatants and adding Schengen-wide security alerts; a Visa Code revision is due in early 2027. Visas issued to Russians had climbed from about 462,000 in 2023 to roughly 632,000 in 2025, with France, Italy and Spain issuing most. The move follows Estonia's closure of all road crossings with Russia from 30 November for at least six months, after a foiled arson attack on drone maker Threod Systems that Tallinn blames on Russian military intelligence. Estonian Foreign Minister Margus Tsahkna urged allies to follow suit; Moscow called the closure an anti-Russian stunt.",
+      "why": "Hybrid attacks are pushing the EU toward collective restrictions on Russian travel, testing how far Schengen states are willing to align policies that have so far been set nationally.",
+      "left": {
+        "angle": "Lean-left international coverage explains Estonia's decision in measured terms, giving Tallinn's security rationale first, then analysts and the Kremlin's reply. It adds context on how little cross-border traffic and trade remained and on the human cost for divided families.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia",
+            "note": "Explainer weighing Estonia's sabotage claims, falling crossings and Moscow's response."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage frames the closure as a NATO ally sounding the alarm, leading with Estonian warnings that open borders make Europe less safe and that others may follow. Russian protests appear mainly as a counterpoint.",
+        "outlets": [
+          {
+            "name": "Fox News",
+            "lean": "Right",
+            "url": "https://www.foxnews.com/world/nato-ally-shuts-border-russia-warns-european-nations-follow-suit",
+            "note": "Leads with Tallinn's warning to other Europeans and Moscow's 'Iron Curtain' jibe."
+          }
+        ]
+      },
+      "differ": "Left-leaning outlets present the border and visa moves as a contested security response with costs; right-leaning outlets present them as an overdue stand against Russian aggression.",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/eu-agrees-on-8-steps-to-choke-off-schengen-visas-for-russians/"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/03/europe-mulls-rolling-out-the-unwelcome-mat-for-russian-visitors"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://euronews.com/2026/12/02/russia-is-attacking-europe-estonian-foreign-minister-calls-for-wider-border-closures"
+        }
+      ]
+    },
+    {
+      "topic": "Budget · MFF 2028-2034",
+      "title": "Meloni tells von der Leyen Italy wants a 'balanced' long-term budget before the December summit",
+      "summary": "Ursula von der Leyen met Giorgia Meloni for about an hour at Palazzo Chigi on 3 December to discuss the 2028-2034 EU budget. Meloni asked for a deal that protects cohesion and farm funding; Italian government sources say Council President Costa's revised plan, about 10% below the Commission's and around €1.78 trillion, would worsen Italy's net position by more than €20 billion. Meloni also questioned automatic future funding for Ukraine within the budget. The Commission certified all 572 targets of Italy's recovery plan, unlocking a final €28.4 billion. Leaders aim for a deal at the European Council on 17-18 December.",
+      "why": "Italy is a net contributor whose backing is needed for the unanimous budget deal, and the talks are tied to the unresolved €45 billion Ukraine funding question.",
+      "left": {
+        "angle": "Left-leaning Italian papers describe the meeting as a stalemate, presenting Meloni's red lines as obstruction rather than negotiation. Commentary casts both leaders as opportunists: Meloni riding a rightward European tide, von der Leyen needing her as a bridge to the right.",
+        "outlets": [
+          {
+            "name": "il manifesto",
+            "lean": "Left",
+            "url": "https://ilmanifesto.it/meloni-detta-le-sue-linee-rosse-stallo-con-von-der-leyen",
+            "note": "Leads with 'deadlock' and calls the budget row a farce."
+          },
+          {
+            "name": "Domani",
+            "lean": "Centre-left",
+            "url": "https://www.editorialedomani.it/politica/europa/meloni-von-der-leyen-perche-si-incontrano-domani-roma-jezven6z",
+            "note": "Analysis arguing the visit serves both leaders' political interests beyond the budget."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage reads like a government readout: it leads with Italy's conditions on cohesion, agriculture and fair burden-sharing, and celebrates the recovery-plan payout. The Commission's view appears mainly via von der Leyen's own social-media post.",
+        "outlets": [
+          {
+            "name": "Il Giornale",
+            "lean": "Right",
+            "url": "https://www.ilgiornale.it/news/europa/meloni-faccia-a-faccia-con-von-der-leyen-la-partita-sui-miliardi-dellue-e-le-condizioni-dellitalia/",
+            "note": "Frames the meeting as Italy setting terms in a battle over EU billions."
+          }
+        ]
+      },
+      "differ": "Left-leaning outlets emphasise deadlock and political manoeuvring; right-leaning outlets present Meloni as firmly defending national interests and securing results.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/04/meloni-to-von-der-leyen-eu-2028-2034-budget-must-be-more-balanced"
+        },
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/03/fonti-chigi-meloni-a-von-der-leyen-serve-accordo-equilibrato-sul_be20bbe3-891c-4cd9-8887-938cc1d68abc.html"
+        }
+      ]
+    },
+    {
+      "topic": "France · Foreign policy",
+      "title": "Le Pen says she would withdraw France's recognition of a Palestinian state if elected",
+      "summary": "Marine Le Pen told reporters on 3 December that, if she wins the 2027 presidential election, she would revoke the recognition of Palestine that Emmanuel Macron granted in September 2025. She said she still backs a two-state solution but would recognise Palestine only once it is no longer controlled by Hamas, arguing Macron's move had strengthened the group. More than 150 countries recognise Palestine; Israel and the US criticised France's decision at the time. Le Pen leads polls for the April 2027 vote.",
+      "why": "France was the leading EU voice behind the 2025 wave of recognitions; a reversal by a future French president would reshape the EU's already divided Middle East stance.",
+      "left": {
+        "angle": "Lean-left coverage reports the pledge straight but surrounds it with context on settlement growth since Oslo and on the National Rally's efforts to shed its antisemitic legacy, including a fresh row over past posts attributed to Jordan Bardella.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/3/le-pen-vows-to-revoke-frances-recognition-of-palestinian-state-if-elected",
+            "note": "Pairs the pledge with occupation figures and scrutiny of the party's past."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning French coverage presents the move as a clear campaign commitment and a break with Macron's diplomacy, leading with the presidential framing. We could only read the headline, not the full article.",
+        "outlets": [
+          {
+            "name": "Le JDD",
+            "lean": "Right",
+            "url": "https://www.lejdd.fr/politique/presidentielle-marine-le-pen-denoncera-la-reconnaissance-de-letat-palestinien-en-cas-de-victoire-190371",
+            "note": "Headline casts it as a firm presidential promise to renounce the recognition."
+          }
+        ]
+      },
+      "differ": "Left-leaning coverage weighs the pledge against the situation on the ground and the RN's past; right-leaning coverage treats it as a straightforward policy marker for 2027.",
+      "sources": [
+        {
+          "name": "France 24 (AFP)",
+          "url": "https://www.france24.com/en/live-news/20261203-le-pen-says-would-revoke-french-recognition-of-palestinian-state-if-elected-president"
+        },
+        {
+          "name": "LCP",
+          "url": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [],
+    "right": [
+      {
+        "title": "Belgium naturalises record number of foreigners, led by Moroccans",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/belgium-naturalises-record-number-of-foreigners-led-by-moroccans/"
+      },
+      {
+        "title": "Foreign nationals make up 84 per cent of France's shelter residents",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/foreign-nationals-make-up-84-per-cent-of-frances-shelter-residents/"
+      },
+      {
+        "title": "Burnham vows not to 'break bread' with Marine Le Pen if she wins French presidency",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/burnham-vows-not-to-break-bread-with-marine-le-pen-if-she-wins-french-presidency/"
+      }
+    ]
+  }
+}
