@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T05:38:08Z",
+  "mode": "written",
+  "topline": "Forty countries meeting in Paris pledge to board more of Russia's shadow-fleet tankers; Brussels says Meta broke the DSA over scam ads; Hungary's new government defends its wealth tax; Denmark signs up to French nuclear-deterrence cooperation.",
+  "stories": [
+    {
+      "topic": "Russia · Sanctions & shadow fleet",
+      "title": "Forty countries pledge in Paris to board and inspect more of Russia's shadow-fleet tankers",
+      "summary": "France and the UK co-hosted a ministerial conference in Paris on 4 December with around 40 countries, plus Ukraine's foreign minister Andrii Sybiha and EU foreign-policy chief Kaja Kallas. A joint statement commits signatories to coordinate more boardings, controls and inspections, and to work on curbing Russia's imports of refined petroleum products from third countries, including by targeting flag, insurance and port-service providers. The EU has now listed more than 670 vessels and the UK about 655; France says it has carried out six of the roughly 18 boardings so far, and the EU's Atalanta naval mission made its first such boarding in the Arabian Sea this week. French foreign minister Jean-Noël Barrot said he hopes the EU's 22nd sanctions package passes before year-end, though some member states still oppose it. The statement set no timetable and named no extra naval resources; the Kremlin called the fuel-import curbs 'banditry'.",
+      "why": "Shadow-fleet tankers carry most of Russia's seaborne oil, so enforcement at sea is now the EU's main lever on Moscow's war revenue, and it feeds directly into the fight over the 22nd sanctions package.",
+      "left": {
+        "angle": "Lean-left international coverage leads with the allied vow and the human cost of the oil trade, giving prominence to Kyiv's argument that every escaping tanker funds attacks on Ukrainians. It also reports the Kremlin's angry reaction and notes that the next EU sanctions package still faces resistance inside the bloc.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet",
+            "note": "Leads with the joint pledge, foregrounds Sybiha's war-funding argument and Peskov's 'banditry' response."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Conservative US commentary welcomes the crackdown but frames it as overdue, arguing Europe should have moved against the tankers years ago. It dwells on the sanctions-evasion mechanics and the Atalanta boarding's links to Iran and China, and is sceptical that a few dozen boardings dent a fleet of hundreds when seized ships are sometimes released after a fine.",
+        "outlets": [
+          {
+            "name": "Hot Air",
+            "lean": "Right",
+            "url": "https://hotair.com/john-s-2/2026/12/04/can-the-eu-clamp-down-on-russias-shadow-fleet-n3821612",
+            "note": "Asks whether the EU can really clamp down, calling the decision years late."
+          }
+        ]
+      },
+      "differ": "Left-leaning coverage centres Ukraine's victims and the EU's internal split; right-leaning commentary backs tougher action but stresses Europe's slowness and the small scale of enforcement so far.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/04/russias-shadow-fleet-france-and-britain-rally-the-eu-and-allies-to-step-up-pressure-on-mos"
+        },
+        {
+          "name": "AP (via ABC News)",
+          "url": "https://abcnews.com/International/wireStory/european-leaders-meet-paris-aim-russias-shadow-fleet-138659217"
+        }
+      ]
+    },
+    {
+      "topic": "Digital · DSA & Meta",
+      "title": "Commission preliminarily finds Meta in breach of the DSA over scam ads on Facebook and Instagram",
+      "summary": "On 3 December the European Commission issued preliminary findings that Meta breached the Digital Services Act by failing to properly assess and mitigate the risk of scam advertising on Facebook and Instagram, including AI-generated deepfakes of public figures promoting fake investments. The case, opened in April 2024, also faults weak detection of fake accounts and clumsy reporting tools; the Commission wants proactive detection and a way to report scam ads at scale. Europeans lost an estimated €4.2 billion to payment fraud in 2025. Meta 'firmly' rejects the findings, saying it removed over 159 million scam ads in the past year, 92% before any user report, and 16 million accounts tied to scam centres. If confirmed, a fine could reach 6% of global turnover.",
+      "why": "It is one of the Commission's most consequential DSA cases against a US platform, landing amid transatlantic tension over EU tech enforcement and US tariff threats.",
+      "left": {
+        "angle": "Centre-left Brussels coverage leads with the regulator's accusation that Meta 'failed to learn' and has left its risk reports largely unchanged since the DSA began. It stresses consumer losses and a Commission claim that nearly one in three Meta ads points to scams, phishing or malware, quoting consumer groups who see a systemic problem; Meta's rebuttal gets brief mention.",
+        "outlets": [
+          {
+            "name": "EUobserver",
+            "lean": "Centre-left",
+            "url": "https://euobserver.com/253372/eu-commission-says-meta-failed-to-learn-from-years-of-scam-ads-on-instagram-and-facebook/",
+            "note": "Frames Meta as a repeat offender and leans on consumer-loss figures."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning Brussels coverage reports the 'billions' of scam-ad views and does a back-of-envelope calculation of a theoretical fine above $12 billion, but gives Meta's removal statistics and its rejection of the findings ample space. It places the case squarely in the wider Brussels–Washington friction over the DSA.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/brussels-charges-meta-with-dsa-breach-over-billions-of-scam-ad-views-on-facebook-and-instagram/",
+            "note": "'Brussels charges Meta' framing, with heavy emphasis on fine size and US–EU tension."
+          }
+        ]
+      },
+      "differ": "The left side presents a consumer-protection failure by a platform that won't change; the right side treats it as another Brussels-versus-Big-Tech clash and gives more weight to Meta's defence.",
+      "sources": [
+        {
+          "name": "European Commission",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670"
+        },
+        {
+          "name": "AFP (via Yahoo Finance)",
+          "url": "https://uk.finance.yahoo.com/news/eu-says-meta-failing-protect-111746795.html"
+        }
+      ]
+    },
+    {
+      "topic": "Hungary · Tax policy",
+      "title": "Hungary's economy minister defends new wealth tax as critics warn of capital flight",
+      "summary": "In a Brussels interview on 4 December, Hungarian economy minister István Kapitány backed the Tisza government's new wealth tax and said he would gladly pay it himself. The levy is 1% a year on net assets above HUF 1 billion (about €2.7 million), rising to 1.5% above HUF 100 billion, with a 15% exit tax on unrealised gains for those who move wealth abroad; revenue is earmarked for social spending and tax cuts for below-average earners. Parliament approved the wider package on 24 November, which also doubles the flat KATA tax for full-time self-employed people from 50,000 to 100,000 forints a month, its first rise since 2013. Business associations warn of lost competitiveness, accountants call parts of it unconstitutional, and Fidesz brands it a leftist tool. Expected yield is put at about HUF 200 billion a year, below earlier government forecasts.",
+      "why": "Hungary is the first EU state in years to introduce a broad tax on the very rich, making it a live test case for the Zucman-style wealth-tax debate across Europe.",
+      "left": {
+        "angle": "No left-leaning outlet coverage of this week's developments turned up in our search. Earlier progressive commentary has presented Hungary's wealth tax as a sign that taxing the super-rich is going mainstream, and as a way to target Orbán-era fortunes.",
+        "outlets": []
+      },
+      "right": {
+        "angle": "Right-leaning coverage leads with the doubling of the flat tax on more than 120,000 self-employed workers and sets it against what it calls easier terms for the 'super-rich', such as interest-free instalments on the exit tax and the exclusion of cash and deposits. It highlights that projected wealth-tax revenue falls well short of what Péter Magyar promised, while noting the government's argument that the small-business scheme is being widened.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/hungary-doubles-flat-tax-on-self-employed-while-easing-terms-for-super-rich/",
+            "note": "Frames the package as squeezing small taxpayers while softening the wealth tax."
+          }
+        ]
+      },
+      "differ": "Supporters frame the tax as a fairness measure aimed at oligarch wealth; right-leaning coverage turns the focus to the burden on the self-employed and the gap between promised and expected revenue.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/04/hungarys-economy-minister-backs-controversial-wealth-tax-pledges-to-pay-it-with-great-plea"
+        }
+      ]
+    },
+    {
+      "topic": "Defence · Nuclear deterrence",
+      "title": "Denmark signs declaration on nuclear-deterrence cooperation with France",
+      "summary": "Danish Prime Minister Mette Frederiksen and President Emmanuel Macron signed a declaration of intent in Paris on 3 December on cooperation around France's nuclear deterrent, a day after the Netherlands signed a similar text. It provides for joint training and exercises and better Danish access to intelligence, with first activities planned for early 2027. Frederiksen called it a milestone and cited Russian sabotage and cyberattacks in Europe. The Élysée says the arrangement complements NATO's nuclear mission; it transfers no control over French warheads and contains no explicit guarantee, and Denmark keeps its ban on nuclear weapons on its soil in peacetime. Around ten European countries have now joined the French initiative launched after Macron's offer in March.",
+      "why": "It extends Europe's own nuclear-deterrence network to the Nordic region at a time of doubts about the reliability of US protection.",
+      "left": {
+        "angle": "No left-leaning outlet coverage of the Danish signing turned up in our search; reporting found was largely wire copy and right-leaning commentary.",
+        "outlets": []
+      },
+      "right": {
+        "angle": "Right-leaning coverage presents Denmark as stepping under France's 'atomic umbrella' because of the Russian threat, but stresses the deal's limits: no shared trigger, no formal guarantee and no peacetime basing. It puts the signing in the context of a growing French-led club of around ten countries.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/denmark-signs-nuclear-deterrence-declaration-with-france/",
+            "note": "Welcomes the Russia-focused logic while spelling out what the declaration does not include."
+          }
+        ]
+      },
+      "differ": "With only right-leaning commentary and wire copy found, the contrast is mainly between official framing of a 'milestone' and the right-leaning focus on how limited the commitment is.",
+      "sources": [
+        {
+          "name": "dpa (via Der Tagesspiegel)",
+          "url": "https://www.tagesspiegel.de/internationales/dpa-absichtserklarung-danemark-kooperiert-mit-frankreich-bei-atomarer-abschreckung-16365625.html"
+        },
+        {
+          "name": "The Copenhagen Post",
+          "url": "https://cphpost.dk/2026-12-03/news/round-up/denmark-and-france-to-sign-nuclear-deterrence-cooperation-declaration/"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [],
+    "right": [
+      {
+        "title": "Four EU countries ask Brussels to protect oil refineries from its own climate regulations",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/four-eu-countries-ask-brussels-to-protect-oil-refineries-from-its-own-climate-regulations/"
+      },
+      {
+        "title": "Russia accused of helping Iran build intercontinental missiles capable of reaching Europe and the US",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/russia-accused-of-helping-iran-build-intercontinental-missiles-capable-of-reaching-europe-and-the-us/"
+      },
+      {
+        "title": "Greece plans first large emergency shelter since Second World War",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/greece-plans-first-large-emergency-shelter-since-second-world-war/"
+      },
+      {
+        "title": "Vox challenges Spanish business lobby over immigration and wages",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/vox-challenges-spanish-business-lobby-over-immigration-and-wages-good-for-keeping-wages-from-ever-rising/"
+      }
+    ]
+  }
+}
