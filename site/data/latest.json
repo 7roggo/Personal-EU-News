@@ -1,174 +1,209 @@
 {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T05:38:08Z",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T05:43:35Z",
   "mode": "written",
-  "topline": "Forty countries meeting in Paris pledge to board more of Russia's shadow-fleet tankers; Brussels says Meta broke the DSA over scam ads; Hungary's new government defends its wealth tax; Denmark signs up to French nuclear-deterrence cooperation.",
+  "topline": "Kallas says Russia's latest strikes on Ukraine may be war crimes; Moscow, London and Paris trade summons over a forged Macron–Burnham 'transcript'; four EU states seek protection for refineries as power prices spike; Canada's Mark Carney wins the 2027 Charlemagne Prize.",
   "stories": [
     {
-      "topic": "Russia · Sanctions & shadow fleet",
-      "title": "Forty countries pledge in Paris to board and inspect more of Russia's shadow-fleet tankers",
-      "summary": "France and the UK co-hosted a ministerial conference in Paris on 4 December with around 40 countries, plus Ukraine's foreign minister Andrii Sybiha and EU foreign-policy chief Kaja Kallas. A joint statement commits signatories to coordinate more boardings, controls and inspections, and to work on curbing Russia's imports of refined petroleum products from third countries, including by targeting flag, insurance and port-service providers. The EU has now listed more than 670 vessels and the UK about 655; France says it has carried out six of the roughly 18 boardings so far, and the EU's Atalanta naval mission made its first such boarding in the Arabian Sea this week. French foreign minister Jean-Noël Barrot said he hopes the EU's 22nd sanctions package passes before year-end, though some member states still oppose it. The statement set no timetable and named no extra naval resources; the Kremlin called the fuel-import curbs 'banditry'.",
-      "why": "Shadow-fleet tankers carry most of Russia's seaborne oil, so enforcement at sea is now the EU's main lever on Moscow's war revenue, and it feeds directly into the fight over the 22nd sanctions package.",
+      "topic": "Ukraine · Russian strikes",
+      "title": "Kallas says Russia's latest strikes on Ukrainian civilians could amount to war crimes",
+      "summary": "EU foreign-policy chief Kaja Kallas said on Saturday that Russia's recent attacks on residential areas, shopping centres and public infrastructure were indiscriminate and deliberate and could amount to war crimes. Overnight from Friday, Russia launched 123 long-range drones and 25 cruise missiles, according to President Zelenskyy, who said all the cruise missiles and most drones were downed but ballistic missiles got through. At least four people were killed in strikes on Kyiv and on Kaniv, where a Dnipro dam was damaged and closed to traffic; later tallies across the country ran higher. A drone also exploded near a Christmas tree in Zaporizhzhia, injuring five people including two young children. The EU says Ukraine has opened more than 200,000 investigations into alleged international crimes, and 18 member states are running their own probes.",
+      "why": "The statement comes as EU leaders head into a 17–18 December summit still without agreement on long-term Ukraine financing, and as Kyiv presses Europeans for more air-defence interceptors.",
       "left": {
-        "angle": "Lean-left international coverage leads with the allied vow and the human cost of the oil trade, giving prominence to Kyiv's argument that every escaping tanker funds attacks on Ukrainians. It also reports the Kremlin's angry reaction and notes that the next EU sanctions package still faces resistance inside the bloc.",
+        "angle": "Left-leaning coverage centres on the human toll and Ukraine's shortage of interceptors for ballistic missiles, relaying Zelenskyy's appeal for Patriot systems. Al Jazeera places the strikes within a widening winter air campaign and stalled US-led peace efforts, and gives Russia's claim that it hit military-industrial targets with attribution. Its main report does not dwell on the EU's war-crimes statement.",
         "outlets": [
           {
             "name": "Al Jazeera",
             "lean": "Lean left",
-            "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet",
-            "note": "Leads with the joint pledge, foregrounds Sybiha's war-funding argument and Peskov's 'banditry' response."
+            "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv",
+            "note": "Leads with casualties in Kyiv and Kaniv and the air-defence gap; notes Rubio's warning the war could spread."
           }
         ]
       },
       "right": {
-        "angle": "Conservative US commentary welcomes the crackdown but frames it as overdue, arguing Europe should have moved against the tankers years ago. It dwells on the sanctions-evasion mechanics and the Atalanta boarding's links to Iran and China, and is sceptical that a few dozen boardings dent a fleet of hundreds when seized ships are sometimes released after a fine.",
-        "outlets": [
-          {
-            "name": "Hot Air",
-            "lean": "Right",
-            "url": "https://hotair.com/john-s-2/2026/12/04/can-the-eu-clamp-down-on-russias-shadow-fleet-n3821612",
-            "note": "Asks whether the EU can really clamp down, calling the decision years late."
-          }
-        ]
+        "angle": "We could not find a distinct right-leaning take on Saturday's strikes or on Kallas's statement within the last day. Right-leaning outlets we checked were focused on other Russia stories, such as the deadly blast at a Russian nuclear-weapons research centre.",
+        "outlets": []
       },
-      "differ": "Left-leaning coverage centres Ukraine's victims and the EU's internal split; right-leaning commentary backs tougher action but stresses Europe's slowness and the small scale of enforcement so far.",
+      "differ": "Only one side's framing could be found today: it stresses civilian harm and Ukraine's need for air defence rather than the legal language coming from Brussels.",
       "sources": [
         {
           "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/04/russias-shadow-fleet-france-and-britain-rally-the-eu-and-allies-to-step-up-pressure-on-mos"
+          "url": "https://www.euronews.com/2026/12/05/eu-says-recent-russian-attacks-could-be-war-crimes-as-strikes-kill-four-in-ukraine"
         },
         {
-          "name": "AP (via ABC News)",
-          "url": "https://abcnews.com/International/wireStory/european-leaders-meet-paris-aim-russias-shadow-fleet-138659217"
+          "name": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/05/12-killed-by-russian-attacks-on-ukraine-key-dam-targeted-a812459"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/vile-brutal-russian-drone-targets-people-gathered-around-christmas-tree-in-zaporizhzhia/"
         }
       ]
     },
     {
-      "topic": "Digital · DSA & Meta",
-      "title": "Commission preliminarily finds Meta in breach of the DSA over scam ads on Facebook and Instagram",
-      "summary": "On 3 December the European Commission issued preliminary findings that Meta breached the Digital Services Act by failing to properly assess and mitigate the risk of scam advertising on Facebook and Instagram, including AI-generated deepfakes of public figures promoting fake investments. The case, opened in April 2024, also faults weak detection of fake accounts and clumsy reporting tools; the Commission wants proactive detection and a way to report scam ads at scale. Europeans lost an estimated €4.2 billion to payment fraud in 2025. Meta 'firmly' rejects the findings, saying it removed over 159 million scam ads in the past year, 92% before any user report, and 16 million accounts tied to scam centres. If confirmed, a fine could reach 6% of global turnover.",
-      "why": "It is one of the Commission's most consequential DSA cases against a US platform, landing amid transatlantic tension over EU tech enforcement and US tariff threats.",
+      "topic": "Security · Disinformation",
+      "title": "Russia, Britain and France trade diplomatic summons over a forged Macron–Burnham 'call transcript'",
+      "summary": "Russia summoned the British and French ambassadors over a purported transcript of a 16 October phone call in which UK Prime Minister Andy Burnham and President Emmanuel Macron supposedly discussed prolonging the war to 2029 and blockading Kaliningrad and Crimea. The text first appeared on an anonymous, newly created blog account and was then amplified by Russian state media; London and Paris say no such call took place and called it a crude forgery. UK ambassador Nigel Casey told reporters in Moscow it was a fake, while French Foreign Minister Jean-Noël Barrot summoned Russia's chargé d'affaires and called Moscow's move grotesque. Lavrov and Kremlin spokesman Peskov insisted the document was authentic.",
+      "why": "Analysts see the episode as an attempt to discredit France and Britain — and with them the EU's push for a seat at US-mediated Ukraine talks — at a sensitive moment in negotiations.",
       "left": {
-        "angle": "Centre-left Brussels coverage leads with the regulator's accusation that Meta 'failed to learn' and has left its risk reports largely unchanged since the DSA began. It stresses consumer losses and a Commission claim that nearly one in three Meta ads points to scams, phishing or malware, quoting consumer groups who see a systemic problem; Meta's rebuttal gets brief mention.",
+        "angle": "Left-leaning coverage takes an explainer approach, built around the document's unverified origins and the trail from an anonymous blog to Russian state media. Al Jazeera sets out both the British and French denials and the Russian officials' claims of authenticity, framing the row as a symptom of deep Russia–Europe mistrust amid stalled peace talks.",
         "outlets": [
           {
-            "name": "EUobserver",
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know",
+            "note": "'What we know' explainer weighing the denials against Moscow's claims."
+          }
+        ]
+      },
+      "right": {
+        "angle": "We could not find a distinct right-leaning take on the transcript row in the last day. Reports elsewhere say a Le Figaro journalist was approached on Signal in an attempt to plant the text, but we did not see the paper's own coverage.",
+        "outlets": []
+      },
+      "differ": "The available coverage treats the transcript as disinformation and focuses on its provenance; no contrasting right-leaning framing surfaced.",
+      "sources": [
+        {
+          "name": "SBS News / Reuters",
+          "url": "https://www.sbs.com.au/news/article/russia-summons-uk-france-ambassadors-fake-macron-burnham-call-transcript/xjlb2tp1y"
+        },
+        {
+          "name": "RFE/RL",
+          "url": "https://www.rferl.org/a/uk-france-call-macron-burnham-transcript-fake-moscow-calls-it-highly-problematic/33913311.html"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/alleged-macron-burnham-call-what-is-moscow-trying-to-achieve"
+        },
+        {
+          "name": "PBS NewsHour / AP",
+          "url": "https://www.pbs.org/newshour/world/russia-complains-to-uk-and-france-over-alleged-macron-burnham-transcript-branded-as-a-fake"
+        }
+      ]
+    },
+    {
+      "topic": "Energy · Refineries & power prices",
+      "title": "Four EU states ask Brussels to shield oil refineries as a cold, windless spell sends power prices soaring",
+      "summary": "Italy, Czechia and Poland, backed by Germany, tabled a paper at the 3 December Competitiveness Council asking the Commission for a strategy to protect European refining capacity for energy and defence security. They want refining kept spread across the continent, guaranteed emergency fuel supplies, a predictable regulatory framework and an emissions-trading system that reflects refineries' strategic role. Italy's industry minister Adolfo Urso argued the EU needs a plan for refineries in case of conflict. Separately, a cold snap with little wind pushed European wholesale electricity prices above €500/MWh, their highest in about four years, with German prices briefly far higher.",
+      "why": "The push adds to pressure from several capitals to soften or delay parts of the EU's climate rules, notably the ETS, just as an energy-price spike puts affordability back at the top of the agenda.",
+      "left": {
+        "angle": "We could not find a distinct left-leaning take on the refinery paper or the price spike in the last day. Coverage we found came mainly from trade and wire-based outlets reporting the facts.",
+        "outlets": []
+      },
+      "right": {
+        "angle": "Right-leaning coverage frames the refinery paper as evidence of a contradiction in EU policy: running down fossil production through climate rules while trying to protect what remains. Brussels Signal leans on industry data about lost refining capacity and pairs it with reporting on the power-price surge, presenting both as costs of Brussels' energy choices.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/four-eu-countries-ask-brussels-to-protect-oil-refineries-from-its-own-climate-regulations/",
+            "note": "Casts the request as member states protecting industry from Brussels' own climate rules."
+          },
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/european-electricity-prices-surge-past-e500-mwh-to-four-year-highs/",
+            "note": "Reports the four-year price high as a warning about supply security."
+          }
+        ]
+      },
+      "differ": "Right-leaning coverage reads both developments as a verdict on EU climate policy; no left-leaning framing surfaced for comparison today.",
+      "sources": [
+        {
+          "name": "Eunews",
+          "url": "https://www.eunews.it/en/2026/12/03/urso-in-brussels-we-need-an-eu-plan-for-refineries-in-the-event-of-conflicts/"
+        },
+        {
+          "name": "LaPresse",
+          "url": "https://uk.lapresse.it/world-en/2026/12/03/eu-italy-and-three-other-countries-call-for-a-strategy-to-boost-refinery-resilience/"
+        },
+        {
+          "name": "Balkan Green Energy News",
+          "url": "https://balkangreenenergynews.com/european-electricity-prices-surpass-eur-500-per-mwh-on-cold-spell-lack-of-wind/"
+        }
+      ]
+    },
+    {
+      "topic": "External relations · Canada",
+      "title": "Canadian Prime Minister Mark Carney named winner of the 2027 Charlemagne Prize",
+      "summary": "The Aachen-based Charlemagne Prize board said on Friday that Canadian Prime Minister Mark Carney will receive the 2027 award, making him the first Canadian laureate. The board credited him with strengthening ties between Canada and the EU and carrying European unity across the Atlantic at a time of strained relations with Washington. The prize, one of Europe's best-known honours for service to European integration, went to Commission President Ursula von der Leyen in 2025. It is usually presented in Aachen in the spring.",
+      "why": "The choice signals how far EU elites now see like-minded non-EU partners such as Canada as part of Europe's strategic response to US trade and security pressure.",
+      "left": {
+        "angle": "Centre-left coverage presents the award largely as a symbol of a transatlantic partnership being rebuilt with Canada rather than the US, and of Carney's standing as a defender of multilateralism.",
+        "outlets": [
+          {
+            "name": "Der Standard",
             "lean": "Centre-left",
-            "url": "https://euobserver.com/253372/eu-commission-says-meta-failed-to-learn-from-years-of-scam-ads-on-instagram-and-facebook/",
-            "note": "Frames Meta as a repeat offender and leans on consumer-loss figures."
+            "url": "https://www.derstandard.at/story/3000000352753/kanadischer-regierungschef-carney-erhaelt-karlpreis-2027?rank=1",
+            "note": "Straight report on the award, highlighting Canada's closer ties with Europe."
           }
         ]
       },
       "right": {
-        "angle": "Right-leaning Brussels coverage reports the 'billions' of scam-ad views and does a back-of-envelope calculation of a theoretical fine above $12 billion, but gives Meta's removal statistics and its rejection of the findings ample space. It places the case squarely in the wider Brussels–Washington friction over the DSA.",
-        "outlets": [
-          {
-            "name": "Brussels Signal",
-            "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/12/brussels-charges-meta-with-dsa-breach-over-billions-of-scam-ad-views-on-facebook-and-instagram/",
-            "note": "'Brussels charges Meta' framing, with heavy emphasis on fine size and US–EU tension."
-          }
-        ]
-      },
-      "differ": "The left side presents a consumer-protection failure by a platform that won't change; the right side treats it as another Brussels-versus-Big-Tech clash and gives more weight to Meta's defence.",
-      "sources": [
-        {
-          "name": "European Commission",
-          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670"
-        },
-        {
-          "name": "AFP (via Yahoo Finance)",
-          "url": "https://uk.finance.yahoo.com/news/eu-says-meta-failing-protect-111746795.html"
-        }
-      ]
-    },
-    {
-      "topic": "Hungary · Tax policy",
-      "title": "Hungary's economy minister defends new wealth tax as critics warn of capital flight",
-      "summary": "In a Brussels interview on 4 December, Hungarian economy minister István Kapitány backed the Tisza government's new wealth tax and said he would gladly pay it himself. The levy is 1% a year on net assets above HUF 1 billion (about €2.7 million), rising to 1.5% above HUF 100 billion, with a 15% exit tax on unrealised gains for those who move wealth abroad; revenue is earmarked for social spending and tax cuts for below-average earners. Parliament approved the wider package on 24 November, which also doubles the flat KATA tax for full-time self-employed people from 50,000 to 100,000 forints a month, its first rise since 2013. Business associations warn of lost competitiveness, accountants call parts of it unconstitutional, and Fidesz brands it a leftist tool. Expected yield is put at about HUF 200 billion a year, below earlier government forecasts.",
-      "why": "Hungary is the first EU state in years to introduce a broad tax on the very rich, making it a live test case for the Zucman-style wealth-tax debate across Europe.",
-      "left": {
-        "angle": "No left-leaning outlet coverage of this week's developments turned up in our search. Earlier progressive commentary has presented Hungary's wealth tax as a sign that taxing the super-rich is going mainstream, and as a way to target Orbán-era fortunes.",
+        "angle": "We could not find a right-leaning take on Carney's award in the last day. When the prize went to von der Leyen in 2025, right-leaning outlets such as Brussels Signal highlighted MEPs' criticism of the choice, but that is earlier coverage of a different laureate.",
         "outlets": []
       },
-      "right": {
-        "angle": "Right-leaning coverage leads with the doubling of the flat tax on more than 120,000 self-employed workers and sets it against what it calls easier terms for the 'super-rich', such as interest-free instalments on the exit tax and the exclusion of cash and deposits. It highlights that projected wealth-tax revenue falls well short of what Péter Magyar promised, while noting the government's argument that the small-business scheme is being widened.",
-        "outlets": [
-          {
-            "name": "Brussels Signal",
-            "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/12/hungary-doubles-flat-tax-on-self-employed-while-easing-terms-for-super-rich/",
-            "note": "Frames the package as squeezing small taxpayers while softening the wealth tax."
-          }
-        ]
-      },
-      "differ": "Supporters frame the tax as a fairness measure aimed at oligarch wealth; right-leaning coverage turns the focus to the burden on the self-employed and the gap between promised and expected revenue.",
+      "differ": "Coverage so far is mostly straight news; only centre-left framing of the award's transatlantic symbolism surfaced.",
       "sources": [
         {
           "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/04/hungarys-economy-minister-backs-controversial-wealth-tax-pledges-to-pay-it-with-great-plea"
-        }
-      ]
-    },
-    {
-      "topic": "Defence · Nuclear deterrence",
-      "title": "Denmark signs declaration on nuclear-deterrence cooperation with France",
-      "summary": "Danish Prime Minister Mette Frederiksen and President Emmanuel Macron signed a declaration of intent in Paris on 3 December on cooperation around France's nuclear deterrent, a day after the Netherlands signed a similar text. It provides for joint training and exercises and better Danish access to intelligence, with first activities planned for early 2027. Frederiksen called it a milestone and cited Russian sabotage and cyberattacks in Europe. The Élysée says the arrangement complements NATO's nuclear mission; it transfers no control over French warheads and contains no explicit guarantee, and Denmark keeps its ban on nuclear weapons on its soil in peacetime. Around ten European countries have now joined the French initiative launched after Macron's offer in March.",
-      "why": "It extends Europe's own nuclear-deterrence network to the Nordic region at a time of doubts about the reliability of US protection.",
-      "left": {
-        "angle": "No left-leaning outlet coverage of the Danish signing turned up in our search; reporting found was largely wire copy and right-leaning commentary.",
-        "outlets": []
-      },
-      "right": {
-        "angle": "Right-leaning coverage presents Denmark as stepping under France's 'atomic umbrella' because of the Russian threat, but stresses the deal's limits: no shared trigger, no formal guarantee and no peacetime basing. It puts the signing in the context of a growing French-led club of around ten countries.",
-        "outlets": [
-          {
-            "name": "Brussels Signal",
-            "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/12/denmark-signs-nuclear-deterrence-declaration-with-france/",
-            "note": "Welcomes the Russia-focused logic while spelling out what the declaration does not include."
-          }
-        ]
-      },
-      "differ": "With only right-leaning commentary and wire copy found, the contrast is mainly between official framing of a 'milestone' and the right-leaning focus on how limited the commitment is.",
-      "sources": [
-        {
-          "name": "dpa (via Der Tagesspiegel)",
-          "url": "https://www.tagesspiegel.de/internationales/dpa-absichtserklarung-danemark-kooperiert-mit-frankreich-bei-atomarer-abschreckung-16365625.html"
+          "url": "https://www.euronews.com/2026/12/05/canadian-pm-to-receive-charlemagne-prize-for-strengthening-eu-ties"
         },
         {
-          "name": "The Copenhagen Post",
-          "url": "https://cphpost.dk/2026-12-03/news/round-up/denmark-and-france-to-sign-nuclear-deterrence-cooperation-declaration/"
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/politics/carney-charlemagne-prize-europe-eu-canada-unity-9.7449508"
+        },
+        {
+          "name": "Global News",
+          "url": "https://globalnews.ca/news/12180563/carney-2027-charlemange-prize/"
         }
       ]
     }
   ],
   "oneSided": {
-    "left": [],
+    "left": [
+      {
+        "title": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
+        "outlet": "Al Jazeera",
+        "lean": "Lean left",
+        "url": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law"
+      },
+      {
+        "title": "Serbia's next gov't to stop arms exports to Israel, says student movement",
+        "outlet": "Al Jazeera",
+        "lean": "Lean left",
+        "url": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement"
+      },
+      {
+        "title": "Why Europe is struggling to contain the rise of the far right",
+        "outlet": "Al Jazeera",
+        "lean": "Lean left",
+        "url": "https://www.aljazeera.com/opinions/2026/12/5/why-europe-is-struggling-to-contain-the-rise-of-the-far-right"
+      }
+    ],
     "right": [
       {
-        "title": "Four EU countries ask Brussels to protect oil refineries from its own climate regulations",
+        "title": "Italy slashes illegal sea arrivals and nearly doubles repatriations",
         "outlet": "Brussels Signal",
         "lean": "Right",
-        "url": "https://brusselssignal.eu/2026/12/four-eu-countries-ask-brussels-to-protect-oil-refineries-from-its-own-climate-regulations/"
+        "url": "https://brusselssignal.eu/2026/12/italy-slashes-illegal-sea-arrivals-and-nearly-doubles-repatriations/"
       },
       {
-        "title": "Russia accused of helping Iran build intercontinental missiles capable of reaching Europe and the US",
+        "title": "EU 'deep state' of permanent officials lies beyond voters' reach",
         "outlet": "Brussels Signal",
         "lean": "Right",
-        "url": "https://brusselssignal.eu/2026/12/russia-accused-of-helping-iran-build-intercontinental-missiles-capable-of-reaching-europe-and-the-us/"
+        "url": "https://brusselssignal.eu/2026/12/eu-deep-state-of-permanent-officials-lies-beyond-voters-reach/"
       },
       {
-        "title": "Greece plans first large emergency shelter since Second World War",
+        "title": "Melilla seeks to annul Socialist election win over suspected fraud",
         "outlet": "Brussels Signal",
         "lean": "Right",
-        "url": "https://brusselssignal.eu/2026/12/greece-plans-first-large-emergency-shelter-since-second-world-war/"
+        "url": "https://brusselssignal.eu/2026/12/melilla-seeks-to-annul-socialist-election-win-over-suspected-fraud/"
       },
       {
-        "title": "Vox challenges Spanish business lobby over immigration and wages",
+        "title": "Belgian justice minister's deputy chief of staff fired and charged in corruption probe",
         "outlet": "Brussels Signal",
         "lean": "Right",
-        "url": "https://brusselssignal.eu/2026/12/vox-challenges-spanish-business-lobby-over-immigration-and-wages-good-for-keeping-wages-from-ever-rising/"
+        "url": "https://brusselssignal.eu/2026/12/belgian-justice-ministers-deputy-chief-of-staff-fired-and-charged-in-corruption-probe/"
       }
     ]
   }
