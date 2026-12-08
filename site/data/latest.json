@@ -1,203 +1,188 @@
 {
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T05:43:28Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T05:43:24Z",
   "mode": "written",
-  "topline": "Le Pen courts Meloni in Rome with a pitch to remake the EU; Spain's Feijóo says a coalition with Vox is his priority; Turkish Cypriots hand the pro-reunification CTP a near-majority; France halves Russian tourist visas and rejects Kaliningrad 'blockade' claims.",
+  "topline": "MEPs back a carbon-market overhaul in committee despite a centre-right revolt; Socialists stall Hungary's exit from Article 7; Metsola bids for a third term as Parliament president; Costa weighs dropping the ETS levy from the next EU budget.",
   "stories": [
     {
-      "topic": "Politics · European right",
-      "title": "Le Pen meets Meloni in Rome and pitches a France–Italy–Spain bloc to change the EU",
-      "summary": "Marine Le Pen, the National Rally leader who tops polls for France's April 2027 presidential election, met Italian Prime Minister Giorgia Meloni in Rome on Saturday and spoke on Sunday at Brothers of Italy's Atreju festival, the first public sign of a thaw after years of distance. In her half-hour speech she said Europe is in deep crisis but not doomed, attacked Brussels bureaucracy, the green transition and irregular migration, and called for a 'renaissance' with Meloni as a partner. In a newspaper interview beforehand she floated a Paris–Rome–Madrid axis, argued that four large states could form a blocking minority in the Council, and said she wants France's EU budget contribution cut by 60% over five years. Ukraine remains the main split: Meloni backs Kyiv, while Le Pen opposes further direct financial aid. Italian Foreign Minister Antonio Tajani said her anti-EU and anti-NATO positions would have to change if she entered government.",
-      "why": "If the RN wins in France in 2027 and aligns with Rome and a likely PP–Vox government in Madrid, governments representing enough of the EU population to block Council decisions could share a sovereigntist agenda for the first time.",
+      "topic": "Climate · Emissions trading",
+      "title": "Carbon-market reform clears Parliament committee, but a centre-right revolt clouds the plenary vote",
+      "summary": "The European Parliament's environment committee adopted its position on the overhaul of the EU Emissions Trading System by 54 votes to 31, with 2 abstentions, on a compromise steered by German EPP MEP Peter Liese and backed by the EPP, S&D, Renew, Greens and the Left. The text keeps annual emission cuts slightly steeper than the Commission proposed in the early 2030s, earmarks 75% of ETS revenue for decarbonisation, and cuts the room for international carbon credits in 2036–2040 from about 260 million to 140 million allowances. Around 60 EPP MEPs from the French, Italian, Polish and Spanish delegations wrote to group leader Manfred Weber saying the text cannot be supported, and the conservative ECR group also opposes it. The full Parliament votes in mid-December, while environment ministers aim for their own position on 11 December.",
+      "why": "The ETS is the EU's main climate tool and a growing source of revenue; how far it is loosened will shape industrial costs and the bloc's 2040 climate path, and the split tests the EPP's alliances.",
       "left": {
-        "angle": "Left-leaning coverage frames the meeting as a test of whether 'Europe's far right' can unite, using that label for Le Pen and 'hard-right' for Meloni's party. It foregrounds the blocking-minority arithmetic and gives space to academics who worry that closer cooperation could normalise ethnonationalism and erode minority rights, while noting the parties still sit in rival European Parliament groups and differ on Ukraine.",
+        "angle": "Centre-left coverage centres on the EPP's internal split as a threat to the file, warning of a chaotic plenary where the right could rewrite the compromise. Climate campaigners' relief that the core of the system survived is given space, and the dissidents are presented as a risk to climate ambition rather than as defenders of industry.",
         "outlets": [
           {
-            "name": "Al Jazeera",
-            "lean": "Lean left",
-            "url": "https://www.aljazeera.com/news/2026/12/6/le-pen-to-meet-meloni-can-europes-far-right-unite",
-            "note": "Explainer asking whether the far right can unite; analysts warn of mainstreamed ethnonationalism."
-          },
-          {
-            "name": "Al Jazeera",
-            "lean": "Lean left",
-            "url": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance",
-            "note": "News report leading with the thaw and the 'blocking minority' idea, highlighting the Ukraine divide."
+            "name": "EUobserver",
+            "lean": "Centre-left",
+            "url": "https://euobserver.com/253776/chaos-feared-in-eu-parliament-vote-on-emissions-trading-following-split-in-centre-right-epp-group/",
+            "note": "Leads with fears of 'chaos' and tallies the bloc of MEPs who could sink or reshape the deal."
           }
         ]
       },
       "right": {
-        "angle": "Right-leaning outlets present the rapprochement as a strategic realignment of the European right, avoid the 'far right' label, and describe Le Pen as the presidential frontrunner. Il Giornale relays her praise of Meloni largely in her own words, with little pushback, and plays up a Paris–Rome–Madrid axis; Brussels Signal frames the trip as talks on a change of course for the EU. Both pieces are previews published before the meeting itself.",
+        "angle": "No right-leaning outlet in our list had a piece on the committee vote itself by publication time. Earlier right-leaning coverage of the same file framed the ETS as a burden on strategic industries, highlighting member states' demands that carbon rules protect refineries and heavy industry.",
         "outlets": [
-          {
-            "name": "Il Giornale",
-            "lean": "Right",
-            "url": "https://www.ilgiornale.it/news/politica-estera/le-pen-incorona-meloni-e-sogna-lasse-parigi-roma-madrid-cambieremo-leuropa/",
-            "note": "Earlier (4 Dec): says Le Pen 'crowns' Meloni and dreams of a Paris–Rome–Madrid axis."
-          },
           {
             "name": "Brussels Signal",
             "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/12/le-pen-heads-to-rome-to-discuss-a-change-of-course-for-the-eu-with-meloni/",
-            "note": "Earlier (2 Dec) preview stressing a possible EU change of direction and a Franco-Italian alliance."
+            "url": "https://brusselssignal.eu/2026/12/four-eu-countries-ask-brussels-to-protect-oil-refineries-from-its-own-climate-regulations/",
+            "note": "Earlier (4 Dec): Italy, Czechia and Poland, backed by Germany, ask that the ETS shield refineries, framed as Brussels hurting its own industry."
           }
         ]
       },
-      "differ": "Left-leaning coverage asks what a united far right would mean for minorities and EU cohesion; right-leaning coverage treats it as a sovereigntist bloc taking shape and lets Le Pen's own pitch lead.",
+      "differ": "Left-leaning coverage treats the EPP rebels as the danger to climate policy; right-leaning coverage treats the ETS itself as the danger to European industry.",
       "sources": [
         {
           "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/06/le-pen-attacks-technocratic-eu-and-promotes-italy-france-and-spain-alliance"
+          "url": "https://www.euronews.com/2026/12/07/eu-carbon-market-reform-survives-key-vote-but-still-faces-centre-right-rebellion"
         },
         {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/06/le-pen-meets-italian-pm-meloni-as-she-eyes-european-alliances"
+          "name": "Eunews",
+          "url": "https://www.eunews.it/en/2026/12/07/parliament-approves-the-revision-of-the-ets-system-agreement-reached-betwee-epp-sd-greens-and-the-left/"
         }
       ]
     },
     {
-      "topic": "Member states · Spain",
-      "title": "Spain's Feijóo says a coalition government with Vox is his priority",
-      "summary": "People's Party leader Alberto Núñez Feijóo said on Sunday, Constitution Day, that a coalition with Vox is the option being weighed 'as a priority', arguing a well-agreed coalition would bring stability. The PP came first in the 29 November general election with 132 seats, short of the 176 needed; Vox rose to 52 seats, and together they hold 184. Feijóo called his first meeting with Vox leader Santiago Abascal fruitful and wants a programme deal before parliament convenes on 23 December, but said an investiture vote before 6 January was very unlikely. Abascal's minimum demands include 'national priority', deregulation, 'remigration' and tax cuts. A Vox entry would make it the first far-right party in a Spanish national government since Franco.",
-      "why": "Spain is the EU's fourth-largest economy and has been a reliably pro-integration, centre-left voice in the Council; a PP–Vox government would shift Madrid's stance on migration, climate and the EU budget and add weight to the bloc's right-wing governments.",
+      "topic": "Rule of law · Hungary",
+      "title": "Socialists hold up bid to end Article 7 rule-of-law procedure against Hungary",
+      "summary": "The Socialists and Democrats in the European Parliament are resisting a push to wind down the Article 7 procedure opened against Hungary under Viktor Orbán, Euronews reported. S&D shadow rapporteur Krzysztof Śmiszek welcomed reforms by Péter Magyar's Tisza government, in office since April, but said further steps on fundamental rights and the rule of law are needed; Green MEP Daniel Freund pointed to Hungary's continued non-compliance with an EU court asylum ruling. The EPP and Patriots for Europe want the procedure ended, the Patriots immediately and unconditionally. The civil-liberties committee is due to publish recommendations and party leaders to discuss the file this week; withdrawing Parliament's request would need a two-thirds majority, and it has never been done before.",
+      "why": "Closing Article 7 would mark the EU's formal verdict on Hungary's post-Orbán reforms and could free more frozen EU funds, but it also sets a precedent for how quickly a member state can be rehabilitated.",
       "left": {
-        "angle": "Left-leaning Spanish coverage quotes the PP's 'stability' wording but immediately spells out that it means ministers from the far right (ultraderecha). It stresses that Feijóo has dropped earlier pledges not to govern with Vox and lists Abascal's 'red lines', including remigration, as the price of the deal.",
+        "angle": "We found no fresh left-leaning take on this week's stand-off. Earlier centre-left coverage stressed that MEPs remain split, praising Magyar's reforms while quoting warnings that years of damage cannot be undone in months.",
         "outlets": [
           {
-            "name": "elDiario.es",
-            "lean": "Left",
-            "url": "https://www.eldiario.es/politica/ultima-hora-actos-dia-constitucion-actualidad-politica-directo_6_13719743_1127179.html",
-            "note": "Live coverage glosses Feijóo's 'stable coalition' as a cabinet with far-right ministers."
-          },
-          {
-            "name": "elDiario.es",
-            "lean": "Left",
-            "url": "https://www.eldiario.es/politica/pp-apunta-gobierno-coalicion-vox-abascal-marca-lineas-rojas-feijoo_1_13706423.html",
-            "note": "Earlier (30 Nov): treats a PP–Vox pact as a given and details Abascal's conditions."
+            "name": "EUobserver",
+            "lean": "Centre-left",
+            "url": "https://euobserver.com/251017/meps-still-split-over-ending-hungarys-article-7-sanctions-procedure-as-magyars-reforms-win-praise/",
+            "note": "Earlier (24 Nov): MEPs split over ending Article 7, though Magyar's reforms win cross-party praise."
           }
         ]
       },
       "right": {
-        "angle": "Centre-right coverage leads with Feijóo's argument that a solid coalition gives the nation stability, and focuses on the timetable and process: a programme pact before 23 December, a fruitful first meeting with Abascal, and the PP's demand that the outgoing Sánchez government make no new appointments or pardons. It does not dwell on Vox's ideological demands.",
+        "angle": "We found no fresh right-leaning take on the Socialist hold-up. Earlier right-leaning coverage presented dropping Article 7 as an overdue step that Brussels was preparing even before assessing reforms, implying the procedure had been political all along.",
         "outlets": [
           {
-            "name": "El Español",
-            "lean": "Centre-right",
-            "url": "https://elespanol.com/espana/politica/20261206/feijoo-apuesta-tener-vox-gobierno-coalicion-bien-fundada-acordada-da-estabilidad-nacion/1003744485726_0.html",
-            "note": "Headlines Feijóo's stability argument and the push to close a deal quickly."
-          }
-        ]
-      },
-      "differ": "The left highlights who would sit in cabinet and what Vox wants; the centre-right highlights stability, timing and a clean handover from Sánchez.",
-      "sources": [
-        {
-          "name": "The Local Spain (AFP)",
-          "url": "https://www.thelocal.es/20261206/spains-conservative-leader-favours-coalition-government-with-far-right"
-        },
-        {
-          "name": "LaPresse",
-          "url": "https://uk.lapresse.it/world-en/2026/12/06/spain-feijoo-priority-is-a-coalition-with-vox-no-new-government-before-epiphany/"
-        }
-      ]
-    },
-    {
-      "topic": "Enlargement & neighbourhood · Cyprus",
-      "title": "Pro-reunification CTP wins Turkish Cypriot election, one seat short of a majority",
-      "summary": "The centre-left Republican Turkish Party (CTP) came first in Sunday's parliamentary election in the Turkish Cypriot north with about 40% of the vote and 25 of 50 seats. The nationalist UBP of outgoing premier Ünal Üstel, which backed Ankara's two-state line, fell to about 31.6% and 18 seats and goes into opposition; the centre-left TDP took about 7.9% and 3 seats, a possible partner. CTP leader Sıla Usar İncirli is expected to form the next administration. Turkey's vice-president called to congratulate her and its foreign ministry pledged close coordination with the new government. The result comes a year after Tufan Erhürman won the north's presidency on a federal-solution platform, and days before a 10 December meeting in New York between the UN chief, Erhürman and Cypriot President Nikos Christodoulides.",
-      "why": "Cyprus is an EU member divided since 1974; with both the north's president and its likely government now backing a federal settlement, the result strengthens hopes of reviving UN-led reunification talks, which would affect EU–Turkey relations.",
-      "left": {
-        "angle": "We could not find a distinct take from left-leaning outlets on our list in the past 36 hours; coverage so far has come mainly from wire services and Cypriot media.",
-        "outlets": []
-      },
-      "right": {
-        "angle": "We could not find a distinct take from right-leaning outlets on our list in the past 36 hours; coverage so far has come mainly from wire services, Cypriot media and Turkish state outlets.",
-        "outlets": []
-      },
-      "differ": "No clear left–right split yet: available coverage is wire-led and focuses on seat arithmetic and the prospects for the 10 December UN meeting.",
-      "sources": [
-        {
-          "name": "Cyprus Mail",
-          "url": "https://cyprus-mail.com/2026/12/06/ctp-largest-party-falls-one-short-of-majority-in-turkish-cypriot-legislative-election"
-        },
-        {
-          "name": "Arab News (AFP)",
-          "url": "https://www.arabnews.com/world/north-cyprus-pro-unification-party-wins-most-seats-in-election-3015497"
-        },
-        {
-          "name": "France 24",
-          "url": "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election"
-        }
-      ]
-    },
-    {
-      "topic": "Security · Russia",
-      "title": "France to halve tourist visas for Russians and denies any plan to blockade Kaliningrad",
-      "summary": "On a tour of the Baltic states, French Foreign Minister Jean-Noël Barrot announced on Saturday at the Narva border bridge in Estonia that France will issue half as many tourist visas to Russians in 2027 as in 2025, and that Russian diplomats will need prior French authorisation to travel between Schengen countries. Russians received over 620,000 Schengen visas in 2025, more than 477,000 of them for tourism, with France's issuance up sharply. Speaking on Sunday at Medininkai on the Lithuania–Belarus border, Barrot said Europe has 'no intention' of blockading Russia's Kaliningrad exclave and no territorial claims, calling Moscow's warnings propaganda. Russia's defence ministry had accused European countries of planning to destabilise the region, after a forged Macron–Burnham 'transcript' circulated online.",
-      "why": "France had faced criticism for being among the most generous Schengen issuers to Russians; the cut and the diplomat rule tighten the EU's line on Russian travel, while the Kaliningrad dispute shows how Moscow is using disinformation to raise tension on NATO's eastern flank.",
-      "left": {
-        "angle": "We could not find a distinct take on this story from left-leaning outlets on our list in the past 36 hours.",
-        "outlets": []
-      },
-      "right": {
-        "angle": "Right-leaning French outlets report the visa cut as a firmer stance on Moscow. Boulevard Voltaire places it within a wider 'fortress Europe' that is pulling up drawbridges against Russia, from Estonia's border closure to the Suwałki corridor, but adopts a sceptical tone toward the coherence of EU and French policy.",
-        "outlets": [
-          {
-            "name": "Europe 1",
+            "name": "Brussels Signal",
             "lean": "Right",
-            "url": "https://www.europe1.fr/societe/jean-noel-barrot-annonce-que-la-france-va-diviser-par-2-le-nombre-de-visas-touristiques-octroyes-aux-russes-1251830",
-            "note": "Straight report of Barrot's announcement to halve tourist visas for Russians."
-          },
-          {
-            "name": "Boulevard Voltaire",
-            "lean": "Right",
-            "url": "https://www.bvoltaire.fr/la-forteresse-europe-remonte-les-ponts-levis-face-a-la-menace-russe/",
-            "note": "Editorial: 'fortress Europe' sealing itself off from Russia, sceptical of policy coherence."
+            "url": "https://brusselssignal.eu/2026/09/brussels-prepare-to-drop-article-7-against-hungary-before-mission-assesses-reforms/",
+            "note": "Earlier (Sept): Brussels moves to drop Article 7 before a mission has even assessed the reforms."
           }
         ]
       },
-      "differ": "Only right-leaning outlets offered a framing so far, treating the move as part of Europe hardening its eastern border; no left-leaning angle was found to contrast.",
+      "differ": "Centre-left coverage weighs whether reforms are deep enough; right-leaning coverage asks why the procedure, launched against Orbán, should survive his departure, and suggests it was always politically driven.",
       "sources": [
         {
-          "name": "Euronews (via Yahoo)",
-          "url": "https://au.news.yahoo.com/europe-no-intention-blockading-kaliningrad-135218972.html"
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/07/exclusive-socialists-put-brakes-on-hungarys-bid-to-end-eu-rule-of-law-scrutiny"
+        }
+      ]
+    },
+    {
+      "topic": "EU institutions · European Parliament",
+      "title": "Metsola seeks an unprecedented third term as Parliament president amid EPP rift with centrists",
+      "summary": "Roberta Metsola has formally submitted her candidacy to the European People's Party for a third term as president of the European Parliament, something no one has held since direct elections began in 1979. The mid-term vote is expected on 19 January; a candidate needs an absolute majority, with a run-off between the top two if three rounds fail. The Socialists and Liberals, who backed her in 2024, suspended cooperation talks with the EPP in late November after it voted with right-wing groups on environmental rules, and a Socialist official told Euronews the S&D is considering a 'no-deal scenario'.",
+      "why": "The contest is a test of whether the EPP keeps governing with the centrist majority or leans on right-wing groups, which would reshape how EU laws pass for the rest of the term.",
+      "left": {
+        "angle": "We did not find a left-leaning outlet in our list covering Metsola's bid by publication time. The Socialist position, reported via straight-news outlets, ties support for any EPP candidate to a commitment not to build majorities with the far right.",
+        "outlets": []
+      },
+      "right": {
+        "angle": "Right-leaning coverage stresses the historic nature of a third term and the EPP's growing options to its right. It recalls that the Socialists had expected the post after a 2024 handover understanding and relays Weber's view that they have not been reliable partners.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/metsola-seeks-unprecedented-third-term-as-european-parliament-president/",
+            "note": "Frames the bid as the EPP pressing its advantage while S&D threats look weaker."
+          }
+        ]
+      },
+      "differ": "Straight-news and Socialist framing makes the far right the deciding question; right-leaning framing casts the Socialists as the unreliable partner whose leverage is shrinking.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/07/a-third-term-for-metsola-epp-tensions-with-socialists-and-liberals-complicate-the-race"
+        },
+        {
+          "name": "The Malta Independent",
+          "url": "https://www.independent.com.mt/articles/2026-12-04/local-news/Roberta-Metsola-to-seek-third-term-as-European-Parliament-president-6736295241"
+        }
+      ]
+    },
+    {
+      "topic": "Budget · 2028–2034 MFF",
+      "title": "Costa weighs dropping the carbon-market levy from the next EU budget ahead of the December summit",
+      "summary": "European Council President António Costa is considering dropping a proposed levy on Emissions Trading System revenue as a new source of EU funding for 2028–2034, according to diplomats cited by Rapporteur. His November proposal, which would have raised about €9.5 billion a year, weighed relatively heavily on Poland, and every new own resource needs unanimity among the 27. Costa's plan also swapped a corporate levy for a 3% tax on large digital firms, which tech lobbies, Ireland and the US oppose. Costa is due to present a revised negotiating box on 11 December ahead of the 17 December summit, with frugal states seeking cuts to a budget of nearly €2 trillion and cohesion states defending their funds.",
+      "why": "How the next long-term budget is funded decides whether the EU can repay its pandemic debt and pay for defence and competitiveness without bigger national contributions.",
+      "left": {
+        "angle": "We found no left-leaning commentary on the ETS levy idea by publication time. Centre-left coverage this week treated the budget as a hard bargaining week between frugal and cohesion countries, without taking a line on the funding sources.",
+        "outlets": [
+          {
+            "name": "EUobserver",
+            "lean": "Centre-left",
+            "url": "https://euobserver.com/253732/this-week-diplomats-seek-eu-budget-and-russia-sanctions-deals-as-far-right-leaders-flex-power-in-rome-and-magdeburg/",
+            "note": "Week-ahead preview: budget and sanctions deals sought as far-right leaders gather in Rome and Magdeburg."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage focuses on resistance to new EU-level taxes, leading with the united front of European and US tech lobbies against Costa's digital levy and Ireland's warning that consumers would end up paying.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/european-and-us-tech-lobbies-close-ranks-against-costas-digital-tax/",
+            "note": "Earlier (4 Dec): tech lobbies on both sides of the Atlantic close ranks against the digital tax."
+          }
+        ]
+      },
+      "differ": "Centre-left coverage frames the budget as a fight over how much to spend; right-leaning coverage frames it as a fight over whether Brussels should raise its own taxes at all.",
+      "sources": [
+        {
+          "name": "Eurasia Review (via Rapporteur)",
+          "url": "https://www.eurasiareview.com/08122026-costa-floats-dropping-ets-tax-from-new-eu-budget/"
         },
         {
           "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/06/europe-has-no-intention-of-blockading-kaliningrad-french-fm-says"
-        },
-        {
-          "name": "France 24",
-          "url": "https://www.france24.com/fr/europe/20261205-france-va-diviser-nombre-visas-touristiques-accord%C3%A9s-russes"
+          "url": "https://www.euronews.com/2026/11/21/eu-budget-costa-pitches-more-cuts-big-tech-tax-to-break-deadlock"
         }
       ]
     }
   ],
   "oneSided": {
-    "left": [],
+    "left": [
+      {
+        "title": "Most EU states pay to avoid hosting migrants in 2027, under so-called ‘solidarity’ mechanism",
+        "outlet": "EUobserver",
+        "lean": "Centre-left",
+        "url": "https://euobserver.com/253564/most-eu-states-pay-to-avoid-hosting-migrants-in-2027-under-so-called-solidarity-mechanism/"
+      }
+    ],
     "right": [
       {
-        "title": "Italy slashes illegal sea arrivals and nearly doubles repatriations",
+        "title": "Moroccan departures from Ceuta surge after Socialist election defeat",
         "outlet": "Brussels Signal",
         "lean": "Right",
-        "url": "https://brusselssignal.eu/2026/12/italy-slashes-illegal-sea-arrivals-and-nearly-doubles-repatriations/"
+        "url": "https://brusselssignal.eu/2026/12/moroccan-departures-from-ceuta-surge-after-socialist-election-defeat/"
       },
       {
-        "title": "EU pays more per tonne for Mauritanian fish as new deal halves fleet's catch",
+        "title": "Former Belgian PM Elio Di Rupo urges Socialist Party to adopt stricter line on migration",
         "outlet": "Brussels Signal",
         "lean": "Right",
-        "url": "https://brusselssignal.eu/2026/12/eu-pays-more-per-tonne-for-mauritanian-fish-as-new-deal-halves-fleets-catch/"
+        "url": "https://brusselssignal.eu/2026/12/former-belgian-pm-elio-di-rupo-urges-socialist-party-to-adopt-stricter-line-on-migration/"
       },
       {
-        "title": "Migrant crisis: 'Unprecedented' numbers cross Channel in record day for arrivals — with more boats on their way",
-        "outlet": "GB News",
-        "lean": "Right",
-        "url": "https://www.gbnews.com/news/migrant-crisis-channel-record-arrival-day"
-      },
-      {
-        "title": "European and US tech lobbies close ranks against Costa's digital tax",
+        "title": "Lithuania moves to confine Russian transit to Kaliningrad to fixed routes",
         "outlet": "Brussels Signal",
         "lean": "Right",
-        "url": "https://brusselssignal.eu/2026/12/european-and-us-tech-lobbies-close-ranks-against-costas-digital-tax/"
+        "url": "https://brusselssignal.eu/2026/12/lithuania-moves-to-confine-russian-transit-to-kaliningrad-to-fixed-routes/"
+      },
+      {
+        "title": "Habeck admits keeping nuclear plants open would have lowered German electricity prices",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/habeck-admits-keeping-nuclear-plants-open-would-have-lowered-german-electricity-prices/"
       }
     ]
   }

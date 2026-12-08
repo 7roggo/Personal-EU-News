@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T05:43:24Z",
+  "mode": "written",
+  "topline": "MEPs back a carbon-market overhaul in committee despite a centre-right revolt; Socialists stall Hungary's exit from Article 7; Metsola bids for a third term as Parliament president; Costa weighs dropping the ETS levy from the next EU budget.",
+  "stories": [
+    {
+      "topic": "Climate · Emissions trading",
+      "title": "Carbon-market reform clears Parliament committee, but a centre-right revolt clouds the plenary vote",
+      "summary": "The European Parliament's environment committee adopted its position on the overhaul of the EU Emissions Trading System by 54 votes to 31, with 2 abstentions, on a compromise steered by German EPP MEP Peter Liese and backed by the EPP, S&D, Renew, Greens and the Left. The text keeps annual emission cuts slightly steeper than the Commission proposed in the early 2030s, earmarks 75% of ETS revenue for decarbonisation, and cuts the room for international carbon credits in 2036–2040 from about 260 million to 140 million allowances. Around 60 EPP MEPs from the French, Italian, Polish and Spanish delegations wrote to group leader Manfred Weber saying the text cannot be supported, and the conservative ECR group also opposes it. The full Parliament votes in mid-December, while environment ministers aim for their own position on 11 December.",
+      "why": "The ETS is the EU's main climate tool and a growing source of revenue; how far it is loosened will shape industrial costs and the bloc's 2040 climate path, and the split tests the EPP's alliances.",
+      "left": {
+        "angle": "Centre-left coverage centres on the EPP's internal split as a threat to the file, warning of a chaotic plenary where the right could rewrite the compromise. Climate campaigners' relief that the core of the system survived is given space, and the dissidents are presented as a risk to climate ambition rather than as defenders of industry.",
+        "outlets": [
+          {
+            "name": "EUobserver",
+            "lean": "Centre-left",
+            "url": "https://euobserver.com/253776/chaos-feared-in-eu-parliament-vote-on-emissions-trading-following-split-in-centre-right-epp-group/",
+            "note": "Leads with fears of 'chaos' and tallies the bloc of MEPs who could sink or reshape the deal."
+          }
+        ]
+      },
+      "right": {
+        "angle": "No right-leaning outlet in our list had a piece on the committee vote itself by publication time. Earlier right-leaning coverage of the same file framed the ETS as a burden on strategic industries, highlighting member states' demands that carbon rules protect refineries and heavy industry.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/four-eu-countries-ask-brussels-to-protect-oil-refineries-from-its-own-climate-regulations/",
+            "note": "Earlier (4 Dec): Italy, Czechia and Poland, backed by Germany, ask that the ETS shield refineries, framed as Brussels hurting its own industry."
+          }
+        ]
+      },
+      "differ": "Left-leaning coverage treats the EPP rebels as the danger to climate policy; right-leaning coverage treats the ETS itself as the danger to European industry.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/07/eu-carbon-market-reform-survives-key-vote-but-still-faces-centre-right-rebellion"
+        },
+        {
+          "name": "Eunews",
+          "url": "https://www.eunews.it/en/2026/12/07/parliament-approves-the-revision-of-the-ets-system-agreement-reached-betwee-epp-sd-greens-and-the-left/"
+        }
+      ]
+    },
+    {
+      "topic": "Rule of law · Hungary",
+      "title": "Socialists hold up bid to end Article 7 rule-of-law procedure against Hungary",
+      "summary": "The Socialists and Democrats in the European Parliament are resisting a push to wind down the Article 7 procedure opened against Hungary under Viktor Orbán, Euronews reported. S&D shadow rapporteur Krzysztof Śmiszek welcomed reforms by Péter Magyar's Tisza government, in office since April, but said further steps on fundamental rights and the rule of law are needed; Green MEP Daniel Freund pointed to Hungary's continued non-compliance with an EU court asylum ruling. The EPP and Patriots for Europe want the procedure ended, the Patriots immediately and unconditionally. The civil-liberties committee is due to publish recommendations and party leaders to discuss the file this week; withdrawing Parliament's request would need a two-thirds majority, and it has never been done before.",
+      "why": "Closing Article 7 would mark the EU's formal verdict on Hungary's post-Orbán reforms and could free more frozen EU funds, but it also sets a precedent for how quickly a member state can be rehabilitated.",
+      "left": {
+        "angle": "We found no fresh left-leaning take on this week's stand-off. Earlier centre-left coverage stressed that MEPs remain split, praising Magyar's reforms while quoting warnings that years of damage cannot be undone in months.",
+        "outlets": [
+          {
+            "name": "EUobserver",
+            "lean": "Centre-left",
+            "url": "https://euobserver.com/251017/meps-still-split-over-ending-hungarys-article-7-sanctions-procedure-as-magyars-reforms-win-praise/",
+            "note": "Earlier (24 Nov): MEPs split over ending Article 7, though Magyar's reforms win cross-party praise."
+          }
+        ]
+      },
+      "right": {
+        "angle": "We found no fresh right-leaning take on the Socialist hold-up. Earlier right-leaning coverage presented dropping Article 7 as an overdue step that Brussels was preparing even before assessing reforms, implying the procedure had been political all along.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/09/brussels-prepare-to-drop-article-7-against-hungary-before-mission-assesses-reforms/",
+            "note": "Earlier (Sept): Brussels moves to drop Article 7 before a mission has even assessed the reforms."
+          }
+        ]
+      },
+      "differ": "Centre-left coverage weighs whether reforms are deep enough; right-leaning coverage asks why the procedure, launched against Orbán, should survive his departure, and suggests it was always politically driven.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/07/exclusive-socialists-put-brakes-on-hungarys-bid-to-end-eu-rule-of-law-scrutiny"
+        }
+      ]
+    },
+    {
+      "topic": "EU institutions · European Parliament",
+      "title": "Metsola seeks an unprecedented third term as Parliament president amid EPP rift with centrists",
+      "summary": "Roberta Metsola has formally submitted her candidacy to the European People's Party for a third term as president of the European Parliament, something no one has held since direct elections began in 1979. The mid-term vote is expected on 19 January; a candidate needs an absolute majority, with a run-off between the top two if three rounds fail. The Socialists and Liberals, who backed her in 2024, suspended cooperation talks with the EPP in late November after it voted with right-wing groups on environmental rules, and a Socialist official told Euronews the S&D is considering a 'no-deal scenario'.",
+      "why": "The contest is a test of whether the EPP keeps governing with the centrist majority or leans on right-wing groups, which would reshape how EU laws pass for the rest of the term.",
+      "left": {
+        "angle": "We did not find a left-leaning outlet in our list covering Metsola's bid by publication time. The Socialist position, reported via straight-news outlets, ties support for any EPP candidate to a commitment not to build majorities with the far right.",
+        "outlets": []
+      },
+      "right": {
+        "angle": "Right-leaning coverage stresses the historic nature of a third term and the EPP's growing options to its right. It recalls that the Socialists had expected the post after a 2024 handover understanding and relays Weber's view that they have not been reliable partners.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/metsola-seeks-unprecedented-third-term-as-european-parliament-president/",
+            "note": "Frames the bid as the EPP pressing its advantage while S&D threats look weaker."
+          }
+        ]
+      },
+      "differ": "Straight-news and Socialist framing makes the far right the deciding question; right-leaning framing casts the Socialists as the unreliable partner whose leverage is shrinking.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/07/a-third-term-for-metsola-epp-tensions-with-socialists-and-liberals-complicate-the-race"
+        },
+        {
+          "name": "The Malta Independent",
+          "url": "https://www.independent.com.mt/articles/2026-12-04/local-news/Roberta-Metsola-to-seek-third-term-as-European-Parliament-president-6736295241"
+        }
+      ]
+    },
+    {
+      "topic": "Budget · 2028–2034 MFF",
+      "title": "Costa weighs dropping the carbon-market levy from the next EU budget ahead of the December summit",
+      "summary": "European Council President António Costa is considering dropping a proposed levy on Emissions Trading System revenue as a new source of EU funding for 2028–2034, according to diplomats cited by Rapporteur. His November proposal, which would have raised about €9.5 billion a year, weighed relatively heavily on Poland, and every new own resource needs unanimity among the 27. Costa's plan also swapped a corporate levy for a 3% tax on large digital firms, which tech lobbies, Ireland and the US oppose. Costa is due to present a revised negotiating box on 11 December ahead of the 17 December summit, with frugal states seeking cuts to a budget of nearly €2 trillion and cohesion states defending their funds.",
+      "why": "How the next long-term budget is funded decides whether the EU can repay its pandemic debt and pay for defence and competitiveness without bigger national contributions.",
+      "left": {
+        "angle": "We found no left-leaning commentary on the ETS levy idea by publication time. Centre-left coverage this week treated the budget as a hard bargaining week between frugal and cohesion countries, without taking a line on the funding sources.",
+        "outlets": [
+          {
+            "name": "EUobserver",
+            "lean": "Centre-left",
+            "url": "https://euobserver.com/253732/this-week-diplomats-seek-eu-budget-and-russia-sanctions-deals-as-far-right-leaders-flex-power-in-rome-and-magdeburg/",
+            "note": "Week-ahead preview: budget and sanctions deals sought as far-right leaders gather in Rome and Magdeburg."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage focuses on resistance to new EU-level taxes, leading with the united front of European and US tech lobbies against Costa's digital levy and Ireland's warning that consumers would end up paying.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/european-and-us-tech-lobbies-close-ranks-against-costas-digital-tax/",
+            "note": "Earlier (4 Dec): tech lobbies on both sides of the Atlantic close ranks against the digital tax."
+          }
+        ]
+      },
+      "differ": "Centre-left coverage frames the budget as a fight over how much to spend; right-leaning coverage frames it as a fight over whether Brussels should raise its own taxes at all.",
+      "sources": [
+        {
+          "name": "Eurasia Review (via Rapporteur)",
+          "url": "https://www.eurasiareview.com/08122026-costa-floats-dropping-ets-tax-from-new-eu-budget/"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/11/21/eu-budget-costa-pitches-more-cuts-big-tech-tax-to-break-deadlock"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [
+      {
+        "title": "Most EU states pay to avoid hosting migrants in 2027, under so-called ‘solidarity’ mechanism",
+        "outlet": "EUobserver",
+        "lean": "Centre-left",
+        "url": "https://euobserver.com/253564/most-eu-states-pay-to-avoid-hosting-migrants-in-2027-under-so-called-solidarity-mechanism/"
+      }
+    ],
+    "right": [
+      {
+        "title": "Moroccan departures from Ceuta surge after Socialist election defeat",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/moroccan-departures-from-ceuta-surge-after-socialist-election-defeat/"
+      },
+      {
+        "title": "Former Belgian PM Elio Di Rupo urges Socialist Party to adopt stricter line on migration",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/former-belgian-pm-elio-di-rupo-urges-socialist-party-to-adopt-stricter-line-on-migration/"
+      },
+      {
+        "title": "Lithuania moves to confine Russian transit to Kaliningrad to fixed routes",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/lithuania-moves-to-confine-russian-transit-to-kaliningrad-to-fixed-routes/"
+      },
+      {
+        "title": "Habeck admits keeping nuclear plants open would have lowered German electricity prices",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/habeck-admits-keeping-nuclear-plants-open-would-have-lowered-german-electricity-prices/"
+      }
+    ]
+  }
+}
