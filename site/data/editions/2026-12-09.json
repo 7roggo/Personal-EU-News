@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T05:43:33Z",
+  "mode": "written",
+  "topline": "The AfD takes power in Saxony-Anhalt with help from outside its ranks; Le Pen courts Meloni in Rome with a plan for a southern bloc to reshape the EU; Brussels unveils a trade package to cut dependence on China as the deficit heads for a record.",
+  "stories": [
+    {
+      "topic": "Member-state politics · Germany",
+      "title": "AfD's Ulrich Siegmund becomes Germany's first far-right state premier since the war",
+      "summary": "Saxony-Anhalt's parliament elected the AfD's Ulrich Siegmund as minister-president on 8 December in a second ballot, with 44 votes where 42 were needed in the 83-seat chamber. The AfD holds 39 seats, so at least five votes came from other parties in a secret ballot, and CDU candidate Matthias Zieschang trailed with 25. Siegmund named an all-male cabinet that includes former CDU figures, among them ex-Thuringia CDU leader Mike Mohring as a state secretary, prompting the CDU leadership to move to expel him. Chancellor Friedrich Merz called the day a deep turning point, while the AfD declared Germany's 'firewall' against the far right over.",
+      "why": "It is the first time a party classed by German intelligence as right-wing extremist in that state has led a regional government, a test for the CDU's line against cooperation and a signal watched by mainstream parties across the EU ahead of national votes.",
+      "left": {
+        "angle": "Left-leaning coverage centres on the historical rupture and on who enabled it: the secret votes from outside the AfD, the ex-CDU names in the cabinet and the far-right past of some ministers. Profiles stress that Siegmund's friendly, social-media-savvy image sits on top of an ethnonationalist programme, and coverage questions how weakened Merz is.",
+        "outlets": [
+          {
+            "name": "taz",
+            "lean": "Left",
+            "url": "https://taz.de/Wahl-in-Sachsen-Anhalt/!6236811/",
+            "note": "Live coverage foregrounding CDU defectors, an all-male cabinet with ex-CDU members, and ministers' far-right backgrounds."
+          },
+          {
+            "name": "The Guardian",
+            "lean": "Centre-left",
+            "url": "https://www.theguardian.com/world/2026/dec/08/ulrich-siegmund-far-right-german-state-leader-afd-masks-extremist-agenda",
+            "note": "Profile arguing a polished, likeable persona masks an extremist agenda."
+          },
+          {
+            "name": "Le Monde",
+            "lean": "Centre-left",
+            "url": "https://www.lemonde.fr/international/article/2026/12/08/saxe-anhalt-ulrich-siegmund-candidat-du-parti-d-extreme-droite-afd-elu-a-la-tete-du-land-une-premiere-en-allemagne-depuis-1945_6819455_3211.html",
+            "note": "Frames it as a first since 1945 and highlights suspicion that CDU MPs quietly backed him, hurting Merz."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage splits. Sovereigntist outlets present the vote as a democratic milestone that ends an unsustainable firewall and criticise Nazi-era comparisons as unfair to a party founded in 2013. Mainstream conservative papers report it more warily, stressing the symbolism and the damage to the CDU.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/sovereigntist-milestone-afds-siegmund-takes-saxony-anhalt-as-cdu-veterans-join-his-government/",
+            "note": "Calls it a 'sovereigntist milestone' and treats CDU veterans joining the cabinet as proof the firewall has broken."
+          },
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/media-reach-for-hitler-as-afd-takes-power-in-saxony-anhalt/",
+            "note": "Criticises international headlines that invoked the Hitler era, calling the comparison misleading."
+          },
+          {
+            "name": "ABC",
+            "lean": "Right",
+            "url": "https://www.abc.es/internacional/fracasa-primera-votacion-investir-candidato-derecha-radical-20261208105512-nt.html",
+            "note": "Reports the failed first round and notes the symbolism of Magdeburg's 1932 Nazi-led state government."
+          }
+        ]
+      },
+      "differ": "The left asks who let the far right in and what it will do with power; the sovereigntist right asks why a party that won the most votes was ever kept out.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/08/all-eyes-on-magdeburg-as-the-afd-eyes-its-first-state"
+        },
+        {
+          "name": "Reuters (via Clean Energy Wire)",
+          "url": "https://www.reuters.com/world/germanys-far-right-afd-party-bids-win-power-saxony-anhalt-2026-12-08/"
+        },
+        {
+          "name": "Tagesspiegel (foreign press round-up)",
+          "url": "https://www.tagesspiegel.de/internationales/alte-tabus-sind-gefallen-was-das-ausland-uber-siegmunds-wahl-in-sachsen-anhalt-denkt-16381742.html"
+        }
+      ]
+    },
+    {
+      "topic": "EU politics · European right",
+      "title": "Le Pen pitches a France–Italy–Spain alliance to remake the EU at Meloni's Atreju festival",
+      "summary": "Marine Le Pen was a headline guest at Atreju, the annual festival of Giorgia Meloni's Brothers of Italy, in Rome over the weekend of 6–7 December. She called for a 'European Renaissance' and a political, strategic and institutional overhaul of the EU, driven by France, Italy and Spain and possibly Poland, as an alternative to the Franco-German tandem. Meloni restated her opposition to the ESM reform and to parts of the Green Deal but stopped short of endorsing Le Pen for France's 2027 presidential race. Foreign Minister Antonio Tajani of Forza Italia, Meloni's coalition partner, said Le Pen was not his candidate and voiced concern for the EU's stability if she wins.",
+      "why": "A Rome–Paris axis of national-conservative governments after 2027 could form a blocking minority in the Council and shift the EU's direction on climate, budget and migration.",
+      "left": {
+        "angle": "Left-leaning Italian coverage leads with the split the visit exposed inside Meloni's government, focusing on Tajani's objections and Salvini's warm welcome. Opinion pieces dismiss the 'Renaissance' language as cover for welfare cuts and rollback of rights.",
+        "outlets": [
+          {
+            "name": "L'Espresso",
+            "lean": "Centre-left",
+            "url": "https://lespresso.it/c/politica/2026/12/7/le-pen-meloni-atreju-tajani/66289",
+            "note": "Says Meloni's embrace of Le Pen splits the majority, with Tajani openly worried."
+          },
+          {
+            "name": "Fanpage",
+            "lean": "Centre-left",
+            "url": "https://www.fanpage.it/direct/meloni-le-pen-e-la-grande-bugia-del-rinascimento-europeo/",
+            "note": "Opinion column calling the 'European Renaissance' a big lie masking austerity and rights rollback."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning outlets treat the meeting as a potentially historic realignment, doing the arithmetic of a southern bloc that could outweigh Paris and Berlin. Mainstream conservative coverage is more cautious, noting that Meloni has not given Le Pen a clear endorsement.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/le-pen-meloni-and-abascal-lay-groundwork-for-southern-bloc-to-reshape-eu/",
+            "note": "Casts Le Pen, Meloni and Vox's Abascal as building a southern bloc with blocking-minority weight."
+          },
+          {
+            "name": "Hungarian Conservative",
+            "lean": "Right",
+            "url": "https://hungarianconservative.com/articles/current/le-pen-meloni-eu-axis-france-italy-spain/",
+            "note": "Calls the meeting historic and frames it as a break with the Franco-German couple."
+          },
+          {
+            "name": "Le Figaro (via Agenzia Nova)",
+            "lean": "Centre-right",
+            "url": "https://www.agenzianova.com/en/news/le-figaro-le-pen-e-meloni-mettono-in-scena-il-loro-avvicinamento/",
+            "note": "Describes a staged rapprochement that falls short of Meloni backing Le Pen's bid."
+          }
+        ]
+      },
+      "differ": "The left sees a coalition rift and empty rhetoric; the right sees the outline of a new power bloc, though centre-right voices doubt Meloni is fully on board.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://euronews.com/2026/12/07/europes-right-gathers-in-rome-as-italy-showcases-the-meloni-model"
+        }
+      ]
+    },
+    {
+      "topic": "Trade · China",
+      "title": "Commission unveils trade package to cut dependence on China as the deficit heads for a record",
+      "summary": "The European Commission is presenting on 9 December a package aimed at reducing reliance on single foreign suppliers, chiefly China. According to a draft reported by Bloomberg, a diversification instrument would let Brussels impose tariffs, quotas, minimum prices or procurement preferences on high-risk dependencies, and a fast-acting anti-coercion tool dubbed a 'kill switch' could be stopped only by a qualified majority of member states; connected-car makers would also have to show vehicles cannot be accessed remotely from certain countries. The draft flags more than 800 products, close to half sourced from China. China's own data show its November surplus with the EU rose to about $34.8bn, and German Foreign Minister Johann Wadephul called the imbalance unsustainable.",
+      "why": "The package would hand the Commission sharper, faster trade powers, a major shift in how the EU manages its relationship with its second-largest trading partner.",
+      "left": {
+        "angle": "We could not find a left-leaning outlet's take on the package itself within the last 36 hours; coverage so far has come mainly from straight-news and specialist trade sources.",
+        "outlets": []
+      },
+      "right": {
+        "angle": "Right-leaning coverage so far frames the issue through the widening deficit and the failure of months of talks with Beijing, presenting the new tools as overdue. The piece below is earlier coverage from 2 December, before the package's release.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/eu-trade-gap-with-china-heads-for-record-as-imports-keep-climbing/",
+            "note": "Earlier coverage (2 Dec): stresses a near-€114bn quarterly deficit and business pushback on supplier-diversification rules."
+          }
+        ]
+      },
+      "differ": "With no left-leaning take yet, the visible contrast is between straight-news focus on the mechanics and the right's emphasis on Brussels having been too slow.",
+      "sources": [
+        {
+          "name": "Bloomberg (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/economy/policy/articles/eu-launch-tariff-export-curb-084907124.html"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/08/chinas-exports-surge-nearly-a-third-as-trade-surplus-nears-another-record"
+        },
+        {
+          "name": "Noah Barkin, Watching China in Europe",
+          "url": "https://nbarkin.substack.com/p/watching-china-in-europe-december"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [],
+    "right": [
+      {
+        "title": "Media reach for Hitler as AfD takes power in Saxony-Anhalt",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/media-reach-for-hitler-as-afd-takes-power-in-saxony-anhalt/"
+      }
+    ]
+  }
+}
