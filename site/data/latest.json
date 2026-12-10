@@ -1,162 +1,237 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-09T05:43:33Z",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T05:44:07Z",
   "mode": "written",
-  "topline": "The AfD takes power in Saxony-Anhalt with help from outside its ranks; Le Pen courts Meloni in Rome with a plan for a southern bloc to reshape the EU; Brussels unveils a trade package to cut dependence on China as the deficit heads for a record.",
+  "topline": "Brussels proposes ending caged poultry farming and male-chick culling; AWS and Azure become the first cloud gatekeepers under the DMA; EU capitals sharpen visa and trade levers on migrant returns; and Kushner-led talks on Ukraine's security guarantees open with low expectations.",
   "stories": [
     {
-      "topic": "Member-state politics · Germany",
-      "title": "AfD's Ulrich Siegmund becomes Germany's first far-right state premier since the war",
-      "summary": "Saxony-Anhalt's parliament elected the AfD's Ulrich Siegmund as minister-president on 8 December in a second ballot, with 44 votes where 42 were needed in the 83-seat chamber. The AfD holds 39 seats, so at least five votes came from other parties in a secret ballot, and CDU candidate Matthias Zieschang trailed with 25. Siegmund named an all-male cabinet that includes former CDU figures, among them ex-Thuringia CDU leader Mike Mohring as a state secretary, prompting the CDU leadership to move to expel him. Chancellor Friedrich Merz called the day a deep turning point, while the AfD declared Germany's 'firewall' against the far right over.",
-      "why": "It is the first time a party classed by German intelligence as right-wing extremist in that state has led a regional government, a test for the CDU's line against cooperation and a signal watched by mainstream parties across the EU ahead of national votes.",
+      "topic": "Agriculture · Animal welfare",
+      "title": "Commission proposes ban on caged poultry and male-chick culling, with a 12-year runway",
+      "summary": "Animal Welfare Commissioner Olivér Várhelyi presented a package on 9 December that would outlaw cages for laying hens and other poultry 12 years after the law takes effect, and ban the systematic killing of male chicks after five years. Around 150 million hens, roughly a third of the EU flock, are still caged; small farms and breeding birds would be exempt. Imported poultry would eventually have to meet equivalent welfare standards, while member states are asked to wind down fur farming by the end of 2033. The Commission estimates egg prices would rise by less than 1%, and offers no new money beyond existing EU funds. The proposal answers the 1.4-million-signature End the Cage Age citizens' initiative, after the EU court ruled the Commission had missed its deadline to respond.",
+      "why": "It is the biggest overhaul of EU farm-animal rules in decades and will test the balance between welfare demands and an already restive farm sector as Parliament and Council take it up.",
       "left": {
-        "angle": "Left-leaning coverage centres on the historical rupture and on who enabled it: the secret votes from outside the AfD, the ex-CDU names in the cabinet and the far-right past of some ministers. Profiles stress that Siegmund's friendly, social-media-savvy image sits on top of an ethnonationalist programme, and coverage questions how weakened Merz is.",
+        "angle": "Left-leaning outlets treat the ban as overdue and make the long transition the main issue. They give prominence to MEPs and NGOs who say the switch could happen far faster, and spend little time on farmers' costs.",
         "outlets": [
+          {
+            "name": "EUobserver",
+            "lean": "Centre-left",
+            "url": "https://euobserver.com/254947/eu-finally-plans-caged-chicken-ban-and-fur-farm-phase-out-but-meps-criticise-implementation-of-up-to-12-years/",
+            "note": "Frames the plan as finally arriving, led by an S&D MEP arguing five years would suffice."
+          },
+          {
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/sociedad/nuevas-medidas-europeas-bienestar-animal-prohibidas-jaulas-aves-corral-maten-pollitos-macho_1_13724535.html",
+            "note": "Filed as a society story; notes Spain's own animal welfare law leaves caged birds out."
+          },
+          {
+            "name": "Público",
+            "lean": "Left",
+            "url": "https://publico.es/internacional/europa/bruselas-avanza-jaulas-sacrificio-pollitos-macho-pero-da-anos-margen-industria.html",
+            "note": "Headline stresses the years of leeway handed to industry."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning Spanish outlets handled it mainly as a business story, leading with the egg-price impact, producers' investment burden and import competition, with welfare cast as the Commission's rationale. No take was found from the larger right-leaning titles on the list (Figaro, Welt, Telegraph, Brussels Signal) by publication time.",
+        "outlets": [
+          {
+            "name": "The Objective",
+            "lean": "Centre-right",
+            "url": "https://theobjective.com/economia/2026-12-09/bruselas-fin-de-jaulas-pollitos-macho/",
+            "note": "Economy-section piece that quickly turns to rising egg prices and costs for producers."
+          },
+          {
+            "name": "El Español",
+            "lean": "Centre-right",
+            "url": "https://www.elespanol.com/invertia/empresas/20261209/union-europea-eliminara-jaulas-gallinas-plazo-anos-prohibe-matanza-sistematica-pollitos/1003744488221_0.html",
+            "note": "Business-section coverage leading on price impact and the 'realistic transition'."
+          },
+          {
+            "name": "Libertad Digital (Libre Mercado)",
+            "lean": "Right",
+            "url": "https://www.libertaddigital.com/libremercado/2026-07-07/bruselas-cede-a-la-presion-animalista-y-prepara-otro-golpe-para-las-granjas-de-pollos-y-huevos-7432379/",
+            "note": "Earlier coverage (July 2026): cast the plan as Brussels bowing to animal-rights pressure."
+          }
+        ]
+      },
+      "differ": "The left asks why farmers need 12 years; the right asks who pays and what it does to egg prices and competitiveness.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/09/eu-proposes-ban-on-caged-poultry-farming-but-gives-farmers-12-years-to-comply"
+        },
+        {
+          "name": "Handelsblatt (dpa)",
+          "url": "https://www.handelsblatt.com/politik/deutschland/landwirtschaft-und-tierschutz-eu-kommission-will-kuekentoeten-und-huehner-kaefige-verbieten/100276456.html"
+        },
+        {
+          "name": "France 24 (AFP)",
+          "url": "https://www.france24.com/en/live-news/20261209-eu-to-ban-cage-farming-for-hens-culling-of-chicks"
+        },
+        {
+          "name": "European Commission",
+          "url": "https://commission.europa.eu/news-and-media/news/higher-animal-welfare-standards-eu-2026-12-09_en"
+        }
+      ]
+    },
+    {
+      "topic": "Digital · Competition",
+      "title": "Amazon and Microsoft clouds designated as the first DMA gatekeepers; Google Cloud left out",
+      "summary": "The Commission designated Amazon Web Services and Microsoft Azure as gatekeepers under the Digital Markets Act on 8 December, giving both six months to comply with its obligations, with fines of up to 10% of global turnover for breaches. Neither service meets the law's standard thresholds, so Brussels used market investigations, concluding that the two have held a lasting lead and that switching costs lock customers in. Competition chief Teresa Ribera called cloud the backbone of Europe's digital economy and said the pair hold more than half of the European market. Amazon called the decision wrong on the facts and the law and said it will appeal; Microsoft objected that Google Cloud was spared. A further probe into whether cloud needs tailored DMA rules is still running.",
+      "why": "It extends the EU's flagship Big Tech law into business infrastructure that most European firms and governments rely on, at a time when Washington already brands EU digital rules as trade barriers.",
+      "left": {
+        "angle": "No left-leaning take on the December decision was found by publication time. Earlier centre-left and left coverage of the investigation welcomed scrutiny of Big Tech's grip on cloud but warned that designation would bite little without cloud-specific obligations.",
+        "outlets": [
+          {
+            "name": "EUobserver",
+            "lean": "Centre-left",
+            "url": "https://euobserver.com/215316/amazon-and-microsoft-finally-face-eu-anti-competitive-cloud-probe/",
+            "note": "Earlier opinion (May 2026): probe overdue, but DMA remedies fit B2B cloud poorly."
+          },
           {
             "name": "taz",
             "lean": "Left",
-            "url": "https://taz.de/Wahl-in-Sachsen-Anhalt/!6236811/",
-            "note": "Live coverage foregrounding CDU defectors, an all-male cabinet with ex-CDU members, and ministers' far-right backgrounds."
-          },
-          {
-            "name": "The Guardian",
-            "lean": "Centre-left",
-            "url": "https://www.theguardian.com/world/2026/dec/08/ulrich-siegmund-far-right-german-state-leader-afd-masks-extremist-agenda",
-            "note": "Profile arguing a polished, likeable persona masks an extremist agenda."
-          },
-          {
-            "name": "Le Monde",
-            "lean": "Centre-left",
-            "url": "https://www.lemonde.fr/international/article/2026/12/08/saxe-anhalt-ulrich-siegmund-candidat-du-parti-d-extreme-droite-afd-elu-a-la-tete-du-land-une-premiere-en-allemagne-depuis-1945_6819455_3211.html",
-            "note": "Frames it as a first since 1945 and highlights suspicion that CDU MPs quietly backed him, hurting Merz."
+            "url": "https://taz.de/Amazon-und-Microsoft/!6186569/",
+            "note": "Earlier coverage (June 2026) of the preliminary view, framed as reining in Big Tech power."
           }
         ]
       },
       "right": {
-        "angle": "Right-leaning coverage splits. Sovereigntist outlets present the vote as a democratic milestone that ends an unsustainable firewall and criticise Nazi-era comparisons as unfair to a party founded in 2013. Mainstream conservative papers report it more warily, stressing the symbolism and the damage to the CDU.",
+        "angle": "Right-leaning coverage questions the legal basis, suggesting 'tech sovereignty' and the firms' nationality are doing more work than competition evidence. It warns extra rules could slow AI tools reaching European companies and notes the Data Act already tackles switching.",
         "outlets": [
           {
             "name": "Brussels Signal",
             "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/12/sovereigntist-milestone-afds-siegmund-takes-saxony-anhalt-as-cdu-veterans-join-his-government/",
-            "note": "Calls it a 'sovereigntist milestone' and treats CDU veterans joining the cabinet as proof the firewall has broken."
+            "url": "https://brusselssignal.eu/2026/12/are-amazon-and-microsoft-cloud-gatekeepers-or-just-too-american-for-brussels/",
+            "note": "Opinion asking whether the firms are gatekeepers or simply 'too American for Brussels'."
           },
           {
-            "name": "Brussels Signal",
-            "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/12/media-reach-for-hitler-as-afd-takes-power-in-saxony-anhalt/",
-            "note": "Criticises international headlines that invoked the Hitler era, calling the comparison misleading."
-          },
-          {
-            "name": "ABC",
-            "lean": "Right",
-            "url": "https://www.abc.es/internacional/fracasa-primera-votacion-investir-candidato-derecha-radical-20261208105512-nt.html",
-            "note": "Reports the failed first round and notes the symbolism of Magdeburg's 1932 Nazi-led state government."
-          }
-        ]
-      },
-      "differ": "The left asks who let the far right in and what it will do with power; the sovereigntist right asks why a party that won the most votes was ever kept out.",
-      "sources": [
-        {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/08/all-eyes-on-magdeburg-as-the-afd-eyes-its-first-state"
-        },
-        {
-          "name": "Reuters (via Clean Energy Wire)",
-          "url": "https://www.reuters.com/world/germanys-far-right-afd-party-bids-win-power-saxony-anhalt-2026-12-08/"
-        },
-        {
-          "name": "Tagesspiegel (foreign press round-up)",
-          "url": "https://www.tagesspiegel.de/internationales/alte-tabus-sind-gefallen-was-das-ausland-uber-siegmunds-wahl-in-sachsen-anhalt-denkt-16381742.html"
-        }
-      ]
-    },
-    {
-      "topic": "EU politics · European right",
-      "title": "Le Pen pitches a France–Italy–Spain alliance to remake the EU at Meloni's Atreju festival",
-      "summary": "Marine Le Pen was a headline guest at Atreju, the annual festival of Giorgia Meloni's Brothers of Italy, in Rome over the weekend of 6–7 December. She called for a 'European Renaissance' and a political, strategic and institutional overhaul of the EU, driven by France, Italy and Spain and possibly Poland, as an alternative to the Franco-German tandem. Meloni restated her opposition to the ESM reform and to parts of the Green Deal but stopped short of endorsing Le Pen for France's 2027 presidential race. Foreign Minister Antonio Tajani of Forza Italia, Meloni's coalition partner, said Le Pen was not his candidate and voiced concern for the EU's stability if she wins.",
-      "why": "A Rome–Paris axis of national-conservative governments after 2027 could form a blocking minority in the Council and shift the EU's direction on climate, budget and migration.",
-      "left": {
-        "angle": "Left-leaning Italian coverage leads with the split the visit exposed inside Meloni's government, focusing on Tajani's objections and Salvini's warm welcome. Opinion pieces dismiss the 'Renaissance' language as cover for welfare cuts and rollback of rights.",
-        "outlets": [
-          {
-            "name": "L'Espresso",
-            "lean": "Centre-left",
-            "url": "https://lespresso.it/c/politica/2026/12/7/le-pen-meloni-atreju-tajani/66289",
-            "note": "Says Meloni's embrace of Le Pen splits the majority, with Tajani openly worried."
-          },
-          {
-            "name": "Fanpage",
-            "lean": "Centre-left",
-            "url": "https://www.fanpage.it/direct/meloni-le-pen-e-la-grande-bugia-del-rinascimento-europeo/",
-            "note": "Opinion column calling the 'European Renaissance' a big lie masking austerity and rights rollback."
-          }
-        ]
-      },
-      "right": {
-        "angle": "Right-leaning outlets treat the meeting as a potentially historic realignment, doing the arithmetic of a southern bloc that could outweigh Paris and Berlin. Mainstream conservative coverage is more cautious, noting that Meloni has not given Le Pen a clear endorsement.",
-        "outlets": [
-          {
-            "name": "Brussels Signal",
-            "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/12/le-pen-meloni-and-abascal-lay-groundwork-for-southern-bloc-to-reshape-eu/",
-            "note": "Casts Le Pen, Meloni and Vox's Abascal as building a southern bloc with blocking-minority weight."
-          },
-          {
-            "name": "Hungarian Conservative",
-            "lean": "Right",
-            "url": "https://hungarianconservative.com/articles/current/le-pen-meloni-eu-axis-france-italy-spain/",
-            "note": "Calls the meeting historic and frames it as a break with the Franco-German couple."
-          },
-          {
-            "name": "Le Figaro (via Agenzia Nova)",
+            "name": "Handelsblatt",
             "lean": "Centre-right",
-            "url": "https://www.agenzianova.com/en/news/le-figaro-le-pen-e-meloni-mettono-in-scena-il-loro-avvicinamento/",
-            "note": "Describes a staged rapprochement that falls short of Meloni backing Le Pen's bid."
+            "url": "https://www.handelsblatt.com/technik/it-internet/wettbewerbsaufsicht-eu-reguliert-cloud-dienste-von-amazon-und-microsoft-strenger/100275922.html",
+            "note": "Largely straight wire copy, noting Trump's hostility to EU digital laws."
           }
         ]
       },
-      "differ": "The left sees a coalition rift and empty rhetoric; the right sees the outline of a new power bloc, though centre-right voices doubt Meloni is fully on board.",
+      "differ": "Where the left's earlier coverage worried the move would be too weak, the right's current take argues it is unjustified and protectionist.",
       "sources": [
         {
-          "name": "Euronews",
-          "url": "https://euronews.com/2026/12/07/europes-right-gathers-in-rome-as-italy-showcases-the-meloni-model"
+          "name": "European Commission (DMA)",
+          "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+        },
+        {
+          "name": "Reuters via Yahoo Finance",
+          "url": "https://finance.yahoo.com/news/eu-designates-aws-azure-gatekeepers-113252698.html"
+        },
+        {
+          "name": "RTÉ",
+          "url": "https://www.rte.ie/news/business/2026/1208/1602099-digital-markets-act/"
+        },
+        {
+          "name": "Agence Europe",
+          "url": "https://agenceurope.eu/en/bulletin/article/13999/10/european-commission-designates-amazon-and-microsoft-as-cloud-gatekeepers-under-dma-google-cloud-spared"
         }
       ]
     },
     {
-      "topic": "Trade · China",
-      "title": "Commission unveils trade package to cut dependence on China as the deficit heads for a record",
-      "summary": "The European Commission is presenting on 9 December a package aimed at reducing reliance on single foreign suppliers, chiefly China. According to a draft reported by Bloomberg, a diversification instrument would let Brussels impose tariffs, quotas, minimum prices or procurement preferences on high-risk dependencies, and a fast-acting anti-coercion tool dubbed a 'kill switch' could be stopped only by a qualified majority of member states; connected-car makers would also have to show vehicles cannot be accessed remotely from certain countries. The draft flags more than 800 products, close to half sourced from China. China's own data show its November surplus with the EU rose to about $34.8bn, and German Foreign Minister Johann Wadephul called the imbalance unsustainable.",
-      "why": "The package would hand the Commission sharper, faster trade powers, a major shift in how the EU manages its relationship with its second-largest trading partner.",
+      "topic": "Migration · Returns",
+      "title": "EU capitals prepare to tie visas, trade and aid more tightly to migrant readmissions",
+      "summary": "A confidential document reported by Euronews on 9 December sets out a Franco-German-backed 'migration diplomacy' overhaul that EU ambassadors are expected to endorse on 11 December. It narrows the EU's coordination mechanism to a short list of priority countries, with the Commission and diplomatic service tracking funding and commitments for each and the EU intelligence centre briefing national experts. Levers include visa restrictions under the Visa Code, trade preferences now linked to readmission cooperation, and aid conditionality in the next budget. Bangladesh, whose return rate was about 19% in the first half of 2026, is the only country named so far. Eurostat figures show around 71,600 returns in the first half of the year.",
+      "why": "Returns are the weakest link in EU migration policy, and using trade and aid as leverage reshapes relations with partner countries far beyond migration.",
       "left": {
-        "angle": "We could not find a left-leaning outlet's take on the package itself within the last 36 hours; coverage so far has come mainly from straight-news and specialist trade sources.",
+        "angle": "No left-leaning outlet had taken up the 9 December plan by publication time. Recent left and critical coverage questions tying trade and aid to deportations, arguing it clashes with Europe's own labour needs and development goals and highlighting what happens to people after they are sent back.",
+        "outlets": [
+          {
+            "name": "EUobserver",
+            "lean": "Centre-left",
+            "url": "https://euobserver.com/248074/",
+            "note": "Earlier column (Nov 2026) calling the trade-for-returns link contradictory, using Bangladesh as the example."
+          },
+          {
+            "name": "Avvenire",
+            "lean": "Catholic daily, rights-focused",
+            "url": "https://www.avvenire.it/attualita/rimpatri-mai-cosi-alti-da-15-anni-ma-per-chi-torna-linferno-non-e-finito_116889",
+            "note": "8 Dec: record Italian returns, focused on debt and hardship facing returnees."
+          }
+        ]
+      },
+      "right": {
+        "angle": "No right-leaning take on the new plan was found by publication time. Recent right-leaning coverage presents tougher returns as long-overdue enforcement and as evidence of a political shift across Europe.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/01/eu-eyes-migration-clampdown-with-push-on-deportations-visas/",
+            "note": "Earlier coverage (Jan 2026) of the Commission's push to use visas for deportations."
+          },
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/moroccan-departures-from-ceuta-surge-after-socialist-election-defeat/",
+            "note": "7 Dec: links a rise in departures from Ceuta to the Spanish right's election win."
+          }
+        ]
+      },
+      "differ": "Critics on the left see coercive leverage that harms partners and returnees; the right sees enforcement finally catching up with rhetoric.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/09/eu-turns-up-pressure-on-countries-refusing-to-take-back-migrants"
+        },
+        {
+          "name": "Novinite",
+          "url": "https://www.novinite.com/view_news.php?id=242000"
+        },
+        {
+          "name": "Agence Europe",
+          "url": "https://agenceurope.eu/en/bulletin/article/13995/13/home-affairs-ministers-to-discuss-russian-visas-solidarity-pool-and-migrant-readmissions"
+        }
+      ]
+    },
+    {
+      "topic": "Ukraine · Security guarantees",
+      "title": "Kushner-led talks on Ukraine's postwar security open in Brussels amid low expectations",
+      "summary": "US envoy Jared Kushner announced military-level talks in Brussels on postwar security guarantees for Ukraine, involving the US, Ukraine, the UK, France, Germany, Italy, Poland, the EU and NATO. After a coordination meeting on 9 December he said significant challenges remain and called for costs to be shared fairly, with Europe in a leading role. NATO and European officials quoted by Politico described the sessions as technical and expected no breakthrough while Moscow refuses to engage. Meanwhile Vladimir Putin vowed to take the whole Zaporizhzhia region, and Donald Trump has threatened that a US government shutdown after 11 December would end foreign aid, including to Ukraine.",
+      "why": "Any settlement will hinge on what guarantees Europe is prepared to provide and fund, and Washington is pushing that burden onto European capitals.",
+      "left": {
+        "angle": "Lean-left coverage foregrounds friction between Washington and Kyiv, especially Marco Rubio calling Volodymyr Zelensky 'ungrateful', alongside Kushner's caution. It treats Russia's battlefield claims as pressure on US negotiators.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+            "note": "Leads with allied coordination, then the Rubio–Zelensky row and US caution."
+          },
+          {
+            "name": "The Independent (via Yahoo)",
+            "lean": "Centre-left",
+            "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-rubio-044229144.html",
+            "note": "Live blog leading on Rubio's attack and Senate criticism of Trump's aid threat."
+          }
+        ]
+      },
+      "right": {
+        "angle": "No right-leaning take on the Brussels talks was found from the listed outlets in the last 36 hours.",
         "outlets": []
       },
-      "right": {
-        "angle": "Right-leaning coverage so far frames the issue through the widening deficit and the failure of months of talks with Beijing, presenting the new tools as overdue. The piece below is earlier coverage from 2 December, before the package's release.",
-        "outlets": [
-          {
-            "name": "Brussels Signal",
-            "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/12/eu-trade-gap-with-china-heads-for-record-as-imports-keep-climbing/",
-            "note": "Earlier coverage (2 Dec): stresses a near-€114bn quarterly deficit and business pushback on supplier-diversification rules."
-          }
-        ]
-      },
-      "differ": "With no left-leaning take yet, the visible contrast is between straight-news focus on the mechanics and the right's emphasis on Brussels having been too slow.",
+      "differ": "Only the left-leaning side had a current take, centred on US–Ukraine tension; right-leaning outlets had not weighed in on this round.",
       "sources": [
         {
-          "name": "Bloomberg (via Yahoo Finance)",
-          "url": "https://finance.yahoo.com/economy/policy/articles/eu-launch-tariff-export-curb-084907124.html"
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/09/russia-vows-to-seize-all-of-zaporizhzhia-as-us-pushes-for-peace-talks"
+        },
+        {
+          "name": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/americas/us-envoy-says-significant-challenges-remain-as-partners-discuss-ukraine-security-guarantees/4153664"
+        },
+        {
+          "name": "Kyiv Post (citing Politico)",
+          "url": "https://www.kyivpost.com/post/92528"
         },
         {
           "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/08/chinas-exports-surge-nearly-a-third-as-trade-surplus-nears-another-record"
-        },
-        {
-          "name": "Noah Barkin, Watching China in Europe",
-          "url": "https://nbarkin.substack.com/p/watching-china-in-europe-december"
+          "url": "https://euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down"
         }
       ]
     }
@@ -165,10 +240,10 @@
     "left": [],
     "right": [
       {
-        "title": "Media reach for Hitler as AfD takes power in Saxony-Anhalt",
+        "title": "Former Belgian PM Elio Di Rupo urges Socialist party to adopt stricter line on migration",
         "outlet": "Brussels Signal",
         "lean": "Right",
-        "url": "https://brusselssignal.eu/2026/12/media-reach-for-hitler-as-afd-takes-power-in-saxony-anhalt/"
+        "url": "https://brusselssignal.eu/2026/12/former-belgian-pm-elio-di-rupo-urges-socialist-party-to-adopt-stricter-line-on-migration/"
       }
     ]
   }
