@@ -1,250 +1,148 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T05:44:07Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T05:42:53Z",
   "mode": "written",
-  "topline": "Brussels proposes ending caged poultry farming and male-chick culling; AWS and Azure become the first cloud gatekeepers under the DMA; EU capitals sharpen visa and trade levers on migrant returns; and Kushner-led talks on Ukraine's security guarantees open with low expectations.",
+  "topline": "Costa pushes EU long-term budget talks into January after Spain's caretaker PM says he cannot sign off; Council and Parliament strike a deal on the digital euro and cash safeguards; and Bulgaria and Denmark hold up the 22nd Russia sanctions package ahead of a fresh attempt today.",
   "stories": [
     {
-      "topic": "Agriculture · Animal welfare",
-      "title": "Commission proposes ban on caged poultry and male-chick culling, with a 12-year runway",
-      "summary": "Animal Welfare Commissioner Olivér Várhelyi presented a package on 9 December that would outlaw cages for laying hens and other poultry 12 years after the law takes effect, and ban the systematic killing of male chicks after five years. Around 150 million hens, roughly a third of the EU flock, are still caged; small farms and breeding birds would be exempt. Imported poultry would eventually have to meet equivalent welfare standards, while member states are asked to wind down fur farming by the end of 2033. The Commission estimates egg prices would rise by less than 1%, and offers no new money beyond existing EU funds. The proposal answers the 1.4-million-signature End the Cage Age citizens' initiative, after the EU court ruled the Commission had missed its deadline to respond.",
-      "why": "It is the biggest overhaul of EU farm-animal rules in decades and will test the balance between welfare demands and an already restive farm sector as Parliament and Council take it up.",
+      "topic": "Budget · MFF 2028–2034",
+      "title": "EU budget showdown moved to January after Spain's outgoing PM says he lacks the mandate to agree",
+      "summary": "European Council President António Costa has dropped the 2028–2034 budget negotiations from next week's 17–18 December summit and moved them to the second half of January. The decision followed a letter from Pedro Sánchez, who lost Spain's 29 November election and now leads a caretaker government, saying Spanish law limits him to ordinary business and he could not approve a deal. Alberto Núñez Feijóo, whose Popular Party won, is not expected to take office before January. German Chancellor Friedrich Merz called the delay regrettable but responsible; the December summit is now largely reduced to other business, and a planned negotiating text has been shelved.",
+      "why": "The next seven-year budget, now also tied to Ukraine funding, was meant to be settled in 2026 before France and others enter election cycles; slippage compresses an already tight timetable.",
       "left": {
-        "angle": "Left-leaning outlets treat the ban as overdue and make the long transition the main issue. They give prominence to MEPs and NGOs who say the switch could happen far faster, and spend little time on farmers' costs.",
+        "angle": "Left-leaning Spanish coverage leads with Sánchez's legal reasoning: caretaker governments are confined to routine business, so deferring to a government with full powers is the correct, constitutional course. It relays Moncloa's account and his call for an orderly handover, with little space for critics in Brussels or the PP.",
         "outlets": [
-          {
-            "name": "EUobserver",
-            "lean": "Centre-left",
-            "url": "https://euobserver.com/254947/eu-finally-plans-caged-chicken-ban-and-fur-farm-phase-out-but-meps-criticise-implementation-of-up-to-12-years/",
-            "note": "Frames the plan as finally arriving, led by an S&D MEP arguing five years would suffice."
-          },
-          {
-            "name": "elDiario.es",
-            "lean": "Left",
-            "url": "https://www.eldiario.es/sociedad/nuevas-medidas-europeas-bienestar-animal-prohibidas-jaulas-aves-corral-maten-pollitos-macho_1_13724535.html",
-            "note": "Filed as a society story; notes Spain's own animal welfare law leaves caged birds out."
-          },
           {
             "name": "Público",
             "lean": "Left",
-            "url": "https://publico.es/internacional/europa/bruselas-avanza-jaulas-sacrificio-pollitos-macho-pero-da-anos-margen-industria.html",
-            "note": "Headline stresses the years of leeway handed to industry."
+            "url": "https://www.publico.es/politica/gobierno/sanchez-pide-costa-aplazar-consejo-europeo-haya-nuevo-gobierno.html",
+            "note": "Frames the delay as Sánchez respecting caretaker limits; quotes the letter and Moncloa sources."
           }
         ]
       },
       "right": {
-        "angle": "Right-leaning Spanish outlets handled it mainly as a business story, leading with the egg-price impact, producers' investment burden and import competition, with welfare cast as the Commission's rationale. No take was found from the larger right-leaning titles on the list (Figaro, Welt, Telegraph, Brussels Signal) by publication time.",
+        "angle": "Right-leaning Spanish outlets present the delay as a political manoeuvre: Sánchez refused to carry Feijóo's position to Brussels and, they report, failed to warn the PP before writing to Costa. They foreground irritated EU diplomats and PP claims that the legal argument is a pretext.",
         "outlets": [
-          {
-            "name": "The Objective",
-            "lean": "Centre-right",
-            "url": "https://theobjective.com/economia/2026-12-09/bruselas-fin-de-jaulas-pollitos-macho/",
-            "note": "Economy-section piece that quickly turns to rising egg prices and costs for producers."
-          },
           {
             "name": "El Español",
             "lean": "Centre-right",
-            "url": "https://www.elespanol.com/invertia/empresas/20261209/union-europea-eliminara-jaulas-gallinas-plazo-anos-prohibe-matanza-sistematica-pollitos/1003744488221_0.html",
-            "note": "Business-section coverage leading on price impact and the 'realistic transition'."
+            "url": "https://www.elespanol.com/espana/politica/20261211/negativa-sanchez-representar-postura-feijoo-ue-bloquea-presupuesto-europeo-indigna-socios/1003744489893_0.html",
+            "note": "Says Sánchez's refusal to represent Feijóo's line blocked the budget and angered partners."
           },
           {
-            "name": "Libertad Digital (Libre Mercado)",
+            "name": "The Objective",
             "lean": "Right",
-            "url": "https://www.libertaddigital.com/libremercado/2026-07-07/bruselas-cede-a-la-presion-animalista-y-prepara-otro-golpe-para-las-granjas-de-pollos-y-huevos-7432379/",
-            "note": "Earlier coverage (July 2026): cast the plan as Brussels bowing to animal-rights pressure."
+            "url": "https://theobjective.com/espana/politica/2026-12-10/sanchez-consejo-europeo-costa-aplazamiento/",
+            "note": "Leads with the PP learning of the letter from the media, minutes before Costa called Feijóo."
           }
         ]
       },
-      "differ": "The left asks why farmers need 12 years; the right asks who pays and what it does to egg prices and competitiveness.",
+      "differ": "The left treats the postponement as constitutional propriety by an outgoing leader; the right treats it as Sánchez sidelining the election winner and embarrassing Spain in Brussels.",
       "sources": [
         {
           "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/09/eu-proposes-ban-on-caged-poultry-farming-but-gives-farmers-12-years-to-comply"
+          "url": "https://www.euronews.com/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-after-caretaker-spanish-pm-sanchez-seeks-delay"
         },
         {
-          "name": "Handelsblatt (dpa)",
-          "url": "https://www.handelsblatt.com/politik/deutschland/landwirtschaft-und-tierschutz-eu-kommission-will-kuekentoeten-und-huehner-kaefige-verbieten/100276456.html"
+          "name": "AP (via WRAL)",
+          "url": "https://www.wral.com/news/ap/10cc1-eu-delays-budget-talks-until-january-after-spain-says-it-can-t-approve-a-deal/"
         },
         {
-          "name": "France 24 (AFP)",
-          "url": "https://www.france24.com/en/live-news/20261209-eu-to-ban-cage-farming-for-hens-culling-of-chicks"
-        },
-        {
-          "name": "European Commission",
-          "url": "https://commission.europa.eu/news-and-media/news/higher-animal-welfare-standards-eu-2026-12-09_en"
+          "name": "Euronews · Europe Tonight",
+          "url": "https://www.euronews.com/2026/12/10/europe-tonight-eu-budget-talks-delayed-transatlantic-war-of-words-over-ukraine-and-a-pivot"
         }
       ]
     },
     {
-      "topic": "Digital · Competition",
-      "title": "Amazon and Microsoft clouds designated as the first DMA gatekeepers; Google Cloud left out",
-      "summary": "The Commission designated Amazon Web Services and Microsoft Azure as gatekeepers under the Digital Markets Act on 8 December, giving both six months to comply with its obligations, with fines of up to 10% of global turnover for breaches. Neither service meets the law's standard thresholds, so Brussels used market investigations, concluding that the two have held a lasting lead and that switching costs lock customers in. Competition chief Teresa Ribera called cloud the backbone of Europe's digital economy and said the pair hold more than half of the European market. Amazon called the decision wrong on the facts and the law and said it will appeal; Microsoft objected that Google Cloud was spared. A further probe into whether cloud needs tailored DMA rules is still running.",
-      "why": "It extends the EU's flagship Big Tech law into business infrastructure that most European firms and governments rely on, at a time when Washington already brands EU digital rules as trade barriers.",
+      "topic": "Economy · Digital euro",
+      "title": "Council and Parliament agree rules for a digital euro, paired with new guarantees for cash",
+      "summary": "EU negotiators reached a provisional deal overnight on 10 December on three regulations creating the legal framework for a digital euro and protecting cash. Basic use — holding, sending and receiving — will be free for consumers, merchant fees will be capped, and most businesses will have 18 months after launch to accept it, with exemptions for the smallest cash-only traders. Shops must generally accept notes and coins, 'no cash' signs are banned, and member states must secure access to cash. Holding limits will be set by the ECB within a ceiling fixed by the Council; Christine Lagarde has floated about €3,000, though no figure is in the text. An ECB pilot is expected in 2027, with wider rollout talked about for 2029.",
+      "why": "Supporters see a public European payment rail that cuts reliance on US card schemes and apps; the deal also settles a years-long fight over privacy, bank funding and the future of cash.",
       "left": {
-        "angle": "No left-leaning take on the December decision was found by publication time. Earlier centre-left and left coverage of the investigation welcomed scrutiny of Big Tech's grip on cloud but warned that designation would bite little without cloud-specific obligations.",
+        "angle": "Left-leaning coverage leads with independence from US payment giants such as PayPal, Visa and Mastercard and stresses privacy features, including that the ECB should not see users' identities. It notes some disappointment from the left that the final design is more limited than hoped.",
         "outlets": [
-          {
-            "name": "EUobserver",
-            "lean": "Centre-left",
-            "url": "https://euobserver.com/215316/amazon-and-microsoft-finally-face-eu-anti-competitive-cloud-probe/",
-            "note": "Earlier opinion (May 2026): probe overdue, but DMA remedies fit B2B cloud poorly."
-          },
           {
             "name": "taz",
             "lean": "Left",
-            "url": "https://taz.de/Amazon-und-Microsoft/!6186569/",
-            "note": "Earlier coverage (June 2026) of the preliminary view, framed as reining in Big Tech power."
+            "url": "https://taz.de/Digitaler-Euro-beschlossen/!6237573/",
+            "note": "Explains anonymity and the reported €3,000 cap, and quotes a Left party voice saying little potential remains."
+          },
+          {
+            "name": "taz (AFP)",
+            "lean": "Left",
+            "url": "https://taz.de/Neues-Zahlungsmittel-ab-2029/!6237533/",
+            "note": "Agency report built around reducing dependence on US payment services."
           }
         ]
       },
       "right": {
-        "angle": "Right-leaning coverage questions the legal basis, suggesting 'tech sovereignty' and the firms' nationality are doing more work than competition evidence. It warns extra rules could slow AI tools reaching European companies and notes the Data Act already tackles switching.",
+        "angle": "Right-leaning coverage gives more room to the critics: privacy and 'programmable money' fears, risks of deposits leaving banks, and cost estimates far above the ECB's. Its commentary casts the 'sovereignty' pitch as cover for centralisation, contrasting it with Washington's rejection of a central bank digital currency.",
         "outlets": [
           {
             "name": "Brussels Signal",
             "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/12/are-amazon-and-microsoft-cloud-gatekeepers-or-just-too-american-for-brussels/",
-            "note": "Opinion asking whether the firms are gatekeepers or simply 'too American for Brussels'."
+            "url": "https://brusselssignal.eu/2026/12/eu-agrees-digital-euro-with-holding-cap-and-mandatory-acceptance-for-most-businesses/",
+            "note": "Detailed news piece highlighting mandatory acceptance, a bank-commissioned €18bn cost estimate and deposit-flight risks."
           },
           {
-            "name": "Handelsblatt",
-            "lean": "Centre-right",
-            "url": "https://www.handelsblatt.com/technik/it-internet/wettbewerbsaufsicht-eu-reguliert-cloud-dienste-von-amazon-und-microsoft-strenger/100275922.html",
-            "note": "Largely straight wire copy, noting Trump's hostility to EU digital laws."
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/digital-euro-deal-shows-globalism-is-alive-and-well-in-brussels/",
+            "note": "Opinion arguing the deal centralises power under a 'sovereignty' label, unlike the US approach."
           }
         ]
       },
-      "differ": "Where the left's earlier coverage worried the move would be too weak, the right's current take argues it is unjustified and protectionist.",
+      "differ": "The left frames the digital euro as a shield against US payment dominance with privacy built in; the right frames it as costly, intrusive state money that Brussels is pushing despite weak demand.",
       "sources": [
         {
-          "name": "European Commission (DMA)",
-          "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+          "name": "Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
         },
         {
-          "name": "Reuters via Yahoo Finance",
-          "url": "https://finance.yahoo.com/news/eu-designates-aws-azure-gatekeepers-113252698.html"
-        },
-        {
-          "name": "RTÉ",
-          "url": "https://www.rte.ie/news/business/2026/1208/1602099-digital-markets-act/"
-        },
-        {
-          "name": "Agence Europe",
-          "url": "https://agenceurope.eu/en/bulletin/article/13999/10/european-commission-designates-amazon-and-microsoft-as-cloud-gatekeepers-under-dma-google-cloud-spared"
+          "name": "European Parliament",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability"
         }
       ]
     },
     {
-      "topic": "Migration · Returns",
-      "title": "EU capitals prepare to tie visas, trade and aid more tightly to migrant readmissions",
-      "summary": "A confidential document reported by Euronews on 9 December sets out a Franco-German-backed 'migration diplomacy' overhaul that EU ambassadors are expected to endorse on 11 December. It narrows the EU's coordination mechanism to a short list of priority countries, with the Commission and diplomatic service tracking funding and commitments for each and the EU intelligence centre briefing national experts. Levers include visa restrictions under the Visa Code, trade preferences now linked to readmission cooperation, and aid conditionality in the next budget. Bangladesh, whose return rate was about 19% in the first half of 2026, is the only country named so far. Eurostat figures show around 71,600 returns in the first half of the year.",
-      "why": "Returns are the weakest link in EU migration policy, and using trade and aid as leverage reshapes relations with partner countries far beyond migration.",
+      "topic": "Russia · Sanctions",
+      "title": "Bulgaria and Denmark are the last holdouts on the EU's 22nd Russia sanctions package",
+      "summary": "EU ambassadors failed on Wednesday to agree a 22nd package of sanctions against Russia and are due to try again today, before foreign ministers meet in Brussels on Monday. Bulgaria objects to a proposed ban on Russian athletes competing under their flag, arguing it would deter sports bodies from hosting events in Europe. Denmark wants binding limits on Schengen visas for non-essential Russian travel after an alleged Russian plot in Copenhagen, while France, Italy and Spain resist; one compromise would make tourist visas valid only in the issuing country. The draft would also renew the economic sanctions regime for three years rather than six months.",
+      "why": "Sanctions require unanimity, so a single objection can stall the package; the visa fight tests how far the EU will go in restricting ordinary Russians as hybrid attacks mount.",
       "left": {
-        "angle": "No left-leaning outlet had taken up the 9 December plan by publication time. Recent left and critical coverage questions tying trade and aid to deportations, arguing it clashes with Europe's own labour needs and development goals and highlighting what happens to people after they are sent back.",
+        "angle": "Centre-left Brussels coverage leads with the clash between Denmark and France over a tourist ban, linking it to a string of Russian hybrid attacks and plots in Europe. It highlights diplomats' suggestion that French and Italian resistance is about tourism revenue, and casts Bulgaria as taking over Slovakia's role as spoiler on sports sanctions.",
         "outlets": [
           {
             "name": "EUobserver",
             "lean": "Centre-left",
-            "url": "https://euobserver.com/248074/",
-            "note": "Earlier column (Nov 2026) calling the trade-for-returns link contradictory, using Bangladesh as the example."
-          },
-          {
-            "name": "Avvenire",
-            "lean": "Catholic daily, rights-focused",
-            "url": "https://www.avvenire.it/attualita/rimpatri-mai-cosi-alti-da-15-anni-ma-per-chi-torna-linferno-non-e-finito_116889",
-            "note": "8 Dec: record Italian returns, focused on debt and hardship facing returnees."
+            "url": "https://euobserver.com/255129/france-and-denmark-clash-on-banning-russian-tourists-from-eu-as-bulgaria-replaces-slovakia-in-blocking-sanctions-on-russian-sports-teams",
+            "note": "Stresses France's 156,547 visas to Russians in 2025 and security risks from hybrid attacks."
           }
         ]
       },
       "right": {
-        "angle": "No right-leaning take on the new plan was found by publication time. Recent right-leaning coverage presents tougher returns as long-overdue enforcement and as evidence of a political shift across Europe.",
-        "outlets": [
-          {
-            "name": "Brussels Signal",
-            "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/01/eu-eyes-migration-clampdown-with-push-on-deportations-visas/",
-            "note": "Earlier coverage (Jan 2026) of the Commission's push to use visas for deportations."
-          },
-          {
-            "name": "Brussels Signal",
-            "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/12/moroccan-departures-from-ceuta-surge-after-socialist-election-defeat/",
-            "note": "7 Dec: links a rise in departures from Ceuta to the Spanish right's election win."
-          }
-        ]
-      },
-      "differ": "Critics on the left see coercive leverage that harms partners and returnees; the right sees enforcement finally catching up with rhetoric.",
-      "sources": [
-        {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/09/eu-turns-up-pressure-on-countries-refusing-to-take-back-migrants"
-        },
-        {
-          "name": "Novinite",
-          "url": "https://www.novinite.com/view_news.php?id=242000"
-        },
-        {
-          "name": "Agence Europe",
-          "url": "https://agenceurope.eu/en/bulletin/article/13995/13/home-affairs-ministers-to-discuss-russian-visas-solidarity-pool-and-migrant-readmissions"
-        }
-      ]
-    },
-    {
-      "topic": "Ukraine · Security guarantees",
-      "title": "Kushner-led talks on Ukraine's postwar security open in Brussels amid low expectations",
-      "summary": "US envoy Jared Kushner announced military-level talks in Brussels on postwar security guarantees for Ukraine, involving the US, Ukraine, the UK, France, Germany, Italy, Poland, the EU and NATO. After a coordination meeting on 9 December he said significant challenges remain and called for costs to be shared fairly, with Europe in a leading role. NATO and European officials quoted by Politico described the sessions as technical and expected no breakthrough while Moscow refuses to engage. Meanwhile Vladimir Putin vowed to take the whole Zaporizhzhia region, and Donald Trump has threatened that a US government shutdown after 11 December would end foreign aid, including to Ukraine.",
-      "why": "Any settlement will hinge on what guarantees Europe is prepared to provide and fund, and Washington is pushing that burden onto European capitals.",
-      "left": {
-        "angle": "Lean-left coverage foregrounds friction between Washington and Kyiv, especially Marco Rubio calling Volodymyr Zelensky 'ungrateful', alongside Kushner's caution. It treats Russia's battlefield claims as pressure on US negotiators.",
-        "outlets": [
-          {
-            "name": "Al Jazeera",
-            "lean": "Lean left",
-            "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
-            "note": "Leads with allied coordination, then the Rubio–Zelensky row and US caution."
-          },
-          {
-            "name": "The Independent (via Yahoo)",
-            "lean": "Centre-left",
-            "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-rubio-044229144.html",
-            "note": "Live blog leading on Rubio's attack and Senate criticism of Trump's aid threat."
-          }
-        ]
-      },
-      "right": {
-        "angle": "No right-leaning take on the Brussels talks was found from the listed outlets in the last 36 hours.",
+        "angle": "We could not find a distinct right-leaning take on this week's sanctions stand-off from the outlets we track; coverage so far has come mainly from straight-news, Brussels-specialist and Ukrainian outlets.",
         "outlets": []
       },
-      "differ": "Only the left-leaning side had a current take, centred on US–Ukraine tension; right-leaning outlets had not weighed in on this round.",
+      "differ": "Only one side's framing is visible so far: centre-left coverage presents the holdouts as putting business interests ahead of security.",
       "sources": [
         {
           "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/09/russia-vows-to-seize-all-of-zaporizhzhia-as-us-pushes-for-peace-talks"
+          "url": "https://www.euronews.com/2026/12/10/bulgaria-and-denmark-hold-up-new-eu-sanctions-package-against-russia"
         },
         {
-          "name": "Anadolu Agency",
-          "url": "https://www.aa.com.tr/en/americas/us-envoy-says-significant-challenges-remain-as-partners-discuss-ukraine-security-guarantees/4153664"
+          "name": "The Copenhagen Post (Ritzau)",
+          "url": "https://cphpost.dk/2026-12-10/news/round-up/denmark-pushes-for-russian-visa-restrictions-in-new-eu-sanctions-package/"
         },
         {
-          "name": "Kyiv Post (citing Politico)",
-          "url": "https://www.kyivpost.com/post/92528"
-        },
-        {
-          "name": "Euronews",
-          "url": "https://euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down"
+          "name": "Kyiv Independent (earlier, 27 Nov)",
+          "url": "https://kyivindependent.com/bulgaria-holding-eus-22nd-russia-sanctions-package-hostage-in-bid-to-extract-concessions/"
         }
       ]
     }
   ],
   "oneSided": {
     "left": [],
-    "right": [
-      {
-        "title": "Former Belgian PM Elio Di Rupo urges Socialist party to adopt stricter line on migration",
-        "outlet": "Brussels Signal",
-        "lean": "Right",
-        "url": "https://brusselssignal.eu/2026/12/former-belgian-pm-elio-di-rupo-urges-socialist-party-to-adopt-stricter-line-on-migration/"
-      }
-    ]
+    "right": []
   }
 }
