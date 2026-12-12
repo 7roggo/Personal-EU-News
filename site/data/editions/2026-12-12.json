@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T05:45:00Z",
+  "mode": "written",
+  "topline": "Von der Leyen says she will not seek a third term as Commission president; EU ambassadors agree the 22nd Russia sanctions package after Bulgaria lifts its veto; and environment ministers fail to agree a carbon-market reform as Italy holds out.",
+  "stories": [
+    {
+      "topic": "Institutions · Commission presidency",
+      "title": "Von der Leyen says she will step down as Commission president when her term ends in 2029",
+      "summary": "Speaking at a Politico event in Brussels on Thursday evening, Ursula von der Leyen confirmed she will not run for a third term as European Commission president, saying that after ten years it is \"time to move on\". She cited wanting more time with her family. Her current mandate runs to late 2029, and the choice of a successor will follow the 2029 European Parliament elections. German reports list Roberta Metsola, Andrej Plenković and Kyriakos Mitsotakis among names being discussed; Metsola, who spoke after her at the event, declined to say whether she would be interested.",
+      "why": "An early declaration turns von der Leyen into a known-departure president for the rest of her term, which can weaken her leverage over capitals and Parliament, and it opens a three-year contest over who leads the EU executive and how that person is chosen.",
+      "left": {
+        "angle": "Left-leaning German coverage treated the announcement mainly as a personal and institutional milestone, leading with her family reasons and moving quickly to speculation about successors and the contested lead-candidate (Spitzenkandidat) process. It recalled the crises of her tenure as background without delivering a verdict on her record.",
+        "outlets": [
+          {
+            "name": "taz",
+            "lean": "Left",
+            "url": "https://taz.de/EU-Kommissionschefin/!6237885/",
+            "note": "Wire-based report that stresses her family motive and the guessing game over who comes next."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning Brussels coverage reported the decision but used most of its space on the challenges she has faced in Parliament, notably the four censure motions brought against her between mid-2025 and early 2026, including one from Patriots for Europe over the Mercosur deal. The tone is more sceptical of her record, though the text stays factual.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/von-der-leyen-rules-out-third-term-as-european-commission-president/",
+            "note": "Pairs the announcement with a run-down of failed censure votes against her."
+          }
+        ]
+      },
+      "differ": "Left-leaning coverage looks forward to the succession and the rules for choosing it; right-leaning coverage looks back at the parliamentary opposition she has faced.",
+      "sources": [
+        {
+          "name": "EU Perspectives",
+          "url": "https://euperspectives.eu/2026/12/it-is-time-to-move-on-von-der-leyen-closes-door-on-third-term/"
+        },
+        {
+          "name": "Tagesspiegel (dpa)",
+          "url": "https://www.tagesspiegel.de/politik/nach-zehn-jahren-im-amt-von-der-leyen-will-2029-als-eu-kommissionschefin-aufhoren-16394058.html"
+        }
+      ]
+    },
+    {
+      "topic": "Russia · Sanctions",
+      "title": "EU ambassadors agree 22nd Russia sanctions package after Bulgaria drops its veto",
+      "summary": "EU ambassadors reached a preliminary deal on Friday on the 22nd package of sanctions against Russia, first proposed on 23 November, after Bulgaria lifted its objection to measures on Russian athletes and Denmark stood down. The package bars Russian teams from European sporting events, lets individual athletes compete only as neutrals, bans official Russian symbols and limits Russians in sports governing bodies. It also adds banks, crypto platforms and more than 70 shadow-fleet vessels to the blacklist, bans EU firms from repairing Russian energy facilities, and activates an entry ban on soldiers who fought in the invasion, which was narrowed at France's request. Existing economic sanctions are extended for 36 months rather than renewed every six months; foreign ministers are due to adopt the package on Monday.",
+      "why": "The three-year rollover removes a recurring veto point that Hungary and others have used to extract concessions, and the sports measures put the EU at odds with the IOC's decision to readmit Russian athletes.",
+      "left": {
+        "angle": "We did not find a fresh left-leaning take on Friday's agreement from the outlets we track. Earlier left-leaning coverage of the Commission's proposal in November focused on the novelty of using sanctions law to push Russia out of European sport and on the clash this sets up with sports bodies.",
+        "outlets": [
+          {
+            "name": "EUobserver",
+            "lean": "Centre-left",
+            "url": "https://euobserver.com/250900/eu-to-ban-russian-flags-and-teams-at-european-sports-events-in-new-sanctions-round/",
+            "note": "Earlier coverage (November proposal): leads with the ban on Russian flags and teams."
+          },
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://aljazeera.com/news/2026/11/23/eu-plans-sports-ban-in-sweeping-new-russia-sanctions-proposal",
+            "note": "Earlier coverage (23 November): presents the sports ban as the headline of a sweeping package."
+          }
+        ]
+      },
+      "right": {
+        "angle": "We could not find a right-leaning take on the sanctions deal from the outlets we track; coverage so far has come from straight-news, business and Ukrainian outlets.",
+        "outlets": []
+      },
+      "differ": "There is not yet enough partisan coverage to compare; straight-news reports split between a sports-first framing and a focus on the 36-month extension and the diluted visa ban.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/11/eu-sanctions-russias-banks-soldiers-and-athletes-as-bulgaria-lifts-veto"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/"
+        },
+        {
+          "name": "Handelsblatt (dpa)",
+          "url": "https://www.handelsblatt.com/politik/international/neues-sanktionspaket-der-eu-russische-teams-werden-von-sportwettbewerben-in-eu-verbannt/100277172.html"
+        }
+      ]
+    },
+    {
+      "topic": "Climate · Carbon market",
+      "title": "Environment ministers fail to agree carbon-market reform as Italy rejects compromise",
+      "summary": "EU environment ministers ended a Friday meeting that ran past 8pm without a common position on revising the Emissions Trading System, after Italy rejected the Irish presidency's compromise despite four rounds of bridging attempts. Italy was backed by the Visegrad countries, Greece and Romania; Rome wants a slower phase-out of free allowances for industry and suggested a deal in the first quarter of 2027. Poland, Italy and several others again called for postponing ETS2, the carbon price on buildings and road transport due to start in 2028, while France, the Nordics, Spain and others pushed to keep ambition, and Germany sought a steeper cap reduction. In Parliament, a plenary vote planned for 16 December has been pushed back after a rebellion within the centre-right EPP.",
+      "why": "The ETS is the EU's main climate tool and a large revenue source; delay leaves industry, investors and the ETS2 rollout without clarity and shows how energy prices are eroding support for carbon pricing.",
+      "left": {
+        "angle": "We could not find a left-leaning take on Friday's failed Council meeting from the outlets we track; the deadlock was reported overnight mainly by straight-news and specialist outlets.",
+        "outlets": []
+      },
+      "right": {
+        "angle": "We could not find a right-leaning take on the outcome from the outlets we track. Italian domestic reporting, from outlets outside our list, led with environment minister Pichetto Fratin's line that the compromise must improve to protect industry and households.",
+        "outlets": []
+      },
+      "differ": "Partisan coverage has not caught up yet; the straight-news framing is a broad split between cost-conscious industrial states and a group defending climate ambition, rather than Italy alone.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/12/eu-fails-to-clinch-carbon-market-deal-as-italy-digs-in"
+        },
+        {
+          "name": "Agence Europe",
+          "url": "https://agenceurope.eu/en/bulletin/article/14002/3/eu-environment-ministers-struggle-to-agree-on-revision-of-emissions-trading-system"
+        },
+        {
+          "name": "Euronews (7 Dec, Parliament vote)",
+          "url": "https://www.euronews.com/2026/12/07/eu-carbon-market-reform-survives-key-vote-but-still-faces-centre-right-rebellion"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [],
+    "right": []
+  }
+}

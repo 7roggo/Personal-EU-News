@@ -1,142 +1,116 @@
 {
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T05:42:53Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T05:45:00Z",
   "mode": "written",
-  "topline": "Costa pushes EU long-term budget talks into January after Spain's caretaker PM says he cannot sign off; Council and Parliament strike a deal on the digital euro and cash safeguards; and Bulgaria and Denmark hold up the 22nd Russia sanctions package ahead of a fresh attempt today.",
+  "topline": "Von der Leyen says she will not seek a third term as Commission president; EU ambassadors agree the 22nd Russia sanctions package after Bulgaria lifts its veto; and environment ministers fail to agree a carbon-market reform as Italy holds out.",
   "stories": [
     {
-      "topic": "Budget · MFF 2028–2034",
-      "title": "EU budget showdown moved to January after Spain's outgoing PM says he lacks the mandate to agree",
-      "summary": "European Council President António Costa has dropped the 2028–2034 budget negotiations from next week's 17–18 December summit and moved them to the second half of January. The decision followed a letter from Pedro Sánchez, who lost Spain's 29 November election and now leads a caretaker government, saying Spanish law limits him to ordinary business and he could not approve a deal. Alberto Núñez Feijóo, whose Popular Party won, is not expected to take office before January. German Chancellor Friedrich Merz called the delay regrettable but responsible; the December summit is now largely reduced to other business, and a planned negotiating text has been shelved.",
-      "why": "The next seven-year budget, now also tied to Ukraine funding, was meant to be settled in 2026 before France and others enter election cycles; slippage compresses an already tight timetable.",
+      "topic": "Institutions · Commission presidency",
+      "title": "Von der Leyen says she will step down as Commission president when her term ends in 2029",
+      "summary": "Speaking at a Politico event in Brussels on Thursday evening, Ursula von der Leyen confirmed she will not run for a third term as European Commission president, saying that after ten years it is \"time to move on\". She cited wanting more time with her family. Her current mandate runs to late 2029, and the choice of a successor will follow the 2029 European Parliament elections. German reports list Roberta Metsola, Andrej Plenković and Kyriakos Mitsotakis among names being discussed; Metsola, who spoke after her at the event, declined to say whether she would be interested.",
+      "why": "An early declaration turns von der Leyen into a known-departure president for the rest of her term, which can weaken her leverage over capitals and Parliament, and it opens a three-year contest over who leads the EU executive and how that person is chosen.",
       "left": {
-        "angle": "Left-leaning Spanish coverage leads with Sánchez's legal reasoning: caretaker governments are confined to routine business, so deferring to a government with full powers is the correct, constitutional course. It relays Moncloa's account and his call for an orderly handover, with little space for critics in Brussels or the PP.",
-        "outlets": [
-          {
-            "name": "Público",
-            "lean": "Left",
-            "url": "https://www.publico.es/politica/gobierno/sanchez-pide-costa-aplazar-consejo-europeo-haya-nuevo-gobierno.html",
-            "note": "Frames the delay as Sánchez respecting caretaker limits; quotes the letter and Moncloa sources."
-          }
-        ]
-      },
-      "right": {
-        "angle": "Right-leaning Spanish outlets present the delay as a political manoeuvre: Sánchez refused to carry Feijóo's position to Brussels and, they report, failed to warn the PP before writing to Costa. They foreground irritated EU diplomats and PP claims that the legal argument is a pretext.",
-        "outlets": [
-          {
-            "name": "El Español",
-            "lean": "Centre-right",
-            "url": "https://www.elespanol.com/espana/politica/20261211/negativa-sanchez-representar-postura-feijoo-ue-bloquea-presupuesto-europeo-indigna-socios/1003744489893_0.html",
-            "note": "Says Sánchez's refusal to represent Feijóo's line blocked the budget and angered partners."
-          },
-          {
-            "name": "The Objective",
-            "lean": "Right",
-            "url": "https://theobjective.com/espana/politica/2026-12-10/sanchez-consejo-europeo-costa-aplazamiento/",
-            "note": "Leads with the PP learning of the letter from the media, minutes before Costa called Feijóo."
-          }
-        ]
-      },
-      "differ": "The left treats the postponement as constitutional propriety by an outgoing leader; the right treats it as Sánchez sidelining the election winner and embarrassing Spain in Brussels.",
-      "sources": [
-        {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-after-caretaker-spanish-pm-sanchez-seeks-delay"
-        },
-        {
-          "name": "AP (via WRAL)",
-          "url": "https://www.wral.com/news/ap/10cc1-eu-delays-budget-talks-until-january-after-spain-says-it-can-t-approve-a-deal/"
-        },
-        {
-          "name": "Euronews · Europe Tonight",
-          "url": "https://www.euronews.com/2026/12/10/europe-tonight-eu-budget-talks-delayed-transatlantic-war-of-words-over-ukraine-and-a-pivot"
-        }
-      ]
-    },
-    {
-      "topic": "Economy · Digital euro",
-      "title": "Council and Parliament agree rules for a digital euro, paired with new guarantees for cash",
-      "summary": "EU negotiators reached a provisional deal overnight on 10 December on three regulations creating the legal framework for a digital euro and protecting cash. Basic use — holding, sending and receiving — will be free for consumers, merchant fees will be capped, and most businesses will have 18 months after launch to accept it, with exemptions for the smallest cash-only traders. Shops must generally accept notes and coins, 'no cash' signs are banned, and member states must secure access to cash. Holding limits will be set by the ECB within a ceiling fixed by the Council; Christine Lagarde has floated about €3,000, though no figure is in the text. An ECB pilot is expected in 2027, with wider rollout talked about for 2029.",
-      "why": "Supporters see a public European payment rail that cuts reliance on US card schemes and apps; the deal also settles a years-long fight over privacy, bank funding and the future of cash.",
-      "left": {
-        "angle": "Left-leaning coverage leads with independence from US payment giants such as PayPal, Visa and Mastercard and stresses privacy features, including that the ECB should not see users' identities. It notes some disappointment from the left that the final design is more limited than hoped.",
+        "angle": "Left-leaning German coverage treated the announcement mainly as a personal and institutional milestone, leading with her family reasons and moving quickly to speculation about successors and the contested lead-candidate (Spitzenkandidat) process. It recalled the crises of her tenure as background without delivering a verdict on her record.",
         "outlets": [
           {
             "name": "taz",
             "lean": "Left",
-            "url": "https://taz.de/Digitaler-Euro-beschlossen/!6237573/",
-            "note": "Explains anonymity and the reported €3,000 cap, and quotes a Left party voice saying little potential remains."
-          },
-          {
-            "name": "taz (AFP)",
-            "lean": "Left",
-            "url": "https://taz.de/Neues-Zahlungsmittel-ab-2029/!6237533/",
-            "note": "Agency report built around reducing dependence on US payment services."
+            "url": "https://taz.de/EU-Kommissionschefin/!6237885/",
+            "note": "Wire-based report that stresses her family motive and the guessing game over who comes next."
           }
         ]
       },
       "right": {
-        "angle": "Right-leaning coverage gives more room to the critics: privacy and 'programmable money' fears, risks of deposits leaving banks, and cost estimates far above the ECB's. Its commentary casts the 'sovereignty' pitch as cover for centralisation, contrasting it with Washington's rejection of a central bank digital currency.",
+        "angle": "Right-leaning Brussels coverage reported the decision but used most of its space on the challenges she has faced in Parliament, notably the four censure motions brought against her between mid-2025 and early 2026, including one from Patriots for Europe over the Mercosur deal. The tone is more sceptical of her record, though the text stays factual.",
         "outlets": [
           {
             "name": "Brussels Signal",
             "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/12/eu-agrees-digital-euro-with-holding-cap-and-mandatory-acceptance-for-most-businesses/",
-            "note": "Detailed news piece highlighting mandatory acceptance, a bank-commissioned €18bn cost estimate and deposit-flight risks."
-          },
-          {
-            "name": "Brussels Signal",
-            "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/12/digital-euro-deal-shows-globalism-is-alive-and-well-in-brussels/",
-            "note": "Opinion arguing the deal centralises power under a 'sovereignty' label, unlike the US approach."
+            "url": "https://brusselssignal.eu/2026/12/von-der-leyen-rules-out-third-term-as-european-commission-president/",
+            "note": "Pairs the announcement with a run-down of failed censure votes against her."
           }
         ]
       },
-      "differ": "The left frames the digital euro as a shield against US payment dominance with privacy built in; the right frames it as costly, intrusive state money that Brussels is pushing despite weak demand.",
+      "differ": "Left-leaning coverage looks forward to the succession and the rules for choosing it; right-leaning coverage looks back at the parliamentary opposition she has faced.",
       "sources": [
         {
-          "name": "Council of the EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
+          "name": "EU Perspectives",
+          "url": "https://euperspectives.eu/2026/12/it-is-time-to-move-on-von-der-leyen-closes-door-on-third-term/"
         },
         {
-          "name": "European Parliament",
-          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability"
+          "name": "Tagesspiegel (dpa)",
+          "url": "https://www.tagesspiegel.de/politik/nach-zehn-jahren-im-amt-von-der-leyen-will-2029-als-eu-kommissionschefin-aufhoren-16394058.html"
         }
       ]
     },
     {
       "topic": "Russia · Sanctions",
-      "title": "Bulgaria and Denmark are the last holdouts on the EU's 22nd Russia sanctions package",
-      "summary": "EU ambassadors failed on Wednesday to agree a 22nd package of sanctions against Russia and are due to try again today, before foreign ministers meet in Brussels on Monday. Bulgaria objects to a proposed ban on Russian athletes competing under their flag, arguing it would deter sports bodies from hosting events in Europe. Denmark wants binding limits on Schengen visas for non-essential Russian travel after an alleged Russian plot in Copenhagen, while France, Italy and Spain resist; one compromise would make tourist visas valid only in the issuing country. The draft would also renew the economic sanctions regime for three years rather than six months.",
-      "why": "Sanctions require unanimity, so a single objection can stall the package; the visa fight tests how far the EU will go in restricting ordinary Russians as hybrid attacks mount.",
+      "title": "EU ambassadors agree 22nd Russia sanctions package after Bulgaria drops its veto",
+      "summary": "EU ambassadors reached a preliminary deal on Friday on the 22nd package of sanctions against Russia, first proposed on 23 November, after Bulgaria lifted its objection to measures on Russian athletes and Denmark stood down. The package bars Russian teams from European sporting events, lets individual athletes compete only as neutrals, bans official Russian symbols and limits Russians in sports governing bodies. It also adds banks, crypto platforms and more than 70 shadow-fleet vessels to the blacklist, bans EU firms from repairing Russian energy facilities, and activates an entry ban on soldiers who fought in the invasion, which was narrowed at France's request. Existing economic sanctions are extended for 36 months rather than renewed every six months; foreign ministers are due to adopt the package on Monday.",
+      "why": "The three-year rollover removes a recurring veto point that Hungary and others have used to extract concessions, and the sports measures put the EU at odds with the IOC's decision to readmit Russian athletes.",
       "left": {
-        "angle": "Centre-left Brussels coverage leads with the clash between Denmark and France over a tourist ban, linking it to a string of Russian hybrid attacks and plots in Europe. It highlights diplomats' suggestion that French and Italian resistance is about tourism revenue, and casts Bulgaria as taking over Slovakia's role as spoiler on sports sanctions.",
+        "angle": "We did not find a fresh left-leaning take on Friday's agreement from the outlets we track. Earlier left-leaning coverage of the Commission's proposal in November focused on the novelty of using sanctions law to push Russia out of European sport and on the clash this sets up with sports bodies.",
         "outlets": [
           {
             "name": "EUobserver",
             "lean": "Centre-left",
-            "url": "https://euobserver.com/255129/france-and-denmark-clash-on-banning-russian-tourists-from-eu-as-bulgaria-replaces-slovakia-in-blocking-sanctions-on-russian-sports-teams",
-            "note": "Stresses France's 156,547 visas to Russians in 2025 and security risks from hybrid attacks."
+            "url": "https://euobserver.com/250900/eu-to-ban-russian-flags-and-teams-at-european-sports-events-in-new-sanctions-round/",
+            "note": "Earlier coverage (November proposal): leads with the ban on Russian flags and teams."
+          },
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://aljazeera.com/news/2026/11/23/eu-plans-sports-ban-in-sweeping-new-russia-sanctions-proposal",
+            "note": "Earlier coverage (23 November): presents the sports ban as the headline of a sweeping package."
           }
         ]
       },
       "right": {
-        "angle": "We could not find a distinct right-leaning take on this week's sanctions stand-off from the outlets we track; coverage so far has come mainly from straight-news, Brussels-specialist and Ukrainian outlets.",
+        "angle": "We could not find a right-leaning take on the sanctions deal from the outlets we track; coverage so far has come from straight-news, business and Ukrainian outlets.",
         "outlets": []
       },
-      "differ": "Only one side's framing is visible so far: centre-left coverage presents the holdouts as putting business interests ahead of security.",
+      "differ": "There is not yet enough partisan coverage to compare; straight-news reports split between a sports-first framing and a focus on the 36-month extension and the diluted visa ban.",
       "sources": [
         {
           "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/10/bulgaria-and-denmark-hold-up-new-eu-sanctions-package-against-russia"
+          "url": "https://www.euronews.com/2026/12/11/eu-sanctions-russias-banks-soldiers-and-athletes-as-bulgaria-lifts-veto"
         },
         {
-          "name": "The Copenhagen Post (Ritzau)",
-          "url": "https://cphpost.dk/2026-12-10/news/round-up/denmark-pushes-for-russian-visa-restrictions-in-new-eu-sanctions-package/"
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/"
         },
         {
-          "name": "Kyiv Independent (earlier, 27 Nov)",
-          "url": "https://kyivindependent.com/bulgaria-holding-eus-22nd-russia-sanctions-package-hostage-in-bid-to-extract-concessions/"
+          "name": "Handelsblatt (dpa)",
+          "url": "https://www.handelsblatt.com/politik/international/neues-sanktionspaket-der-eu-russische-teams-werden-von-sportwettbewerben-in-eu-verbannt/100277172.html"
+        }
+      ]
+    },
+    {
+      "topic": "Climate · Carbon market",
+      "title": "Environment ministers fail to agree carbon-market reform as Italy rejects compromise",
+      "summary": "EU environment ministers ended a Friday meeting that ran past 8pm without a common position on revising the Emissions Trading System, after Italy rejected the Irish presidency's compromise despite four rounds of bridging attempts. Italy was backed by the Visegrad countries, Greece and Romania; Rome wants a slower phase-out of free allowances for industry and suggested a deal in the first quarter of 2027. Poland, Italy and several others again called for postponing ETS2, the carbon price on buildings and road transport due to start in 2028, while France, the Nordics, Spain and others pushed to keep ambition, and Germany sought a steeper cap reduction. In Parliament, a plenary vote planned for 16 December has been pushed back after a rebellion within the centre-right EPP.",
+      "why": "The ETS is the EU's main climate tool and a large revenue source; delay leaves industry, investors and the ETS2 rollout without clarity and shows how energy prices are eroding support for carbon pricing.",
+      "left": {
+        "angle": "We could not find a left-leaning take on Friday's failed Council meeting from the outlets we track; the deadlock was reported overnight mainly by straight-news and specialist outlets.",
+        "outlets": []
+      },
+      "right": {
+        "angle": "We could not find a right-leaning take on the outcome from the outlets we track. Italian domestic reporting, from outlets outside our list, led with environment minister Pichetto Fratin's line that the compromise must improve to protect industry and households.",
+        "outlets": []
+      },
+      "differ": "Partisan coverage has not caught up yet; the straight-news framing is a broad split between cost-conscious industrial states and a group defending climate ambition, rather than Italy alone.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/12/eu-fails-to-clinch-carbon-market-deal-as-italy-digs-in"
+        },
+        {
+          "name": "Agence Europe",
+          "url": "https://agenceurope.eu/en/bulletin/article/14002/3/eu-environment-ministers-struggle-to-agree-on-revision-of-emissions-trading-system"
+        },
+        {
+          "name": "Euronews (7 Dec, Parliament vote)",
+          "url": "https://www.euronews.com/2026/12/07/eu-carbon-market-reform-survives-key-vote-but-still-faces-centre-right-rebellion"
         }
       ]
     }
