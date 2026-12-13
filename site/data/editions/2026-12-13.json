@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T05:37:32Z",
+  "mode": "written",
+  "topline": "Belgium's government falls over a budget deadlock as King Philippe accepts Bart De Wever's resignation; Carles Puigdemont returns to Spain after nine years under the amnesty; and around 130,000 people march across Germany against the AfD's first state premier.",
+  "stories": [
+    {
+      "topic": "Member states · Belgium",
+      "title": "Belgian government collapses as the king accepts De Wever's resignation over the 2027 budget",
+      "summary": "King Philippe accepted Prime Minister Bart De Wever's resignation on Saturday after the five-party coalition again failed to agree a framework for the 2027 budget. De Wever had first offered to quit on 2 November; the king refused then and gave the parties until 31 December. The coalition needs about €10 billion in savings by 2029, with a deficit above 5% of GDP, and the dispute pitted the Flemish socialists of Vooruit, who want higher taxes on top earners, against the liberal MR, which resists them. The government now continues in a caretaker role on provisional monthly budgets, and the Brussels Times reports that early elections in 2027 look more likely than a reshuffled majority.",
+      "why": "Belgium hosts the EU institutions and has been under the EU's excessive deficit procedure since 2024, so a caretaker government with no budget makes its promised return below 3% of GDP by 2029 harder to deliver.",
+      "left": {
+        "angle": "Left-leaning coverage leads with the social side of the deadlock: the cuts under discussion, including in healthcare and a VAT rise, and the strikes and protests that have drawn tens of thousands. It presents Vooruit and the unions as resisting austerity and calling for the wealthy to pay more, rather than as the cause of the collapse.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king",
+            "note": "Frames it as an austerity fight, foregrounding healthcare cuts, unions and national strikes."
+          }
+        ]
+      },
+      "right": {
+        "angle": "No right-leaning take on Saturday's collapse turned up in this edition's searches. Brussels Signal's earlier coverage of the talks put the blame mainly on Vooruit and stressed the EU deficit procedure and credit-rating downgrades, warning the country could not afford a long crisis.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/11/belgian-socialists-block-budget-deal-de-wever-sent-back-to-the-table/",
+            "note": "Earlier coverage (16 Nov): casts the Socialists as blocking the deal and isolating themselves."
+          },
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/11/belgian-king-refuses-de-wevers-resignation-and-orders-coalition-back-to-budget-talks/",
+            "note": "Earlier coverage (6 Nov): stresses EU fiscal rules and rating cuts as the stakes."
+          }
+        ]
+      },
+      "differ": "The left-leaning account is about who bears the cost of cuts; the right-leaning account is about fiscal credibility and which coalition partner refused to compromise.",
+      "sources": [
+        {
+          "name": "Brussels Times",
+          "url": "https://www.brusselstimes.com/belgium/2447454/whats-next-now-that-de-wevers-government-has-resigned/"
+        },
+        {
+          "name": "Al Jazeera (Reuters/AFP)",
+          "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king"
+        }
+      ]
+    },
+    {
+      "topic": "Member states · Spain / Catalonia",
+      "title": "Puigdemont returns to Spain after nine years abroad, cleared by the amnesty law",
+      "summary": "Former Catalan president Carles Puigdemont flew from Brussels to Barcelona on Saturday and was received at the Catalan parliament, nine years after fleeing over the 2017 independence referendum. His return follows the Supreme Court's decision in November to apply the 2024 amnesty law and drop the remaining case against him, which had centred on misuse of public funds. Puigdemont said the 2017 referendum and declaration were legitimate, called his return a victory, and said he will set out plans for a new independence push on 17 December. His Junts party fell to five seats in the 29 November general election, after which PP and Vox together hold a majority in Madrid.",
+      "why": "The amnesty was the price of Junts' support for Pedro Sánchez and was scrutinised by EU institutions over rule-of-law concerns; with a right-leaning majority forming in Madrid, Catalonia's status is set to return to the centre of Spanish politics.",
+      "left": {
+        "angle": "Left-leaning coverage presents the return as the end of a long legal saga and lets supporters' language of 'normality' and the end of 'repression' carry much of the story, while noting the movement has lost strength. It sets the PP's and Vox's attacks alongside the acting Socialist government's defence of the amnesty, giving space to both camps.",
+        "outlets": [
+          {
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/catalunya/reacciones-vuelta-puigdemont-criticas-golpismo-agradecer-vuelta-normalidad-politica_1_13732257.html",
+            "note": "Round-up of reactions, from PP and Vox's 'golpismo' charges to talk of political normality."
+          },
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile",
+            "note": "Focuses on his plan for a 'government of national confrontation' and the new Madrid arithmetic."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning outlets call Puigdemont a 'golpista' (coup-plotter) and treat the amnesty as a deal in which Sánchez bought Junts' votes with impunity. They stress his lack of regret and Junts' lost leverage, and spend little time on the legal basis of the Supreme Court ruling.",
+        "outlets": [
+          {
+            "name": "El Catalán",
+            "lean": "Right",
+            "url": "https://www.elcatalan.es/el-golpista-puigdemont-vuelve-a-espana-nueve-anos-despues-tras-vender-sus-votos-a-sanchez",
+            "note": "Says he returns 'after selling his votes to Sánchez' and shows no regret."
+          },
+          {
+            "name": "OKDiario",
+            "lean": "Right",
+            "url": "https://okdiario.com/deportes/club-europa-exhibe-independentismo-regreso-del-golpista-puigdemont-no-deberia-haberse-marchado-nunca-21387264",
+            "note": "Criticises a Barcelona football club for welcoming 'the coup-plotter' home."
+          }
+        ]
+      },
+      "differ": "The left-leaning side frames a legal chapter closing and a weakened movement; the right-leaning side frames unpunished sedition bought with parliamentary votes.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/12/puigdemont-returns-to-barcelona-a-free-man-as-catalan-independence-movement-loses-momentum"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile"
+        }
+      ]
+    },
+    {
+      "topic": "Member states · Germany",
+      "title": "Around 130,000 march across Germany against the AfD's first state premier and call for a ban review",
+      "summary": "Protests were held in more than 40 German cities on Saturday, four days after the AfD's Ulrich Siegmund was elected premier of Saxony-Anhalt in a second-round vote with 44 of 83 votes, meaning at least five members of other parties backed him in the secret ballot. Organiser Campact put nationwide turnout at about 130,000; police counted more than 20,000 in Hamburg and about 8,000 at Berlin's Brandenburg Gate, where organisers claimed 30,000. The main demand is that the Federal Constitutional Court review whether the AfD should be banned; Chancellor Friedrich Merz has been sceptical of a ban. The AfD's Saxony-Anhalt branch is classed as confirmed right-wing extremist by the state's domestic intelligence agency.",
+      "why": "The AfD's first government in a German state breaks the 'firewall' in the EU's largest country and feeds a Europe-wide debate on how mainstream parties handle the far right.",
+      "left": {
+        "angle": "Left-leaning coverage leads with the size of the crowds, using organisers' figures first, and treats the protests as a democratic response to a historic rupture. It stresses the CDU's absence from the marches and the AfD's extremist classification, and presents the ban review as a reasonable constitutional step.",
+        "outlets": [
+          {
+            "name": "taz",
+            "lean": "Left",
+            "url": "https://taz.de/Demonstrationen-am-Samstag/!6238061/",
+            "note": "Highlights the Greens' call for the CDU to join and organisers' tallies city by city."
+          },
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany",
+            "note": "Calls Siegmund's win a 'political earthquake' and a blow to Merz, listing his deportation and media plans."
+          }
+        ]
+      },
+      "right": {
+        "angle": "No right-leaning report on Saturday's nationwide marches turned up. Earlier in the week Brussels Signal described the protests on the day of the vote as led by left-wing extremist groups and hailed Siegmund's win as a 'sovereigntist milestone', stressing the former CDU figures joining his cabinet.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/left-wing-extremists-rally-against-afd-in-magdeburg-on-day-of-saxony-anhalt-premier-vote/",
+            "note": "Earlier coverage (8 Dec): focuses on extremist groups among the Magdeburg protesters."
+          },
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/german-states-push-afd-ban-review-as-party-tops-national-polls/",
+            "note": "Earlier coverage (11 Dec): sets the ban push against the AfD leading national polls."
+          }
+        ]
+      },
+      "differ": "Left-leaning outlets see a civic mobilisation defending democracy; right-leaning outlets see a democratic election result and question the protesters and the ban drive.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/12/protests-across-germany-call-for-constitutional-review-of-afd"
+        },
+        {
+          "name": "dpa via Yahoo News",
+          "url": "https://www.yahoo.com/news/world/articles/tens-thousands-protest-germany-against-203325599.html"
+        },
+        {
+          "name": "t-online",
+          "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101574112/siegmund-wahl-proteste-gegen-rechtsextremismus-in-deutschen-grossstaedten.html"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [
+      {
+        "title": "Italian police fire water cannon as clashes erupt at Rome protest",
+        "outlet": "Al Jazeera",
+        "lean": "Lean left",
+        "url": "https://www.aljazeera.com/news/2026/12/12/italian-police-fire-water-cannon-as-clashes-erupt-at-rome-protest"
+      }
+    ],
+    "right": [
+      {
+        "title": "Illegal migrant arrivals in Canary Islands soar as EU-wide crossings fall",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/illegal-migrant-arrivals-in-canary-islands-soar-as-eu-wide-crossings-fall/"
+      },
+      {
+        "title": "Greece resumes national deportation flights as migrant returns climb",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/greece-resumes-national-deportation-flights-as-migrant-returns-climb/"
+      },
+      {
+        "title": "San Marino seals EU deal without a vote as referendum bid awaits ruling",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/san-marino-seals-eu-deal-without-a-vote-as-referendum-bid-awaits-ruling/"
+      }
+    ]
+  }
+}
