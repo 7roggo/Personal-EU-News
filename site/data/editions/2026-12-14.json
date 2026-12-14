@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T05:38:14Z",
+  "mode": "written",
+  "topline": "France's Greens fold their presidential bid into Mélenchon's as David Lisnard launches his campaign; Israel's new government moves to restore ties with Spain and Ireland; Serbia mourns 13 dead after the Barič explosives-plant blast; and the EU backs a Russia–Ukraine holiday truce ahead of Zelensky's Brussels visit.",
+  "stories": [
+    {
+      "topic": "Member states · France 2027",
+      "title": "French Greens vote to back Mélenchon for president as Lisnard opens his campaign on the right",
+      "summary": "About 67% of members of Les Écologistes approved a coalition deal with La France insoumise in an online vote that closed on Sunday morning, with turnout of around 75%. Party leader Marine Tondelier, who had polled at 1–3%, is withdrawing her own bid; in return the Greens get 95 constituencies at the next legislative elections and ministers in any LFI-led government. The vote came days after Mediapart reported that antisemitic and conspiratorial posts had been reshared on Mélenchon's Facebook accounts, which LFI blamed on moderation errors. On the same day the centre-right mayor of Cannes, David Lisnard, drew between 10,000 and 15,000 people to his first big rally in Lyon, calling LFI the most dangerous form of extremism. An Ipsos poll cited by AFP puts Marine Le Pen on 29.5% in the first round and Mélenchon on 17.5%.",
+      "why": "France's 2027 election will decide whether the EU's second-largest economy is led by the far right, the hard left or the centre-right, each with very different positions on EU budgets, Ukraine and NATO.",
+      "left": {
+        "angle": "Left-leaning and wire-based international coverage leads with the stakes against Le Pen: the deal is presented as the left consolidating to reach the runoff, with Tondelier's warning about the most dangerous election of a lifetime given prominence. The antisemitism controversy and internal Green dissent get little or no space in this framing.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president",
+            "note": "Centres the goal of defeating Le Pen and the Ipsos numbers; does not mention the Facebook-posts row."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning outlets treat the Green move as a capitulation to the hard left and focus instead on the right's own momentum. Europe 1 gives Monday's top billing to the 'Lisnard phenomenon', relaying commentators who see hope returning on the right, with only a late note of caution about polls. Brussels Signal's earlier coverage of the pact stressed the foreign-policy compromises and the walkout of pro-European Greens.",
+        "outlets": [
+          {
+            "name": "Europe 1",
+            "lean": "Right",
+            "url": "https://www.europe1.fr/politique/presidentielle-2027-en-france-comme-a-letranger-le-phenomene-lisnard-intrigue-la-presse-1257275",
+            "note": "Press review celebrating Lisnard's Lyon rally; Retailleau's warning about polls comes only at the end."
+          },
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/french-greens-drop-presidential-bid-to-back-melenchon-in-historic-pact-with-lfi/",
+            "note": "Earlier coverage (1 December) of the pact itself, framed around Glucksmann's charge of compromised principles."
+          }
+        ]
+      },
+      "differ": "The left-leaning framing treats the deal as a necessary rally against Le Pen; the right-leaning framing treats it as the left's radicalisation and shifts attention to a resurgent centre-right.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/13/french-greens-back-hard-left-melenchon-in-presidential-race"
+        },
+        {
+          "name": "Public Sénat",
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/13/french-presidential-hopeful-david-lisnard-gathers-15000-people-at-first-campaign-rally-in-"
+        }
+      ]
+    },
+    {
+      "topic": "External relations · Israel",
+      "title": "Israel's new government will return its ambassador to Madrid and reopen its Dublin embassy",
+      "summary": "Israel's new foreign minister, Yair Lapid, announced on Sunday at his handover ceremony that Israel will send an ambassador back to Spain and reopen its embassy in Ireland, three days after Gadi Eisenkot was sworn in as prime minister. Israel withdrew its ambassador from Madrid in May 2024 over Spain's recognition of a Palestinian state, and closed its Dublin embassy in December 2024. Lapid said boycotts do not solve problems, but also rejected genocide and apartheid accusations and ruled out a Palestinian state in the coming years. He invited EU foreign policy chief Kaja Kallas to visit Israel, and in a call with Ursula von der Leyen Eisenkot reportedly asked the EU to shelve pending sanctions proposals. The Irish government welcomed the plan to reopen the embassy.",
+      "why": "Spain and Ireland have led calls in the EU to review trade ties with Israel over Gaza, so a thaw with them could reshape the bloc's debate on sanctions and on the EU-Israel relationship.",
+      "left": {
+        "angle": "Left-leaning Spanish coverage reports the announcement but gives a lot of space to Lapid's combative remarks: his denials of genocide and apartheid, his refusal to apologise and his rejection of Palestinian statehood. It foregrounds the humanitarian situation in Gaza and points readers to analysis calling Eisenkot's changes largely cosmetic.",
+        "outlets": [
+          {
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/internacional/nuevo-gobierno-israel-anuncia-devolvera-embajadora-espana-reabrira-embajada-irlanda_1_13733019.html",
+            "note": "Agency-based report that pairs the thaw with Lapid's hard line on Gaza and a Palestinian state."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning Spanish outlets frame the move as Israel ending a boycott that began under Pedro Sánchez's government, and link it to Spain's political change. They give most of the space to Israeli voices and to the goal of restoring Israel's international standing.",
+        "outlets": [
+          {
+            "name": "OKDiario",
+            "lean": "Right",
+            "url": "https://okdiario.com/espana/israel-pone-fin-boicot-anuncia-que-volvera-tener-embajador-espana-nuevo-gobierno-eisenkot-21391399",
+            "note": "Headline says Israel 'ends the boycott', tracing the rupture to Sánchez's 2024 recognition of Palestine."
+          },
+          {
+            "name": "El Español",
+            "lean": "Centre-right",
+            "url": "https://www.elespanol.com/mundo/oriente-proximo/20261213/israel-anuncia-devolvera-embajadora-espana-recuperar-estatus-internacional/1003744492798_0.html",
+            "note": "Presents it as normalisation after two years of crisis, stressing Israel's bid to recover its international status."
+          }
+        ]
+      },
+      "differ": "Left-leaning coverage asks whether anything changes on Gaza; right-leaning coverage treats the return of the ambassador as the end of a Sánchez-era diplomatic mistake.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/13/israel-to-return-ambassador-to-spain-as-eisenkot-government-seeks-to-mend-ties"
+        },
+        {
+          "name": "The Irish Times",
+          "url": "https://www.irishtimes.com/politics/2026/12/13/israels-new-foreign-minister-announces-that-he-will-reopen-embassy-in-dublin/"
+        },
+        {
+          "name": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/lapid-says-he-hopes-to-restore-ties-with-spain-and-ireland-israel-will-answer-questions-about-actions-of-its-previous-government/"
+        }
+      ]
+    },
+    {
+      "topic": "Enlargement · Serbia",
+      "title": "Serbia mourns 13 dead after explosions at the Prva Iskra explosives plant near Belgrade",
+      "summary": "A chain of explosions in the early hours of Saturday destroyed much of the Prva Iskra explosives plant in Barič, about 30 km south-west of Belgrade, killing at least 13 people and injuring more than 1,770. About 6,000 residents were evacuated and Serbia began three days of national mourning. The cause is unknown: acting defence minister Bratislav Gašić said sabotage could not be ruled out, while the head of military intelligence said there was no information pointing to it. Former president Aleksandar Vučić called the blasts very suspicious. Ursula von der Leyen offered the EU's solidarity and assistance.",
+      "why": "Serbia is an EU candidate whose arms industry has supplied ammunition that reached Ukraine via third countries, and the blast comes amid a series of suspected Russian sabotage attacks on European arms makers and ahead of Serbia's 27 December presidential election.",
+      "left": {
+        "angle": "Left-leaning and liberal coverage leads with the human toll and eyewitness accounts, then sets out the sabotage question carefully. German outlets stress that nothing is proven but place the blast within a pattern of fires and attacks on arms firms in Estonia, Poland, Czechia and elsewhere, some attributed to Russia.",
+        "outlets": [
+          {
+            "name": "taz",
+            "lean": "Left",
+            "url": "https://taz.de/Explosion-in-Serbien/!6238085/",
+            "note": "Agency-based report on the destroyed village, the chain reaction and security services keeping sabotage open."
+          },
+          {
+            "name": "Der Tagesspiegel",
+            "lean": "Centre-left",
+            "url": "https://www.tagesspiegel.de/internationales/fabrik-in-serbien-explodiertwenn-jemand-ein-interesse-hatte-dann-vor-allem-um-nachschub-fur-die-ukraine-zu-schwachen-16402006.html",
+            "note": "Experts argue that if it was sabotage, the motive would be to weaken supplies to Ukraine."
+          },
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications",
+            "note": "Explainer linking the disaster to industrial safety, Serbia's political transition and its neutral arms trade."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning Italian coverage puts the Ukraine link in the headline, saying the plant also made weapons for Kyiv, and stresses the sabotage hypothesis and Italian and EU condolences. In the body the Kyiv link rests on reports relayed by a Belgrade think-tank director, which is more tentative than the headline.",
+        "outlets": [
+          {
+            "name": "Il Giornale",
+            "lean": "Right",
+            "url": "https://www.ilgiornale.it/news/cronaca-internazionale/serbia-esplode-stabilimento-chimico-nellarea-di-belgrado-trecento-feriti/",
+            "note": "Leads with the toll and the claim the plant produced arms for Kyiv; highlights Gašić not ruling out sabotage."
+          }
+        ]
+      },
+      "differ": "Both sides raise sabotage; left-leaning outlets frame it as a possible Russian hybrid attack on Europe's arms supply, while the right-leaning piece emphasises the plant's Ukraine connection itself.",
+      "sources": [
+        {
+          "name": "Al Jazeera (AFP/Reuters)",
+          "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/vucic-serbia-explosives-factory-blasts-suspicious-121226"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/13/serbia-begins-national-mourning-after-deadly-factory-blast"
+        }
+      ]
+    },
+    {
+      "topic": "Ukraine · Ceasefire",
+      "title": "EU welcomes Russia–Ukraine holiday truces and invites Zelensky to Brussels on 17 December",
+      "summary": "After separate calls with Vladimir Putin and Volodymyr Zelensky, Donald Trump announced two short ceasefires, from 31 December to 2 January and from 6 to 8 January, and the Kremlin confirmed them; a third pause over 24–26 December is under discussion. The two sides also plan their largest prisoner exchange of the war, 1,702 for 1,702, tentatively on 15–16 December. European Council President António Costa called the truce a chance to give diplomacy a chance and invited Zelensky to a working meeting in Brussels with Ursula von der Leyen on Thursday. Zelensky said Kyiv supports the pauses and wants them to become a lasting ceasefire, and asked for the last EU accession clusters to be opened before year-end.",
+      "why": "The EU wants a seat in any peace process and is pressing ahead with Ukraine's accession and funding, so the truce tests whether European diplomacy can turn a US-brokered pause into something durable.",
+      "left": {
+        "angle": "Left-leaning coverage leads with the truce but immediately asks whether it will hold, recalling thousands of claimed violations during earlier pauses and the deadly strikes on the day it was announced. It gives prominence to the prisoner exchange and to Zelensky's wish to avoid returning to war, and leaves the EU's role out.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+            "note": "Sceptical explainer on past truce violations, the swap and Moscow's territorial aims."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning commentary credits Trump with the pause but argues Putin cannot be trusted, stressing Russian threats to take all of Zaporizhzhia and Donetsk and wider ideological ambitions. It says little about Ukraine's or Europe's role in the talks.",
+        "outlets": [
+          {
+            "name": "The American Spectator",
+            "lean": "Right",
+            "url": "https://spectator.org/trumps-ukraine-cease-fire-can-putin-be-trusted/",
+            "note": "Opinion column doubting that a holiday truce leads to lasting peace given Putin's record."
+          }
+        ]
+      },
+      "differ": "Both sides doubt the truce will last, but the left-leaning framing dwells on the war's civilian toll while the right-leaning framing centres Trump's deal-making and Putin's untrustworthiness.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap"
+        },
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/92798"
+        },
+        {
+          "name": "Türkiye Today",
+          "url": "https://www.turkiyetoday.com/world/eu-sees-ukraine-holiday-truce-as-peace-opportunity-invites-zelenskyy-to-brussels-3234382"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [
+      {
+        "title": "Le Pen's curious far-right campaign in France's far-flung Mayotte",
+        "outlet": "Al Jazeera",
+        "lean": "Lean left",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/le-pens-curious-far-right-campaign-in-frances-far-flung-mayotte"
+      }
+    ],
+    "right": []
+  }
+}
