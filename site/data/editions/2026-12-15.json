@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T05:36:56Z",
+  "mode": "written",
+  "topline": "EU foreign ministers agree a 22nd Russia sanctions package but split over Russian tourist visas; Feijóo brings Vox into Spain's transfer of power; and MEPs vote today on ending the Article 7 procedure against Hungary.",
+  "stories": [
+    {
+      "topic": "Ukraine · Russia sanctions",
+      "title": "EU ministers agree 22nd Russia sanctions package, but a tourist-visa ban stays off the table",
+      "summary": "At the Foreign Affairs Council in Brussels on 14 December, High Representative Kaja Kallas announced political agreement on a 22nd sanctions package against Russia. It widens listings of banks, crypto platforms and shadow-fleet vessels, bars EU firms from repairing Russian energy facilities, keeps Russian teams and national symbols out of European sports events, and introduces an entry ban for Russian soldiers who fought in the full-scale invasion. Economic sanctions will now be renewed for three years at a time instead of every six months, and Bulgaria dropped its veto on the sports measures after some Kozloduy-linked names were removed. Denmark's push to ban non-essential Schengen visas for Russian tourists failed; Italy's Antonio Tajani called a total ban problematic, while France has pledged to halve its own Russian visas in 2027. Ministers also listed eight people and three entities for hybrid and disinformation activity.",
+      "why": "Moving to three-year renewals reduces the leverage any single government has to hold sanctions hostage every six months. The visa dispute shows that hybrid attacks on EU soil are pushing northern and eastern states to seek tighter travel rules, while southern states with large Russian tourist flows resist.",
+      "left": {
+        "angle": "Centre-left EU-focused coverage leads with the security case for a tourist-visa ban, citing sabotage and assassination plots on EU soil, and casts France's and Italy's resistance as protecting tourism revenue. The sanctions deal itself is treated as expected, with the visa split as the real story.",
+        "outlets": [
+          {
+            "name": "EUobserver",
+            "lean": "Centre-left",
+            "url": "https://euobserver.com/255129/france-and-denmark-clash-on-banning-russian-tourists-from-eu-as-bulgaria-replaces-slovakia-in-blocking-sanctions-on-russian-sports-teams/",
+            "note": "Pre-meeting piece critical of France, quoting a diplomat who says Paris is shielding tourism business interests."
+          }
+        ]
+      },
+      "right": {
+        "angle": "We found no right-leaning outlet's take on the 22nd package within the last 36 hours. Earlier centre-right Italian coverage framed the visa question as a domestic coalition tension, with Tajani deferring to Brussels while the League pushed back on restrictions.",
+        "outlets": [
+          {
+            "name": "Il Foglio",
+            "lean": "Centre-right",
+            "url": "https://www.ilfoglio.it/en/world/2026/09/04/news/tajani-defers-to-brussels-on-visas-for-russian-citizens-the-league-puts-the-brakes-on--406594",
+            "note": "Earlier coverage (September 2026): Tajani defers to the EU on Russian visas as the League resists."
+          }
+        ]
+      },
+      "differ": "Left-leaning coverage treats the missing visa ban as a security gap caused by commercial interests. The only right-leaning take we found is older and frames visas as a matter of national politics and coalition balance.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/14/denmark-and-italy-butt-heads-over-visa-ban-for-russian-tourists"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/11/eu-sanctions-russias-banks-soldiers-and-athletes-as-bulgaria-lifts-veto"
+        },
+        {
+          "name": "Eunews",
+          "url": "https://www.eunews.it/en/2026/12/14/kallas-secures-the-22nd-package-of-sanctions-moscow-is-trying-to-divide-us-but-europe-remains-united-in-support-of-kyiv/"
+        },
+        {
+          "name": "Sofia Globe",
+          "url": "https://sofiaglobe.com/2026/12/14/kallas-eu-foreign-ministers-reach-political-agreement-on-22nd-sanctions-package-on-russia/"
+        }
+      ]
+    },
+    {
+      "topic": "Member states · Spain",
+      "title": "Feijóo brings Vox into Spain's transfer of power as coalition talks enter a decisive week",
+      "summary": "After a two-hour meeting with outgoing prime minister Pedro Sánchez on 14 December, Alberto Núñez Feijóo said the far-right Vox party would have a representative in the handover talks between his Popular Party and the outgoing government. The PP won 132 seats in the 29 November election against 116 for the PSOE and 52 for Vox; together PP and Vox hold 184 seats, above the 176 needed for an absolute majority. Feijóo set out six priorities for the handover, including the EU's 2028–2034 budget, Gibraltar and Morocco, and wants a deal with Vox before the new Cortes convene on 23 December. Vox accepted but said it would stay out of government if the European People's Party ends up dictating the PP's policies, after reports that the EPP opposes Vox running the foreign ministry.",
+      "why": "A PP–Vox coalition would put a Patriots for Europe party into government in the EU's fourth-largest economy. The caretaker situation has already led EU leaders to push budget talks back to January.",
+      "left": {
+        "angle": "Left-leaning Spanish coverage presents Vox's inclusion as a calculated step that normalises a coalition before one has been agreed. It stresses PP–Vox contradictions, Vox's demands for cabinet seats, and Feijóo's partial embrace of Vox ideas such as 'remigration'.",
+        "outlets": [
+          {
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/politica/feijoo-empotra-vox-traspaso-poderes-plenas-negociaciones-gobierno-coalicion_1_13735866.html",
+            "note": "Says Feijóo 'shoehorns' Vox into the handover while both parties deny talks on posts."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage casts Feijóo as a statesman managing an orderly transition and turns criticism back on Sánchez. A more sceptical right-of-centre take focuses on Vox's warning that EPP interference could keep Abascal out of government.",
+        "outlets": [
+          {
+            "name": "ESdiario",
+            "lean": "Right",
+            "url": "https://www.esdiario.com/nacional/261214/205618/feijoo-anticipa-gobierno-coalicion-abascal-incorporando-vox-traspaso-poderes.html",
+            "note": "Praises Feijóo's handling and says he hit the PSOE where it hurts by highlighting his deal-making with Abascal."
+          },
+          {
+            "name": "El Confidencial Digital",
+            "lean": "Centre-right",
+            "url": "https://elconfidencialdigital.com/politica/vox-suma-traspaso-poderes-avisa-feijoo-condicion-que-puede-dejar-abascal-fuera-gobierno/202612150615001510738.html",
+            "note": "Leads with Vox's warning that it will not accept EPP influence over PP policy."
+          }
+        ]
+      },
+      "differ": "The left sees Feijóo's step as normalising the far right before a deal exists. The right sees a confident, institutional handover and treats the real risk as friction between Vox and the EPP.",
+      "sources": [
+        {
+          "name": "Spain in English",
+          "url": "https://www.spainenglish.com/2026/12/14/vox-to-join-spains-power-handover-as-feijoo-seeks-deal-on-next-government/"
+        },
+        {
+          "name": "Europa Press via Infobae",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/14/feijoo-incluye-a-vox-en-el-traspaso-de-poderes-y-abascal-designara-a-un-cargo-para-recibir-esa-informacion/"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate"
+        }
+      ]
+    },
+    {
+      "topic": "Rule of law · Hungary",
+      "title": "European Parliament votes on whether to call for an end to the Article 7 procedure against Hungary",
+      "summary": "MEPs in Strasbourg vote on 15 December on Hungary's rule-of-law record since Péter Magyar's Tisza government took office after the April 2026 election. The EPP, Renew and Greens/EFA have tabled a joint resolution asking the Council to close the Article 7(1) procedure opened in 2018. They argue there is no longer a clear risk of a serious breach, but want further reforms and continued monitoring twice a year. The Socialists and Democrats say reforms are welcome but unfinished and argue that ending the case should need the same two-thirds majority used to open it; Patriots for Europe and the ECR back closure. Any final decision rests with member states in the Council, and Human Rights Watch has urged MEPs to keep scrutiny in place.",
+      "why": "Article 7 is the EU's strongest rule-of-law tool, and Hungary's case is its longest-running test. How Parliament handles a reforming government will shape how the tool is used for other member states.",
+      "left": {
+        "angle": "Centre-left and civil-society coverage credits Magyar's reforms but stresses what remains unfinished, including constitutional appointments, media freedom, asylum and LGBTIQ+ rulings. It warns that ending scrutiny too early could repeat lessons from Poland.",
+        "outlets": [
+          {
+            "name": "EUobserver",
+            "lean": "Centre-left",
+            "url": "https://euobserver.com/251017/meps-still-split-over-ending-hungarys-article-7-sanctions-procedure-as-magyars-reforms-win-praise/",
+            "note": "Earlier coverage (24 Nov): MEPs split, reforms praised, Socialists and Greens want more."
+          },
+          {
+            "name": "Human Rights Watch (via News Minimalist)",
+            "lean": "Civil-liberties watchdog",
+            "url": "https://www.newsminimalist.com/articles/eu-urged-to-keep-rule-of-law-scrutiny-of-hungary-92e12340",
+            "note": "Summary of HRW's 14 December call to keep Article 7 scrutiny running."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning outlets present the procedure as political from the start and accuse Brussels of double standards. Their headlines suggest that concerns about Magyar's own institutional changes are being ignored. We could not open these pieces or confirm their dates, so they are listed as earlier coverage based on headlines only.",
+        "outlets": [
+          {
+            "name": "The European Conservative",
+            "lean": "Right",
+            "url": "https://europeanconservative.com/articles/news/brussels-ready-to-drop-hungary-case-after-orban-defeat/",
+            "note": "Earlier coverage (headline only): says dropping the case after Orbán's defeat exposes double standards."
+          },
+          {
+            "name": "The European Conservative",
+            "lean": "Right",
+            "url": "https://europeanconservative.com/articles/news/patriots-denounce-brussels-silence-over-hungary-rule-of-law-violations/",
+            "note": "Earlier coverage (headline only): Patriots denounce EU silence over Magyar's 'institutional offensive'."
+          }
+        ]
+      },
+      "differ": "The left asks whether Hungary has done enough to leave scrutiny behind. The right argues the case was always partisan and that its quick closure under a friendlier government proves it.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/07/exclusive-socialists-put-brakes-on-hungarys-bid-to-end-eu-rule-of-law-scrutiny"
+        },
+        {
+          "name": "Agence Europe",
+          "url": "https://agenceurope.eu/en/bulletin/article/14002/19/rule-of-law-epp-renew-europe-and-greens-efa-agree-on-resolution-calling-for-closure-of-article-7-procedure"
+        },
+        {
+          "name": "Daily News Hungary",
+          "url": "https://dailynewshungary.com/eu-deadlock-hungarys-rule-of-law-procedure/"
+        },
+        {
+          "name": "European Parliament",
+          "url": "https://www.europarl.europa.eu/news/en/agenda/plenary-news/2026-12-14"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [],
+    "right": [
+      {
+        "title": "Abascal urges Europe to recover its will to decide",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/abascal-urges-europe-to-recover-its-will-to-decide/"
+      }
+    ]
+  }
+}
