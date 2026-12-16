@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T05:38:21Z",
+  "mode": "written",
+  "topline": "EU leaders hold a slimmed-down Brussels summit on Ukraine and the next ECB chief, the EU and India sign their long-awaited trade pact, MEPs ask capitals to close Hungary's Article 7 case, and Vox's 'remigration' demand stirs an EU-level row over Spain's next government.",
+  "stories": [
+    {
+      "topic": "EU institutions · European Council",
+      "title": "EU leaders meet for a one-evening summit on Ukraine and the next ECB president after the budget talks were pushed to January",
+      "summary": "The 27 heads of government gather in Brussels on Wednesday evening for a shortened European Council that replaces the 17–18 December summit. The long-term budget (MFF) debate was moved to the second half of January after Spain's caretaker prime minister Pedro Sánchez told Costa he could not commit to a deal before Alberto Núñez Feijóo takes office. Draft conclusions reaffirm support for Ukraine, call for more bilateral air and missile defence, and look forward to opening Ukraine's last two accession clusters by year-end; the €45bn loan for Kyiv's 2027 budget is not on the table. Leaders are also due to appoint Pablo Hernández de Cos as ECB president, with Laurence Boone and Markus Brunnermeier joining the Executive Board, after MEPs backed him by 477 to 89 on Tuesday. Zelensky is expected in Brussels on Thursday to meet Costa and von der Leyen.",
+      "why": "The summit shows how Spain's government transition is slowing the EU's biggest file, the 2028–2034 budget, while the ECB handover sets the euro area's monetary leadership from February 2027.",
+      "left": {
+        "angle": "Centre-left Brussels coverage treats the meeting as a reduced event after the budget summit collapsed, putting the G20 snub of Russia and the dinner with India's Modi ahead of the leaders' own agenda. It stresses the setback on the budget rather than who is to blame, and notes that Ukraine's financing remains unresolved.",
+        "outlets": [
+          {
+            "name": "EUobserver",
+            "lean": "Centre-left",
+            "url": "https://euobserver.com/259044/this-week-eu-leaders-to-shun-russias-lavrov-at-g20-in-miami-and-eat-dinner-with-indias-modi-in-brussels-following-budget-fiasco/",
+            "note": "Week-ahead piece calls the budget summit a fiasco and frames the Brussels evening around the Modi dinner."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning outlets lead with Spain: Brussels Signal pins the derailment on Sánchez's caretaker government and its dispute with the PP over the handover, and highlights that the Ukraine loan is frozen by the same row. Spanish conservative press focuses on Hernández de Cos, stressing the near-record level of parliamentary support for the first Spaniard to lead the ECB.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/spains-caretaker-government-derails-eu-budget-summit/",
+            "note": "Blames Spain's caretaker executive for derailing the budget summit and links it to the €45bn Ukraine loan freeze."
+          },
+          {
+            "name": "El Debate",
+            "lean": "Right",
+            "url": "https://www.eldebate.com/economia/20261215/eurocamara-allana-ultimos-tramites-antes-nombramiento-cos-apoyo-historico_491918.html",
+            "note": "Stresses the 'historic' 79% backing for Hernández de Cos, second only to Duisenberg in 1998."
+          }
+        ]
+      },
+      "differ": "Left-leaning coverage frames the summit as an anticlimax for the EU as a whole; right-leaning coverage assigns responsibility to Spain's outgoing Socialist government and celebrates the Spanish ECB appointment.",
+      "sources": [
+        {
+          "name": "Council of the EU (invitation letter)",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/european-council-of-16-december-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/"
+        },
+        {
+          "name": "Agence Europe",
+          "url": "https://agenceurope.eu/en/bulletin/article/14004/22/once-again-european-council-expected-to-reiterate-support-for-ukraine"
+        },
+        {
+          "name": "European Pravda",
+          "url": "https://www.eurointegration.com.ua/eng/news/2026/12/10/7251838/"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/european-council-president-invites-zelensky-to-brussels-for-talks-with-eu-leaders-2/"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://en.lb.ua/news/2026/12/15/54668_european_parliament_backs_pablo.html"
+        }
+      ]
+    },
+    {
+      "topic": "Trade · India",
+      "title": "EU and India sign their free trade agreement as Modi visits Brussels",
+      "summary": "Indian Prime Minister Narendra Modi is in Brussels to sign the EU–India free trade agreement, concluded politically in January after talks that began in 2007. The Council authorised signature and provisional application on 9 December; the pact still needs European Parliament consent. It removes or cuts tariffs on the large majority of goods traded both ways, phases Indian duties on most EU cars down towards 10%, and keeps sensitive farm products such as dairy, beef, sugar and rice protected. The EU estimates savings of about €4bn a year for its exporters, on a relationship worth around €180bn annually. A separate investment protection agreement, which Brussels wanted alongside, missed its deadline amid disagreement over tax measures and dispute settlement.",
+      "why": "It is the EU's largest trade opening in years and a central part of its push to diversify away from the US and China amid Trump-era tariffs.",
+      "left": {
+        "angle": "Lean-left international coverage puts the deal in the context of Trump's tariffs, presenting it as India and Europe hedging against Washington. It explains the tariff schedule and also gives space to critics who call some concessions unbalanced.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow",
+            "note": "Frames Modi's tour of trade signings as a response to the 'Trump tariff shadow'."
+          },
+          {
+            "name": "Al Jazeera (via Yahoo Finance)",
+            "lean": "Lean left",
+            "url": "https://finance.yahoo.com/economy/policy/articles/modi-brussels-agenda-eu-india-050941975.html",
+            "note": "Explainer on tariffs, cars, protected farm goods and the defence and mobility side deals."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Brussels Signal frames the visit as a strategic technology partnership, leading with AI cooperation and reducing dependence on the US and China. It reports the procedural steps and trade volume but says little about farmers, tariffs or the missing investment pact.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/modi-heads-to-brussels-with-ai-as-the-new-frontier-of-cooperation/",
+            "note": "Presents AI and tech cooperation as the 'new frontier' of the EU–India relationship."
+          }
+        ]
+      },
+      "differ": "Left-leaning coverage reads the deal through US trade tensions and its winners and losers; right-leaning coverage emphasises strategic and technological autonomy.",
+      "sources": [
+        {
+          "name": "Gujarat Samachar",
+          "url": "https://english.gujaratsamachar.com/news/national/modi-to-sign-india-eu-trade-deal-in-brussels-today-but-the-investment-pact-europe-wanted-has-missed-the-deadline-41673548056"
+        },
+        {
+          "name": "EUobserver",
+          "url": "https://euobserver.com/259044/this-week-eu-leaders-to-shun-russias-lavrov-at-g20-in-miami-and-eat-dinner-with-indias-modi-in-brussels-following-budget-fiasco/"
+        }
+      ]
+    },
+    {
+      "topic": "Rule of law · Hungary",
+      "title": "European Parliament asks member states to close Hungary's Article 7 procedure, with conditions attached",
+      "summary": "MEPs on Tuesday adopted a non-binding resolution saying they no longer see a clear risk of a serious breach of EU values in Hungary and calling on the Council to end the Article 7 procedure opened in 2018. The text, tabled by the EPP, Renew and the Greens, passed by 293 votes to 178 with 166 abstentions, as much of the S&D and the Left abstained and right-wing groups voted against. It credits Péter Magyar's government for joining the EU prosecutor's office and dismantling the Sovereignty Protection Office, but asks for further reforms on judicial appointments, media freedom, asylum law and legislation used to ban Pride events, with reviews at least twice a year. The Council must now decide, and the treaties do not say what majority is needed to close a case.",
+      "why": "It would be the first time an Article 7 procedure is wound down, setting a precedent for how the EU rewards a change of government and handles backsliding.",
+      "left": {
+        "angle": "Centre-left coverage presents the vote as a cautious vote of confidence in Magyar rather than a clean bill of health. It foregrounds the reform demands, the rapporteur's description of the decision as contentious, and the call for independent checks before more EU money flows.",
+        "outlets": [
+          {
+            "name": "EUobserver",
+            "lean": "Centre-left",
+            "url": "https://euobserver.com/259676/meps-end-hungarys-eu-sanctions-procedure-after-nearly-a-decade-but-demand-key-reforms-from-magyar",
+            "note": "Leads with the closure but stresses the conditions MEPs attached for Magyar."
+          }
+        ]
+      },
+      "right": {
+        "angle": "No right-leaning outlet's take on Tuesday's result turned up in the sources available. Earlier conservative coverage portrayed the Parliament's Hungary scrutiny as politically motivated, and argued that Brussels was ready to drop the case only because Orbán lost power; those pieces predate the vote and are labelled as earlier.",
+        "outlets": [
+          {
+            "name": "Hungarian Conservative",
+            "lean": "Right",
+            "url": "https://www.hungarianconservative.com/articles/politics/libe-ep-delegation-hungary-tineke-strik-interference-european-parliament/",
+            "note": "Earlier coverage: called the Parliament's fact-finding visit interference, not investigation."
+          },
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/09/brussels-prepare-to-drop-article-7-against-hungary-before-mission-assesses-reforms/",
+            "note": "Earlier coverage (September): said Brussels was moving to drop Article 7 before reforms were assessed."
+          }
+        ]
+      },
+      "differ": "Left-leaning coverage asks whether Hungary has done enough; right-leaning coverage has long argued the procedure was about Orbán rather than the rule of law.",
+      "sources": [
+        {
+          "name": "Agence Europe",
+          "url": "https://agenceurope.eu/en/bulletin/article/14004/10/hungary-european-parliament-calls-on-eu-council-to-end-article-7-procedure"
+        },
+        {
+          "name": "IntelliNews (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/politics/articles/european-parliament-asks-eu-capitals-172124087.html"
+        },
+        {
+          "name": "Eunews",
+          "url": "https://www.eunews.it/en/2026/12/15/hungary-is-no-longer-at-risk-of-serious-violations-of-eu-values-meps-mark-the-end-of-the-orban-era/"
+        },
+        {
+          "name": "Daily News Hungary",
+          "url": "https://dailynewshungary.com/european-parliament-end-rule-of-law/"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/07/exclusive-socialists-put-brakes-on-hungarys-bid-to-end-eu-rule-of-law-scrutiny"
+        }
+      ]
+    },
+    {
+      "topic": "Member states · Spain",
+      "title": "Vox's 'remigration' demand becomes the flashpoint in Spain's coalition talks, drawing reactions from Berlin and the EPP",
+      "summary": "Vox has made 'remigration' one of its core demands for backing Alberto Núñez Feijóo, alongside 'national priority' for Spaniards. Feijóo said on Monday no wording had been drafted, offering a narrower definition: helping Spaniards abroad return, expelling foreigners who commit crimes and preventing irregular entry from creating rights; the PP's Ester Muñoz said mass deportations would break Spanish and EU law. On Tuesday caretaker government spokesperson Elma Saiz called the concept abominable and endorsed German Chancellor Merz's description of remigration as ethnic cleansing. In Strasbourg, EPP leader Manfred Weber set conditions for working with partners: a pro-European line, support for Ukraine and respect for the rule of law. The new Cortes convene on 23 December, with an investiture vote expected in January.",
+      "why": "A PP–Vox government would bring a hard-right party into power in a large member state and test how far the EPP will stretch its conditions for coalition partners.",
+      "left": {
+        "angle": "Left-leaning Spanish coverage leads with the government's condemnation and Merz's 'ethnic cleansing' line, and details the harshest proposals in Vox's document. It treats the PP's engagement with the term as a sign it is adopting the far right's agenda.",
+        "outlets": [
+          {
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/politica/gobierno-tacha-abominable-remigracion-pp-vox-secunda-definicion-limpieza-etnica-mertz_1_13737719.html",
+            "note": "Leads with the 'abominable' verdict and Vox's proposals, including deporting some people born in Spain."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning commentary casts Weber, not Vox, as the problem, accusing the EPP leader of trying to derail a right-wing majority through his alliance with the Socialists. It plays down the content of Vox's plan and presents remigration as a legitimate migration debate.",
+        "outlets": [
+          {
+            "name": "Hungarian Conservative",
+            "lean": "Right",
+            "url": "https://www.hungarianconservative.com/articles/politics/epp-manfred-weber-spain-pp-vox-coalition-remigration/",
+            "note": "Frames Weber's conditions as a threat to Spain's right-wing coalition talks."
+          }
+        ]
+      },
+      "differ": "The left asks whether the PP is normalising a far-right concept; the right asks whether Brussels and the EPP leadership are meddling in a democratic majority.",
+      "sources": [
+        {
+          "name": "Spain in English",
+          "url": "https://www.spainenglish.com/2026/12/15/spains-caretaker-government-calls-voxs-remigration-plan-abominable-as-coalition-talks-continue/"
+        },
+        {
+          "name": "El Constitucional",
+          "url": "https://www.elconstitucional.es/en/national/pp-caves-to-the-far-right-vox-with-remigration-to-close-the-executive-branch-with-abascal-am-convinced-that-there-is-going-to-be-government_12366_102.html"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [
+      {
+        "title": "Convocada una protesta en Tenerife contra el odio y las muertes en el mar: ''La remigración es limpieza étnica''",
+        "outlet": "elDiario.es",
+        "lean": "Left",
+        "url": "https://www.eldiario.es/canariasahora/sociedad/convocada-protesta-tenerife-odio-muertes-mar-remigracion-limpieza-etnica_1_13738563.html"
+      }
+    ],
+    "right": [
+      {
+        "title": "Four EU countries ask Brussels to protect oil refineries from its own climate regulations",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/four-eu-countries-ask-brussels-to-protect-oil-refineries-from-its-own-climate-regulations/"
+      }
+    ]
+  }
+}
