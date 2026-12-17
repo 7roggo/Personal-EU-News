@@ -1,204 +1,153 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T05:38:21Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T05:44:20Z",
   "mode": "written",
-  "topline": "EU leaders hold a slimmed-down Brussels summit on Ukraine and the next ECB chief, the EU and India sign their long-awaited trade pact, MEPs ask capitals to close Hungary's Article 7 case, and Vox's 'remigration' demand stirs an EU-level row over Spain's next government.",
+  "topline": "EU leaders clear the way for Ukraine and Moldova to open their last accession clusters and formally name Hernández de Cos to the ECB, MEPs back a weaker 2035 car CO2 target, and Parliament approves the EU–Indonesia trade pact.",
   "stories": [
     {
-      "topic": "EU institutions · European Council",
-      "title": "EU leaders meet for a one-evening summit on Ukraine and the next ECB president after the budget talks were pushed to January",
-      "summary": "The 27 heads of government gather in Brussels on Wednesday evening for a shortened European Council that replaces the 17–18 December summit. The long-term budget (MFF) debate was moved to the second half of January after Spain's caretaker prime minister Pedro Sánchez told Costa he could not commit to a deal before Alberto Núñez Feijóo takes office. Draft conclusions reaffirm support for Ukraine, call for more bilateral air and missile defence, and look forward to opening Ukraine's last two accession clusters by year-end; the €45bn loan for Kyiv's 2027 budget is not on the table. Leaders are also due to appoint Pablo Hernández de Cos as ECB president, with Laurence Boone and Markus Brunnermeier joining the Executive Board, after MEPs backed him by 477 to 89 on Tuesday. Zelensky is expected in Brussels on Thursday to meet Costa and von der Leyen.",
-      "why": "The summit shows how Spain's government transition is slowing the EU's biggest file, the 2028–2034 budget, while the ECB handover sets the euro area's monetary leadership from February 2027.",
+      "topic": "Enlargement · Ukraine & Moldova",
+      "title": "EU leaders back opening Ukraine's and Moldova's final accession clusters by year-end as Hungary and Slovakia drop objections",
+      "summary": "At their one-evening summit in Brussels on 16 December, EU leaders said they look forward to opening the remaining negotiating clusters for Ukraine and Moldova before the end of the year, covering agriculture and the green agenda. Hungary's prime minister Péter Magyar lifted his veto after Kyiv passed legislation on ethnic Hungarian minority rights, and Slovakia's Robert Fico also agreed, according to reports from the summit; other capitals had already dropped reservations once safeguards for sensitive farm imports were added. Formal approval is expected by written procedure, followed by intergovernmental conferences in the coming days. The same summit formally appointed Pablo Hernández de Cos as ECB president from 8 February 2027, while a proposed €45bn loan to cover Ukraine's 2027 budget gap still faces opt-outs from Hungary, Slovakia and Czechia.",
+      "why": "Opening all clusters would put both candidates' talks fully under way for the first time, after a year in which the process stalled repeatedly over Hungarian vetoes. Ukraine's 2027 financing is still unresolved.",
       "left": {
-        "angle": "Centre-left Brussels coverage treats the meeting as a reduced event after the budget summit collapsed, putting the G20 snub of Russia and the dinner with India's Modi ahead of the leaders' own agenda. It stresses the setback on the budget rather than who is to blame, and notes that Ukraine's financing remains unresolved.",
+        "angle": "We did not find a left-leaning outlet from our list with its own write-up of the cluster decision by publication time. Related centre-left coverage from EUobserver set the summit against what it portrayed as Europe being outplayed at the G20 a day earlier, stressing US warmth towards Moscow and Zelensky's exclusion rather than enlargement.",
         "outlets": [
           {
             "name": "EUobserver",
             "lean": "Centre-left",
-            "url": "https://euobserver.com/259044/this-week-eu-leaders-to-shun-russias-lavrov-at-g20-in-miami-and-eat-dinner-with-indias-modi-in-brussels-following-budget-fiasco/",
-            "note": "Week-ahead piece calls the budget summit a fiasco and frames the Brussels evening around the Modi dinner."
+            "url": "https://euobserver.com/259635/eu-leaders-walk-into-russia-pr-trap-at-trumps-crass-and-vulgar-g20-summit/",
+            "note": "Related context, not about the clusters: a sharply critical piece on the G20 that frames EU leaders as handing Moscow a PR win."
           }
         ]
       },
       "right": {
-        "angle": "Right-leaning outlets lead with Spain: Brussels Signal pins the derailment on Sánchez's caretaker government and its dispute with the PP over the handover, and highlights that the Ukraine loan is frozen by the same row. Spanish conservative press focuses on Hernández de Cos, stressing the near-record level of parliamentary support for the first Spaniard to lead the ECB.",
+        "angle": "We did not find a right-leaning take on the summit decision by publication time. Earlier Hungarian Conservative coverage presented Budapest's support for Ukraine's talks as strictly conditional, tied to minority-rights guarantees for Hungarians in Transcarpathia. That is the condition reported as met this week.",
         "outlets": [
           {
-            "name": "Brussels Signal",
+            "name": "Hungarian Conservative",
             "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/12/spains-caretaker-government-derails-eu-budget-summit/",
-            "note": "Blames Spain's caretaker executive for derailing the budget summit and links it to the €45bn Ukraine loan freeze."
-          },
-          {
-            "name": "El Debate",
-            "lean": "Right",
-            "url": "https://www.eldebate.com/economia/20261215/eurocamara-allana-ultimos-tramites-antes-nombramiento-cos-apoyo-historico_491918.html",
-            "note": "Stresses the 'historic' 79% backing for Hernández de Cos, second only to Duisenberg in 1998."
+            "url": "https://www.hungarianconservative.com/?p=86156",
+            "note": "Earlier coverage (October): stresses that Hungary's backing depended on Ukraine passing minority-education legislation."
           }
         ]
       },
-      "differ": "Left-leaning coverage frames the summit as an anticlimax for the EU as a whole; right-leaning coverage assigns responsibility to Spain's outgoing Socialist government and celebrates the Spanish ECB appointment.",
+      "differ": "Neither side's own framing of the decision itself was available yet. Earlier coverage shows the split: centre-left outlets look at Europe's standing against Washington and Moscow, while Hungarian conservative outlets look at what Budapest secured for its minority.",
       "sources": [
         {
-          "name": "Council of the EU (invitation letter)",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/european-council-of-16-december-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/"
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
         },
         {
-          "name": "Agence Europe",
-          "url": "https://agenceurope.eu/en/bulletin/article/14004/22/once-again-european-council-expected-to-reiterate-support-for-ukraine"
-        },
-        {
-          "name": "European Pravda",
-          "url": "https://www.eurointegration.com.ua/eng/news/2026/12/10/7251838/"
+          "name": "Reuters (via Daily Maverick)",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-17-eu-leaders-agree-ukraine-can-take-further-step-in-membership-bid/"
         },
         {
           "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/european-council-president-invites-zelensky-to-brussels-for-talks-with-eu-leaders-2/"
+          "url": "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/"
         },
         {
-          "name": "LB.ua",
-          "url": "https://en.lb.ua/news/2026/12/15/54668_european_parliament_backs_pablo.html"
+          "name": "Table.Briefings",
+          "url": "https://table.media/en/europe/talk-of-the-town/eu-summit-hungary-and-slovakia-agree-to-open-remaining-accession-clusters-for-ukraine-and-moldova"
+        },
+        {
+          "name": "Euronews (summit live)",
+          "url": "https://www.euronews.com/2026/12/16/eu-summit-leaders-to-meet-modi-after-free-trade-deal-signature"
+        },
+        {
+          "name": "DPA (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/economy/policy/articles/hern-ndez-cos-appointed-ecb-221819534.html"
         }
       ]
     },
     {
-      "topic": "Trade · India",
-      "title": "EU and India sign their free trade agreement as Modi visits Brussels",
-      "summary": "Indian Prime Minister Narendra Modi is in Brussels to sign the EU–India free trade agreement, concluded politically in January after talks that began in 2007. The Council authorised signature and provisional application on 9 December; the pact still needs European Parliament consent. It removes or cuts tariffs on the large majority of goods traded both ways, phases Indian duties on most EU cars down towards 10%, and keeps sensitive farm products such as dairy, beef, sugar and rice protected. The EU estimates savings of about €4bn a year for its exporters, on a relationship worth around €180bn annually. A separate investment protection agreement, which Brussels wanted alongside, missed its deadline amid disagreement over tax measures and dispute settlement.",
-      "why": "It is the EU's largest trade opening in years and a central part of its push to diversify away from the US and China amid Trump-era tariffs.",
+      "topic": "Climate · Car CO2 rules",
+      "title": "European Parliament votes to loosen the 2035 zero-emission target for new cars",
+      "summary": "MEPs adopted their negotiating position on car and van CO2 rules in Strasbourg by 363 votes to 189, with 102 abstentions. The text replaces the 100% cut required for new cars from 2035 with 87.5% against 2021 levels, which can rise to 95% through credits for low-carbon EU-made steel, going further than the Commission's proposed 90%. It also sets an 80% target for vans in 2035, adds extra credits for small EU-built electric cars, and creates a category for vehicles running only on renewable fuels. Member states have not yet agreed their position, so the existing rules apply until a deal is struck, probably in 2027 under the incoming Lithuanian presidency.",
+      "why": "It is the clearest sign yet that the centre-right-led majority is ready to rewrite a flagship Green Deal law. The final outcome now depends on talks with governments split between France and Germany's line and those that want stricter targets.",
       "left": {
-        "angle": "Lean-left international coverage puts the deal in the context of Trump's tariffs, presenting it as India and Europe hedging against Washington. It explains the tariff schedule and also gives space to critics who call some concessions unbalanced.",
+        "angle": "We did not find a fresh piece from our left-leaning list on this week's plenary vote. Criticism in straight-news reports came mainly from the Greens, who argued Parliament was backing a declining business model, and from transport NGOs. Earlier left-wing Spanish coverage of the Commission's original proposal framed the rollback as the EU yielding to carmaker lobbying.",
         "outlets": [
           {
-            "name": "Al Jazeera",
-            "lean": "Lean left",
-            "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow",
-            "note": "Frames Modi's tour of trade signings as a response to the 'Trump tariff shadow'."
-          },
-          {
-            "name": "Al Jazeera (via Yahoo Finance)",
-            "lean": "Lean left",
-            "url": "https://finance.yahoo.com/economy/policy/articles/modi-brussels-agenda-eu-india-050941975.html",
-            "note": "Explainer on tariffs, cars, protected farm goods and the defence and mobility side deals."
+            "name": "El Salto",
+            "lean": "Left",
+            "url": "https://www.elsaltodiario.com/industria-automovilistica/ue-cede-presion-industria-veto-coches-combustion-2035",
+            "note": "Earlier coverage (December 2025, on the Commission proposal): casts the change as a concession to industry pressure."
           }
         ]
       },
       "right": {
-        "angle": "Brussels Signal frames the visit as a strategic technology partnership, leading with AI cooperation and reducing dependence on the US and China. It reports the procedural steps and trade volume but says little about farmers, tariffs or the missing investment pact.",
+        "angle": "Right-leaning outlets present the vote as the end of the 'combustion engine ban', with Brussels Signal reporting it as Parliament dismantling a flagship climate rule and noting that the Patriots still found the cut too small. Hungarian Conservative's write-up leads with the extra flexibility for carmakers and headlines the 95% figure, giving little room to critics.",
         "outlets": [
           {
             "name": "Brussels Signal",
             "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/12/modi-heads-to-brussels-with-ai-as-the-new-frontier-of-cooperation/",
-            "note": "Presents AI and tech cooperation as the 'new frontier' of the EU–India relationship."
+            "url": "https://brusselssignal.eu/2026/12/european-parliament-votes-to-drop-eus-flagship-2035-combustion-engine-ban/",
+            "note": "Frames the vote as dropping the ban; notes both green critics and the Patriots' view that it does not go far enough."
+          },
+          {
+            "name": "Hungarian Conservative",
+            "lean": "Right",
+            "url": "https://www.hungarianconservative.com/articles/current/eu-parliament-backs-flexible-vehicle-emissions-rules/",
+            "note": "Brief, positive account focused on flexibility and incentives for manufacturers."
           }
         ]
       },
-      "differ": "Left-leaning coverage reads the deal through US trade tensions and its winners and losers; right-leaning coverage emphasises strategic and technological autonomy.",
+      "differ": "Right-leaning coverage treats the vote as an overdue reversal of a ban, while the criticism carried in straight-news reports frames it as weakening climate policy and Europe's EV transition.",
       "sources": [
         {
-          "name": "Gujarat Samachar",
-          "url": "https://english.gujaratsamachar.com/news/national/modi-to-sign-india-eu-trade-deal-in-brussels-today-but-the-investment-pact-europe-wanted-has-missed-the-deadline-41673548056"
+          "name": "Euronews (via Yahoo)",
+          "url": "https://ca.news.yahoo.com/meps-vote-scrap-eus-2035-141031574.html"
         },
         {
-          "name": "EUobserver",
-          "url": "https://euobserver.com/259044/this-week-eu-leaders-to-shun-russias-lavrov-at-g20-in-miami-and-eat-dinner-with-indias-modi-in-brussels-following-budget-fiasco/"
+          "name": "EU Perspectives",
+          "url": "https://euperspectives.eu/2026/12/eu-car-co2-rules-2035-parliament-vote/"
+        },
+        {
+          "name": "EPP Group",
+          "url": "https://www.eppgroup.eu/newsroom/parliament-backs-epp-push-to-reverse-combustion-engine-ban"
         }
       ]
     },
     {
-      "topic": "Rule of law · Hungary",
-      "title": "European Parliament asks member states to close Hungary's Article 7 procedure, with conditions attached",
-      "summary": "MEPs on Tuesday adopted a non-binding resolution saying they no longer see a clear risk of a serious breach of EU values in Hungary and calling on the Council to end the Article 7 procedure opened in 2018. The text, tabled by the EPP, Renew and the Greens, passed by 293 votes to 178 with 166 abstentions, as much of the S&D and the Left abstained and right-wing groups voted against. It credits Péter Magyar's government for joining the EU prosecutor's office and dismantling the Sovereignty Protection Office, but asks for further reforms on judicial appointments, media freedom, asylum law and legislation used to ban Pride events, with reviews at least twice a year. The Council must now decide, and the treaties do not say what majority is needed to close a case.",
-      "why": "It would be the first time an Article 7 procedure is wound down, setting a precedent for how the EU rewards a change of government and handles backsliding.",
+      "topic": "Trade · Indonesia",
+      "title": "European Parliament approves the EU–Indonesia trade and investment agreements",
+      "summary": "MEPs approved the EU–Indonesia Comprehensive Economic Partnership Agreement on 16 December by 471 votes to 91, with 80 abstentions, and a separate investment protection agreement by 528 to 75. Indonesia will remove duties on more than 98% of tariff lines for EU exports over five years, and the Commission estimates savings of about €600m a year for EU firms. The deal also covers services, digital trade, energy and critical raw materials such as nickel, and is due to apply provisionally from 1 January. Lead MEP Iuliu Winkler (EPP) called it a benchmark for talks with the Philippines, Thailand and Malaysia, while some MEPs raised concerns about palm oil, mining and deforestation.",
+      "why": "It is part of the EU's push to diversify supply chains and secure critical minerals away from China, following the India deal signed the same week.",
       "left": {
-        "angle": "Centre-left coverage presents the vote as a cautious vote of confidence in Magyar rather than a clean bill of health. It foregrounds the reform demands, the rapporteur's description of the decision as contentious, and the call for independent checks before more EU money flows.",
+        "angle": "Centre-left EUobserver leads with what EU exporters gain and puts the trade-off in its headline: lower tariffs in return for access to Indonesia's critical minerals. It quotes the Commission calling the relationship untapped, and the visible text does not cover environmental critics.",
         "outlets": [
           {
             "name": "EUobserver",
             "lean": "Centre-left",
-            "url": "https://euobserver.com/259676/meps-end-hungarys-eu-sanctions-procedure-after-nearly-a-decade-but-demand-key-reforms-from-magyar",
-            "note": "Leads with the closure but stresses the conditions MEPs attached for Magyar."
+            "url": "https://euobserver.com/260065/meps-approve-eu-indonesia-trade-pact-with-tariffs-slashed-in-return-for-access-to-critical-minerals/",
+            "note": "Focuses on tariff cuts and the minerals-for-market-access bargain."
           }
         ]
       },
       "right": {
-        "angle": "No right-leaning outlet's take on Tuesday's result turned up in the sources available. Earlier conservative coverage portrayed the Parliament's Hungary scrutiny as politically motivated, and argued that Brussels was ready to drop the case only because Orbán lost power; those pieces predate the vote and are labelled as earlier.",
+        "angle": "We did not find a right-leaning take on the Parliament vote itself. Earlier libertarian coverage of the signing described the pact as managed trade rather than free trade, stressing the EU's raw-materials motive and the palm-oil and nickel compromises.",
         "outlets": [
           {
-            "name": "Hungarian Conservative",
-            "lean": "Right",
-            "url": "https://www.hungarianconservative.com/articles/politics/libe-ep-delegation-hungary-tineke-strik-interference-european-parliament/",
-            "note": "Earlier coverage: called the Parliament's fact-finding visit interference, not investigation."
-          },
-          {
-            "name": "Brussels Signal",
-            "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/09/brussels-prepare-to-drop-article-7-against-hungary-before-mission-assesses-reforms/",
-            "note": "Earlier coverage (September): said Brussels was moving to drop Article 7 before reforms were assessed."
+            "name": "Foundation for Economic Education",
+            "lean": "Right-libertarian",
+            "url": "https://fee.org/articles/another-asian-deal-for-brussels/",
+            "note": "Earlier coverage (1 December, on the signing): calls it a pragmatic middle path that will not solve everything."
           }
         ]
       },
-      "differ": "Left-leaning coverage asks whether Hungary has done enough; right-leaning coverage has long argued the procedure was about Orbán rather than the rule of law.",
+      "differ": "The centre-left piece sees a geopolitical bargain over minerals. The earlier libertarian piece is more sceptical that the deal amounts to real free trade.",
       "sources": [
         {
           "name": "Agence Europe",
-          "url": "https://agenceurope.eu/en/bulletin/article/14004/10/hungary-european-parliament-calls-on-eu-council-to-end-article-7-procedure"
+          "url": "https://agenceurope.eu/en/bulletin/article/14005/28/european-parliament-gives-final-approval-to-trade-and-investment-agreements"
         },
         {
-          "name": "IntelliNews (via Yahoo News)",
-          "url": "https://www.yahoo.com/news/politics/articles/european-parliament-asks-eu-capitals-172124087.html"
+          "name": "The Brussels Times",
+          "url": "https://www.brusselstimes.com/eu-affairs/2453281/meps-back-eu-indonesia-trade-pact-reshaping-a-740-million-strong-market"
         },
         {
-          "name": "Eunews",
-          "url": "https://www.eunews.it/en/2026/12/15/hungary-is-no-longer-at-risk-of-serious-violations-of-eu-values-meps-mark-the-end-of-the-orban-era/"
-        },
-        {
-          "name": "Daily News Hungary",
-          "url": "https://dailynewshungary.com/european-parliament-end-rule-of-law/"
-        },
-        {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/07/exclusive-socialists-put-brakes-on-hungarys-bid-to-end-eu-rule-of-law-scrutiny"
-        }
-      ]
-    },
-    {
-      "topic": "Member states · Spain",
-      "title": "Vox's 'remigration' demand becomes the flashpoint in Spain's coalition talks, drawing reactions from Berlin and the EPP",
-      "summary": "Vox has made 'remigration' one of its core demands for backing Alberto Núñez Feijóo, alongside 'national priority' for Spaniards. Feijóo said on Monday no wording had been drafted, offering a narrower definition: helping Spaniards abroad return, expelling foreigners who commit crimes and preventing irregular entry from creating rights; the PP's Ester Muñoz said mass deportations would break Spanish and EU law. On Tuesday caretaker government spokesperson Elma Saiz called the concept abominable and endorsed German Chancellor Merz's description of remigration as ethnic cleansing. In Strasbourg, EPP leader Manfred Weber set conditions for working with partners: a pro-European line, support for Ukraine and respect for the rule of law. The new Cortes convene on 23 December, with an investiture vote expected in January.",
-      "why": "A PP–Vox government would bring a hard-right party into power in a large member state and test how far the EPP will stretch its conditions for coalition partners.",
-      "left": {
-        "angle": "Left-leaning Spanish coverage leads with the government's condemnation and Merz's 'ethnic cleansing' line, and details the harshest proposals in Vox's document. It treats the PP's engagement with the term as a sign it is adopting the far right's agenda.",
-        "outlets": [
-          {
-            "name": "elDiario.es",
-            "lean": "Left",
-            "url": "https://www.eldiario.es/politica/gobierno-tacha-abominable-remigracion-pp-vox-secunda-definicion-limpieza-etnica-mertz_1_13737719.html",
-            "note": "Leads with the 'abominable' verdict and Vox's proposals, including deporting some people born in Spain."
-          }
-        ]
-      },
-      "right": {
-        "angle": "Right-leaning commentary casts Weber, not Vox, as the problem, accusing the EPP leader of trying to derail a right-wing majority through his alliance with the Socialists. It plays down the content of Vox's plan and presents remigration as a legitimate migration debate.",
-        "outlets": [
-          {
-            "name": "Hungarian Conservative",
-            "lean": "Right",
-            "url": "https://www.hungarianconservative.com/articles/politics/epp-manfred-weber-spain-pp-vox-coalition-remigration/",
-            "note": "Frames Weber's conditions as a threat to Spain's right-wing coalition talks."
-          }
-        ]
-      },
-      "differ": "The left asks whether the PP is normalising a far-right concept; the right asks whether Brussels and the EPP leadership are meddling in a democratic majority.",
-      "sources": [
-        {
-          "name": "Spain in English",
-          "url": "https://www.spainenglish.com/2026/12/15/spains-caretaker-government-calls-voxs-remigration-plan-abominable-as-coalition-talks-continue/"
-        },
-        {
-          "name": "El Constitucional",
-          "url": "https://www.elconstitucional.es/en/national/pp-caves-to-the-far-right-vox-with-remigration-to-close-the-executive-branch-with-abascal-am-convinced-that-there-is-going-to-be-government_12366_102.html"
+          "name": "EU Perspectives",
+          "url": "https://euperspectives.eu/2026/12/eu-indonesia-trade-deal-parliament-critical-materials/"
         }
       ]
     }
@@ -206,18 +155,30 @@
   "oneSided": {
     "left": [
       {
-        "title": "Convocada una protesta en Tenerife contra el odio y las muertes en el mar: ''La remigración es limpieza étnica''",
-        "outlet": "elDiario.es",
-        "lean": "Left",
-        "url": "https://www.eldiario.es/canariasahora/sociedad/convocada-protesta-tenerife-odio-muertes-mar-remigracion-limpieza-etnica_1_13738563.html"
+        "title": "MEPs press EU commission to speed up delayed Russian oil ban, before descending into row over German war crimes, Moscow visits and nuclear threats",
+        "outlet": "EUobserver",
+        "lean": "Centre-left",
+        "url": "https://euobserver.com/259980/meps-press-commission-to-speed-up-delayed-russian-oil-ban-before-descending-into-row-over-german-war-crimes-moscow-visits-and-nuclear-threats/"
+      },
+      {
+        "title": "Trump and Xi pushed EU and India closer: Who wins from their trade deal and what's left unresolved?",
+        "outlet": "EUobserver",
+        "lean": "Centre-left",
+        "url": "https://euobserver.com/259813/trump-and-xi-pushed-eu-and-india-closer-who-wins-from-their-trade-deal-and-whats-left-unresolved/"
       }
     ],
     "right": [
       {
-        "title": "Four EU countries ask Brussels to protect oil refineries from its own climate regulations",
-        "outlet": "Brussels Signal",
+        "title": "EP Ties Ending Hungary's Article 7 to Migration Pact and Further Reforms",
+        "outlet": "Hungarian Conservative",
         "lean": "Right",
-        "url": "https://brusselssignal.eu/2026/12/four-eu-countries-ask-brussels-to-protect-oil-refineries-from-its-own-climate-regulations/"
+        "url": "https://www.hungarianconservative.com/articles/current/ep-resolution-article-7-migration-pact-reform-hungary/"
+      },
+      {
+        "title": "Albania Could Conclude EU Accession Talks in 2027, Kos Says",
+        "outlet": "Hungarian Conservative",
+        "lean": "Right",
+        "url": "https://www.hungarianconservative.com/articles/current/albania-eu-accession-2027-reform-challenges/"
       }
     ]
   }
