@@ -1,185 +1,178 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-17T05:44:20Z",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T05:41:45Z",
   "mode": "written",
-  "topline": "EU leaders clear the way for Ukraine and Moldova to open their last accession clusters and formally name Hernández de Cos to the ECB, MEPs back a weaker 2035 car CO2 target, and Parliament approves the EU–Indonesia trade pact.",
+  "topline": "Brussels fines TikTok a record €1.91bn over addictive design, EU prosecutors search Vox's headquarters as it joins Spain's handover talks, the EU and India sign their trade deal, and Burnham puts EU membership among Britain's options.",
   "stories": [
     {
-      "topic": "Enlargement · Ukraine & Moldova",
-      "title": "EU leaders back opening Ukraine's and Moldova's final accession clusters by year-end as Hungary and Slovakia drop objections",
-      "summary": "At their one-evening summit in Brussels on 16 December, EU leaders said they look forward to opening the remaining negotiating clusters for Ukraine and Moldova before the end of the year, covering agriculture and the green agenda. Hungary's prime minister Péter Magyar lifted his veto after Kyiv passed legislation on ethnic Hungarian minority rights, and Slovakia's Robert Fico also agreed, according to reports from the summit; other capitals had already dropped reservations once safeguards for sensitive farm imports were added. Formal approval is expected by written procedure, followed by intergovernmental conferences in the coming days. The same summit formally appointed Pablo Hernández de Cos as ECB president from 8 February 2027, while a proposed €45bn loan to cover Ukraine's 2027 budget gap still faces opt-outs from Hungary, Slovakia and Czechia.",
-      "why": "Opening all clusters would put both candidates' talks fully under way for the first time, after a year in which the process stalled repeatedly over Hungarian vetoes. Ukraine's 2027 financing is still unresolved.",
+      "topic": "Digital · TikTok & the DSA",
+      "title": "Commission fines TikTok €1.91 billion for failing to curb addictive design",
+      "summary": "On 17 December the European Commission fined TikTok €1.91 billion under the Digital Services Act, the largest DSA penalty so far, for failing to properly assess and mitigate the risks of its addictive design. Brussels wants features such as infinite scrolling, autoplay and highly personalised feeds reworked and night-time limits for minors; TikTok must pay within three months and submit a compliance plan by late May 2027. Tech chief Henna Virkkunen said TikTok's counter-proposals were too limited and came too late. TikTok says it strongly disagrees, calls the decision political and will challenge it in the EU courts.",
+      "why": "It is the first time the EU has punished a platform for being too addictive, turning design choices into a regulatory risk that could next reach Instagram, Facebook or Snapchat.",
       "left": {
-        "angle": "We did not find a left-leaning outlet from our list with its own write-up of the cluster decision by publication time. Related centre-left coverage from EUobserver set the summit against what it portrayed as Europe being outplayed at the G20 a day earlier, stressing US warmth towards Moscow and Zelensky's exclusion rather than enlargement.",
+        "angle": "Left-leaning coverage leads with child safety and the harm of compulsive use, placing the fine in a global wave of crackdowns on social media for minors. TikTok's objections are reported but receive less weight than the Commission's case.",
         "outlets": [
           {
-            "name": "EUobserver",
-            "lean": "Centre-left",
-            "url": "https://euobserver.com/259635/eu-leaders-walk-into-russia-pr-trap-at-trumps-crass-and-vulgar-g20-summit/",
-            "note": "Related context, not about the clusters: a sharply critical piece on the G20 that frames EU leaders as handing Moscow a PR win."
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design",
+            "note": "Frames the fine around children's wellbeing and links it to moves in Australia, the UK, France and Greece."
           }
         ]
       },
       "right": {
-        "angle": "We did not find a right-leaning take on the summit decision by publication time. Earlier Hungarian Conservative coverage presented Budapest's support for Ukraine's talks as strictly conditional, tied to minority-rights guarantees for Hungarians in Transcarpathia. That is the condition reported as met this week.",
-        "outlets": [
-          {
-            "name": "Hungarian Conservative",
-            "lean": "Right",
-            "url": "https://www.hungarianconservative.com/?p=86156",
-            "note": "Earlier coverage (October): stresses that Hungary's backing depended on Ukraine passing minority-education legislation."
-          }
-        ]
-      },
-      "differ": "Neither side's own framing of the decision itself was available yet. Earlier coverage shows the split: centre-left outlets look at Europe's standing against Washington and Moscow, while Hungarian conservative outlets look at what Budapest secured for its minority.",
-      "sources": [
-        {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters"
-        },
-        {
-          "name": "Reuters (via Daily Maverick)",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-17-eu-leaders-agree-ukraine-can-take-further-step-in-membership-bid/"
-        },
-        {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/"
-        },
-        {
-          "name": "Table.Briefings",
-          "url": "https://table.media/en/europe/talk-of-the-town/eu-summit-hungary-and-slovakia-agree-to-open-remaining-accession-clusters-for-ukraine-and-moldova"
-        },
-        {
-          "name": "Euronews (summit live)",
-          "url": "https://www.euronews.com/2026/12/16/eu-summit-leaders-to-meet-modi-after-free-trade-deal-signature"
-        },
-        {
-          "name": "DPA (via Yahoo Finance)",
-          "url": "https://finance.yahoo.com/economy/policy/articles/hern-ndez-cos-appointed-ecb-221819534.html"
-        }
-      ]
-    },
-    {
-      "topic": "Climate · Car CO2 rules",
-      "title": "European Parliament votes to loosen the 2035 zero-emission target for new cars",
-      "summary": "MEPs adopted their negotiating position on car and van CO2 rules in Strasbourg by 363 votes to 189, with 102 abstentions. The text replaces the 100% cut required for new cars from 2035 with 87.5% against 2021 levels, which can rise to 95% through credits for low-carbon EU-made steel, going further than the Commission's proposed 90%. It also sets an 80% target for vans in 2035, adds extra credits for small EU-built electric cars, and creates a category for vehicles running only on renewable fuels. Member states have not yet agreed their position, so the existing rules apply until a deal is struck, probably in 2027 under the incoming Lithuanian presidency.",
-      "why": "It is the clearest sign yet that the centre-right-led majority is ready to rewrite a flagship Green Deal law. The final outcome now depends on talks with governments split between France and Germany's line and those that want stricter targets.",
-      "left": {
-        "angle": "We did not find a fresh piece from our left-leaning list on this week's plenary vote. Criticism in straight-news reports came mainly from the Greens, who argued Parliament was backing a declining business model, and from transport NGOs. Earlier left-wing Spanish coverage of the Commission's original proposal framed the rollback as the EU yielding to carmaker lobbying.",
-        "outlets": [
-          {
-            "name": "El Salto",
-            "lean": "Left",
-            "url": "https://www.elsaltodiario.com/industria-automovilistica/ue-cede-presion-industria-veto-coches-combustion-2035",
-            "note": "Earlier coverage (December 2025, on the Commission proposal): casts the change as a concession to industry pressure."
-          }
-        ]
-      },
-      "right": {
-        "angle": "Right-leaning outlets present the vote as the end of the 'combustion engine ban', with Brussels Signal reporting it as Parliament dismantling a flagship climate rule and noting that the Patriots still found the cut too small. Hungarian Conservative's write-up leads with the extra flexibility for carmakers and headlines the 95% figure, giving little room to critics.",
+        "angle": "Right-leaning Brussels Signal reports the fine straight but gives TikTok's rebuttal unusual space, including its argument that 'addictive design' is a risk category the DSA never defined. It pairs this with the Commission's reply that TikTok moved too late.",
         "outlets": [
           {
             "name": "Brussels Signal",
             "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/12/european-parliament-votes-to-drop-eus-flagship-2035-combustion-engine-ban/",
-            "note": "Frames the vote as dropping the ban; notes both green critics and the Patriots' view that it does not go far enough."
-          },
-          {
-            "name": "Hungarian Conservative",
-            "lean": "Right",
-            "url": "https://www.hungarianconservative.com/articles/current/eu-parliament-backs-flexible-vehicle-emissions-rules/",
-            "note": "Brief, positive account focused on flexibility and incentives for manufacturers."
+            "url": "https://brusselssignal.eu/2026/12/eu-hits-tiktok-with-record-e1-91-billion-fine-and-orders-end-to-infinite-scroll/",
+            "note": "Detailed enforcement piece that airs TikTok's legal objections alongside Green MEPs' welcome."
           }
         ]
       },
-      "differ": "Right-leaning coverage treats the vote as an overdue reversal of a ban, while the criticism carried in straight-news reports frames it as weakening climate policy and Europe's EV transition.",
+      "differ": "The left-leaning take treats the fine as overdue protection of children; the right-leaning take dwells more on whether the Commission is stretching the law beyond what the DSA says.",
       "sources": [
         {
-          "name": "Euronews (via Yahoo)",
-          "url": "https://ca.news.yahoo.com/meps-vote-scrap-eus-2035-141031574.html"
+          "name": "European Commission",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
         },
         {
-          "name": "EU Perspectives",
-          "url": "https://euperspectives.eu/2026/12/eu-car-co2-rules-2035-parliament-vote/"
-        },
-        {
-          "name": "EPP Group",
-          "url": "https://www.eppgroup.eu/newsroom/parliament-backs-epp-push-to-reverse-combustion-engine-ban"
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
         }
       ]
     },
     {
-      "topic": "Trade · Indonesia",
-      "title": "European Parliament approves the EU–Indonesia trade and investment agreements",
-      "summary": "MEPs approved the EU–Indonesia Comprehensive Economic Partnership Agreement on 16 December by 471 votes to 91, with 80 abstentions, and a separate investment protection agreement by 528 to 75. Indonesia will remove duties on more than 98% of tariff lines for EU exports over five years, and the Commission estimates savings of about €600m a year for EU firms. The deal also covers services, digital trade, energy and critical raw materials such as nickel, and is due to apply provisionally from 1 January. Lead MEP Iuliu Winkler (EPP) called it a benchmark for talks with the Philippines, Thailand and Malaysia, while some MEPs raised concerns about palm oil, mining and deforestation.",
-      "why": "It is part of the EU's push to diversify supply chains and secure critical minerals away from China, following the India deal signed the same week.",
+      "topic": "Rule of law · Spain & EU funds",
+      "title": "EU prosecutors search Vox headquarters over European Parliament assistant contracts",
+      "summary": "Spanish UDEF police, working for the European Public Prosecutor's Office, spent most of 17 December at Vox's Madrid headquarters collecting emails and contracts linked to local assistants of the party's European Parliament delegation. The EPPO says the facts could amount to fraud against the EU budget, embezzlement and document falsification; a day earlier Roberta Metsola announced its request to lift the immunity of Vox MEP Jorge Buxadé. Vox says its contracts are legal, pledged full cooperation and called the probe a new attempt at persecution by Pedro Sánchez. The search fell on the day Vox first joined handover talks between the caretaker Sánchez government and the PP, which needs Vox for a majority after the 29 November election.",
+      "why": "It tests the EPPO's independence in a politically charged moment and could complicate the first national government in Spain to rely on a far-right party since the transition.",
       "left": {
-        "angle": "Centre-left EUobserver leads with what EU exporters gain and puts the trade-off in its headline: lower tariffs in return for access to Indonesia's critical minerals. It quotes the Commission calling the relationship untapped, and the visible text does not cover environmental critics.",
+        "angle": "Left-leaning coverage treats the operation as a routine, judge-authorised criminal procedure, foregrounding the EPPO's statements and the forensic detail of the search. Vox's persecution claim is reported, then set against the EPPO's independence from Madrid.",
         "outlets": [
           {
-            "name": "EUobserver",
-            "lean": "Centre-left",
-            "url": "https://euobserver.com/260065/meps-approve-eu-indonesia-trade-pact-with-tariffs-slashed-in-return-for-access-to-critical-minerals/",
-            "note": "Focuses on tariff cuts and the minerals-for-market-access bargain."
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/politica/volcado-correos-contratos-incautados-horas-udef-sede-vox_1_13745279.html",
+            "note": "Reconstructs the ten-hour search and notes it was planned before the immunity request was announced."
+          },
+          {
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/politica/fiscalia-europea-entra-sede-vox-caso-asistentes-buxade_1_13742751.html",
+            "note": "Early, procedural report built on the EPPO communiqué and Vox's denial."
           }
         ]
       },
       "right": {
-        "angle": "We did not find a right-leaning take on the Parliament vote itself. Earlier libertarian coverage of the signing described the pact as managed trade rather than free trade, stressing the EU's raw-materials motive and the palm-oil and nickel compromises.",
+        "angle": "Right-leaning coverage leads with Vox's own reading, that the timing during government-formation talks is suspicious and the probe is political. The alleged offences are stated but get less development than the party's response.",
         "outlets": [
           {
-            "name": "Foundation for Economic Education",
-            "lean": "Right-libertarian",
-            "url": "https://fee.org/articles/another-asian-deal-for-brussels/",
-            "note": "Earlier coverage (1 December, on the signing): calls it a pragmatic middle path that will not solve everything."
+            "name": "El Debate",
+            "lean": "Right",
+            "url": "https://www.eldebate.com/espana/20261217/vox-atribuye-investigacion-fiscalia-europea-nuevo-intento-persecucion-sanchez_492692.html",
+            "note": "Headline and lede centre on Vox calling it a new Sánchez persecution."
+          },
+          {
+            "name": "esRadio (Libertad Digital)",
+            "lean": "Right",
+            "url": "https://esradio.libertaddigital.com/en-casa-de-herrero/editorial-de-luis-herrero/2026-12-17/editorial-luis-herrero-la-fiscalia-europea-acude-a-la-sede-de-vox-para-investigar-un-presunto-fraude-contra-la-ue-7507020/",
+            "note": "Audio editorial by Luis Herrero on the probe, aired alongside coverage of the stalled PP–Vox handover."
           }
         ]
       },
-      "differ": "The centre-left piece sees a geopolitical bargain over minerals. The earlier libertarian piece is more sceptical that the deal amounts to real free trade.",
+      "differ": "The left stresses the legal process and the evidence being gathered; the right stresses the timing and Vox's charge of political motivation.",
       "sources": [
         {
-          "name": "Agence Europe",
-          "url": "https://agenceurope.eu/en/bulletin/article/14005/28/european-parliament-gives-final-approval-to-trade-and-investment-agreements"
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/spanish-police-search-headquarters-of-far-right-vox-party-over-suspected-eu-funds-fraud"
+        }
+      ]
+    },
+    {
+      "topic": "Trade · India",
+      "title": "EU and India sign their free trade agreement after almost two decades of talks",
+      "summary": "Narendra Modi, Ursula von der Leyen and António Costa signed the EU–India free trade agreement in Brussels on 16 December, closing negotiations first opened in 2007. The deal cuts India's high tariffs on European cars, wines and spirits and is expected to save EU exporters about $4.3 billion a year, while agriculture and public procurement stay largely shut. Both sides call it the largest trade deal either has concluded; it still needs the European Parliament's consent, expected in the first half of 2027, and a separate investment pact is unfinished.",
+      "why": "It is a central piece of the EU's push to diversify trade away from a tariff-heavy United States and dependence on China.",
+      "left": {
+        "angle": "Left-leaning coverage is sceptical of the 'mother of all deals' billing, giving space to experts on what was left out. It highlights that labour, environment and human-rights clauses are not enforceable through dispute settlement and that EU carbon border rules remain a flashpoint.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india",
+            "note": "Analysis asking whether the deal resolves frictions over CBAM, Russia and market access; quotes Human Rights Watch."
+          }
+        ]
+      },
+      "right": {
+        "angle": "We found no right-leaning commentary on the signing itself. Brussels Signal's preview, published before the signing, cast the partnership as a technology and AI alliance to reduce reliance on the US and China.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/modi-heads-to-brussels-with-ai-as-the-new-frontier-of-cooperation/",
+            "note": "Earlier coverage (15 Dec): pre-visit piece focused on AI and strategic autonomy."
+          }
+        ]
+      },
+      "differ": "Left-leaning analysis weighs the deal's social and climate gaps; the right-leaning preview treats it chiefly as a geopolitical and tech-sovereignty win.",
+      "sources": [
+        {
+          "name": "European Commission",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"
         },
         {
-          "name": "The Brussels Times",
-          "url": "https://www.brusselstimes.com/eu-affairs/2453281/meps-back-eu-indonesia-trade-pact-reshaping-a-740-million-strong-market"
-        },
+          "name": "AP (via Washington Times)",
+          "url": "https://www.washingtontimes.com/news/2026/dec/16/india-eu-sign-mother-deals-build-trade-partnerships-away-united/"
+        }
+      ]
+    },
+    {
+      "topic": "UK–EU · Burnham's plan",
+      "title": "Burnham's ten-year plan lists EU membership among Britain's options",
+      "summary": "UK Prime Minister Andy Burnham published a 206-page ten-year plan on 17 December that says Brexit has not delivered what was promised. It sets out four paths for EU relations: closer cooperation under current arrangements, a customs union, single-market membership, or rejoining. Options will be judged on growth and living costs, border security and migration, and security and democratic values, with consultations at home and in Europe before a preferred option is named ahead of the next general election. EU Trade Commissioner Maroš Šefčovič said he would personally like Britain back but that the decision is London's and EU conditions apply.",
+      "why": "It is the clearest signal yet that a UK government may seek deeper integration, which would reopen questions on free movement, trade policy and unanimity among the 27.",
+      "left": {
+        "angle": "Coverage on the left focuses less on the opportunity than on Burnham's caution: the Morning Star reads the plan as a retreat from earlier rejoin talk, driven by Labour unease and fears of far-right gains in EU states such as France.",
+        "outlets": [
+          {
+            "name": "Morning Star",
+            "lean": "Left",
+            "url": "https://morningstaronline.co.uk/article/burnham-signals-rethink-rejoin",
+            "note": "Says Burnham is backpedalling and quotes his admission he can't say for certain rejoining is the goal."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning GB News frames the plan through the Brexit-betrayal lens, highlighting the tests Burnham set for any return and his earlier admission to the channel that he is not sure the UK will rejoin in his lifetime. We could not open these articles, so this is based on their headlines.",
+        "outlets": [
+          {
+            "name": "GB News",
+            "lean": "Right",
+            "url": "https://www.gbnews.com/politics/andy-burnham-sets-out-three-point-brexit-betrayal-test-to-rejoin-eu-in-10-year-plan-for-britain",
+            "note": "Headline presents the plan's three criteria as a 'Brexit betrayal' test."
+          },
+          {
+            "name": "GB News",
+            "lean": "Right",
+            "url": "https://www.gbnews.com/politics/andy-burnham-uk-rejoin-eu-brexit",
+            "note": "Earlier coverage: Burnham telling the channel he is no longer certain about rejoining."
+          }
+        ]
+      },
+      "differ": "Both sides note Burnham's hedging, but the left reads it as a loss of nerve while the right reads the plan as a step toward undoing Brexit.",
+      "sources": [
         {
-          "name": "EU Perspectives",
-          "url": "https://euperspectives.eu/2026/12/eu-indonesia-trade-deal-parliament-critical-materials/"
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain"
         }
       ]
     }
   ],
   "oneSided": {
-    "left": [
-      {
-        "title": "MEPs press EU commission to speed up delayed Russian oil ban, before descending into row over German war crimes, Moscow visits and nuclear threats",
-        "outlet": "EUobserver",
-        "lean": "Centre-left",
-        "url": "https://euobserver.com/259980/meps-press-commission-to-speed-up-delayed-russian-oil-ban-before-descending-into-row-over-german-war-crimes-moscow-visits-and-nuclear-threats/"
-      },
-      {
-        "title": "Trump and Xi pushed EU and India closer: Who wins from their trade deal and what's left unresolved?",
-        "outlet": "EUobserver",
-        "lean": "Centre-left",
-        "url": "https://euobserver.com/259813/trump-and-xi-pushed-eu-and-india-closer-who-wins-from-their-trade-deal-and-whats-left-unresolved/"
-      }
-    ],
-    "right": [
-      {
-        "title": "EP Ties Ending Hungary's Article 7 to Migration Pact and Further Reforms",
-        "outlet": "Hungarian Conservative",
-        "lean": "Right",
-        "url": "https://www.hungarianconservative.com/articles/current/ep-resolution-article-7-migration-pact-reform-hungary/"
-      },
-      {
-        "title": "Albania Could Conclude EU Accession Talks in 2027, Kos Says",
-        "outlet": "Hungarian Conservative",
-        "lean": "Right",
-        "url": "https://www.hungarianconservative.com/articles/current/albania-eu-accession-2027-reform-challenges/"
-      }
-    ]
+    "left": [],
+    "right": []
   }
 }

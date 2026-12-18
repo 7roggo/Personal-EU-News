@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T05:41:45Z",
+  "mode": "written",
+  "topline": "Brussels fines TikTok a record €1.91bn over addictive design, EU prosecutors search Vox's headquarters as it joins Spain's handover talks, the EU and India sign their trade deal, and Burnham puts EU membership among Britain's options.",
+  "stories": [
+    {
+      "topic": "Digital · TikTok & the DSA",
+      "title": "Commission fines TikTok €1.91 billion for failing to curb addictive design",
+      "summary": "On 17 December the European Commission fined TikTok €1.91 billion under the Digital Services Act, the largest DSA penalty so far, for failing to properly assess and mitigate the risks of its addictive design. Brussels wants features such as infinite scrolling, autoplay and highly personalised feeds reworked and night-time limits for minors; TikTok must pay within three months and submit a compliance plan by late May 2027. Tech chief Henna Virkkunen said TikTok's counter-proposals were too limited and came too late. TikTok says it strongly disagrees, calls the decision political and will challenge it in the EU courts.",
+      "why": "It is the first time the EU has punished a platform for being too addictive, turning design choices into a regulatory risk that could next reach Instagram, Facebook or Snapchat.",
+      "left": {
+        "angle": "Left-leaning coverage leads with child safety and the harm of compulsive use, placing the fine in a global wave of crackdowns on social media for minors. TikTok's objections are reported but receive less weight than the Commission's case.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design",
+            "note": "Frames the fine around children's wellbeing and links it to moves in Australia, the UK, France and Greece."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning Brussels Signal reports the fine straight but gives TikTok's rebuttal unusual space, including its argument that 'addictive design' is a risk category the DSA never defined. It pairs this with the Commission's reply that TikTok moved too late.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/eu-hits-tiktok-with-record-e1-91-billion-fine-and-orders-end-to-infinite-scroll/",
+            "note": "Detailed enforcement piece that airs TikTok's legal objections alongside Green MEPs' welcome."
+          }
+        ]
+      },
+      "differ": "The left-leaning take treats the fine as overdue protection of children; the right-leaning take dwells more on whether the Commission is stretching the law beyond what the DSA says.",
+      "sources": [
+        {
+          "name": "European Commission",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+        }
+      ]
+    },
+    {
+      "topic": "Rule of law · Spain & EU funds",
+      "title": "EU prosecutors search Vox headquarters over European Parliament assistant contracts",
+      "summary": "Spanish UDEF police, working for the European Public Prosecutor's Office, spent most of 17 December at Vox's Madrid headquarters collecting emails and contracts linked to local assistants of the party's European Parliament delegation. The EPPO says the facts could amount to fraud against the EU budget, embezzlement and document falsification; a day earlier Roberta Metsola announced its request to lift the immunity of Vox MEP Jorge Buxadé. Vox says its contracts are legal, pledged full cooperation and called the probe a new attempt at persecution by Pedro Sánchez. The search fell on the day Vox first joined handover talks between the caretaker Sánchez government and the PP, which needs Vox for a majority after the 29 November election.",
+      "why": "It tests the EPPO's independence in a politically charged moment and could complicate the first national government in Spain to rely on a far-right party since the transition.",
+      "left": {
+        "angle": "Left-leaning coverage treats the operation as a routine, judge-authorised criminal procedure, foregrounding the EPPO's statements and the forensic detail of the search. Vox's persecution claim is reported, then set against the EPPO's independence from Madrid.",
+        "outlets": [
+          {
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/politica/volcado-correos-contratos-incautados-horas-udef-sede-vox_1_13745279.html",
+            "note": "Reconstructs the ten-hour search and notes it was planned before the immunity request was announced."
+          },
+          {
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/politica/fiscalia-europea-entra-sede-vox-caso-asistentes-buxade_1_13742751.html",
+            "note": "Early, procedural report built on the EPPO communiqué and Vox's denial."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage leads with Vox's own reading, that the timing during government-formation talks is suspicious and the probe is political. The alleged offences are stated but get less development than the party's response.",
+        "outlets": [
+          {
+            "name": "El Debate",
+            "lean": "Right",
+            "url": "https://www.eldebate.com/espana/20261217/vox-atribuye-investigacion-fiscalia-europea-nuevo-intento-persecucion-sanchez_492692.html",
+            "note": "Headline and lede centre on Vox calling it a new Sánchez persecution."
+          },
+          {
+            "name": "esRadio (Libertad Digital)",
+            "lean": "Right",
+            "url": "https://esradio.libertaddigital.com/en-casa-de-herrero/editorial-de-luis-herrero/2026-12-17/editorial-luis-herrero-la-fiscalia-europea-acude-a-la-sede-de-vox-para-investigar-un-presunto-fraude-contra-la-ue-7507020/",
+            "note": "Audio editorial by Luis Herrero on the probe, aired alongside coverage of the stalled PP–Vox handover."
+          }
+        ]
+      },
+      "differ": "The left stresses the legal process and the evidence being gathered; the right stresses the timing and Vox's charge of political motivation.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/spanish-police-search-headquarters-of-far-right-vox-party-over-suspected-eu-funds-fraud"
+        }
+      ]
+    },
+    {
+      "topic": "Trade · India",
+      "title": "EU and India sign their free trade agreement after almost two decades of talks",
+      "summary": "Narendra Modi, Ursula von der Leyen and António Costa signed the EU–India free trade agreement in Brussels on 16 December, closing negotiations first opened in 2007. The deal cuts India's high tariffs on European cars, wines and spirits and is expected to save EU exporters about $4.3 billion a year, while agriculture and public procurement stay largely shut. Both sides call it the largest trade deal either has concluded; it still needs the European Parliament's consent, expected in the first half of 2027, and a separate investment pact is unfinished.",
+      "why": "It is a central piece of the EU's push to diversify trade away from a tariff-heavy United States and dependence on China.",
+      "left": {
+        "angle": "Left-leaning coverage is sceptical of the 'mother of all deals' billing, giving space to experts on what was left out. It highlights that labour, environment and human-rights clauses are not enforceable through dispute settlement and that EU carbon border rules remain a flashpoint.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india",
+            "note": "Analysis asking whether the deal resolves frictions over CBAM, Russia and market access; quotes Human Rights Watch."
+          }
+        ]
+      },
+      "right": {
+        "angle": "We found no right-leaning commentary on the signing itself. Brussels Signal's preview, published before the signing, cast the partnership as a technology and AI alliance to reduce reliance on the US and China.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/modi-heads-to-brussels-with-ai-as-the-new-frontier-of-cooperation/",
+            "note": "Earlier coverage (15 Dec): pre-visit piece focused on AI and strategic autonomy."
+          }
+        ]
+      },
+      "differ": "Left-leaning analysis weighs the deal's social and climate gaps; the right-leaning preview treats it chiefly as a geopolitical and tech-sovereignty win.",
+      "sources": [
+        {
+          "name": "European Commission",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"
+        },
+        {
+          "name": "AP (via Washington Times)",
+          "url": "https://www.washingtontimes.com/news/2026/dec/16/india-eu-sign-mother-deals-build-trade-partnerships-away-united/"
+        }
+      ]
+    },
+    {
+      "topic": "UK–EU · Burnham's plan",
+      "title": "Burnham's ten-year plan lists EU membership among Britain's options",
+      "summary": "UK Prime Minister Andy Burnham published a 206-page ten-year plan on 17 December that says Brexit has not delivered what was promised. It sets out four paths for EU relations: closer cooperation under current arrangements, a customs union, single-market membership, or rejoining. Options will be judged on growth and living costs, border security and migration, and security and democratic values, with consultations at home and in Europe before a preferred option is named ahead of the next general election. EU Trade Commissioner Maroš Šefčovič said he would personally like Britain back but that the decision is London's and EU conditions apply.",
+      "why": "It is the clearest signal yet that a UK government may seek deeper integration, which would reopen questions on free movement, trade policy and unanimity among the 27.",
+      "left": {
+        "angle": "Coverage on the left focuses less on the opportunity than on Burnham's caution: the Morning Star reads the plan as a retreat from earlier rejoin talk, driven by Labour unease and fears of far-right gains in EU states such as France.",
+        "outlets": [
+          {
+            "name": "Morning Star",
+            "lean": "Left",
+            "url": "https://morningstaronline.co.uk/article/burnham-signals-rethink-rejoin",
+            "note": "Says Burnham is backpedalling and quotes his admission he can't say for certain rejoining is the goal."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning GB News frames the plan through the Brexit-betrayal lens, highlighting the tests Burnham set for any return and his earlier admission to the channel that he is not sure the UK will rejoin in his lifetime. We could not open these articles, so this is based on their headlines.",
+        "outlets": [
+          {
+            "name": "GB News",
+            "lean": "Right",
+            "url": "https://www.gbnews.com/politics/andy-burnham-sets-out-three-point-brexit-betrayal-test-to-rejoin-eu-in-10-year-plan-for-britain",
+            "note": "Headline presents the plan's three criteria as a 'Brexit betrayal' test."
+          },
+          {
+            "name": "GB News",
+            "lean": "Right",
+            "url": "https://www.gbnews.com/politics/andy-burnham-uk-rejoin-eu-brexit",
+            "note": "Earlier coverage: Burnham telling the channel he is no longer certain about rejoining."
+          }
+        ]
+      },
+      "differ": "Both sides note Burnham's hedging, but the left reads it as a loss of nerve while the right reads the plan as a step toward undoing Brexit.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/burnham-puts-rejoining-the-eu-on-the-table-in-10-year-plan-for-britain"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [],
+    "right": []
+  }
+}
