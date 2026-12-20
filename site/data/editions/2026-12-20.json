@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T05:36:35Z",
+  "mode": "written",
+  "topline": "Romania blames Russia for drone strikes on three merchant ships off its coast as the EU pledges €70 million for Black Sea rescue; France's heavily policed 19 December protests draw far smaller crowds than feared; and Spain's PP and Vox race to share out parliament's top posts before the Cortes open on 23 December.",
+  "stories": [
+    {
+      "topic": "Defence · Black Sea",
+      "title": "Romania blames Russia for drone strikes on three merchant ships near the Sulina canal",
+      "summary": "Drones hit three commercial vessels on Friday 18 December near Sulina, the Romanian entry point to Ukraine's Danube ports: the Panama-flagged tanker Oris Sofi caught fire, the Togo-flagged cargo ship GMA Sultan was also struck, and the Cyprus-flagged container ship Queen B II was hit without reported injuries. The Oris Sofi's captain was reported missing; accounts of other injuries differ. President Nicușor Dan said on Saturday there was no doubt the drones were Russian and had been launched from Crimea, citing their trajectory. Romanian F-16s shot down a drone that entered Romanian airspace over the Black Sea on Saturday afternoon. Commission President Ursula von der Leyen condemned the attacks and said the EU would mobilise an extra €70 million for search and rescue off Romania and Bulgaria and for a Black Sea maritime security centre.",
+      "why": "Attacks on shipping in an EU and NATO member's waters test how far the bloc's security commitments reach, and the Danube route matters for Ukraine's exports. Von der Leyen also tied the incident to the holiday truce, saying it must cover the Black Sea.",
+      "left": {
+        "angle": "Left-leaning coverage stuck closely to the incident itself: the ship-by-ship details, the missing captain, the rescue effort and the run of more than a dozen similar strikes off Romania and Bulgaria since October. Its first reports noted that Bucharest had not yet said where the drones came from.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing",
+            "note": "Leads with the missing captain and the human toll, with the attribution question left open."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning outlets put Romania's accusation against Moscow in the headline and stressed that the attacks happened in a NATO country's waters, treating the episode as a security test for the alliance. They largely ran wire copy built around Dan's statement and the F-16 shoot-down.",
+        "outlets": [
+          {
+            "name": "GB News",
+            "lean": "Right",
+            "url": "https://www.gbnews.com/news/world/romania-accuses-russia-attack-three-cargo-ships",
+            "note": "Headline frames it as Russia attacking ships in a 'Nato country's waters'."
+          },
+          {
+            "name": "The Washington Times",
+            "lean": "Right",
+            "url": "https://www.washingtontimes.com/news/2026/dec/19/romanian-president-nicusor-dan-blames-russia-drone-attacks-3-ships/",
+            "note": "Carries the AP account built around Dan blaming Russia and the Crimea launch point."
+          }
+        ]
+      },
+      "differ": "Left-leaning reports centred on the crews and the pattern of strikes; right-leaning ones led with Russian responsibility and NATO's exposure.",
+      "sources": [
+        {
+          "name": "AP via ABC News",
+          "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914"
+        },
+        {
+          "name": "LB.ua",
+          "url": "https://en.lb.ua/news/2026/12/19/55376_von_der_leyen_condemns_russian.html"
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters"
+        }
+      ]
+    },
+    {
+      "topic": "France · Cost of living",
+      "title": "France's 19 December protests draw far smaller crowds than feared amid bans and 70,000 police",
+      "summary": "Saturday's cost-of-living protests, called by a yellow-vest coordination, youth groups, Solidaires and CGT Paris, took place under a deployment of about 70,000 police and gendarmes and bans on marches in Paris, Marseille, Bordeaux and elsewhere. The interior ministry counted about 73,000 demonstrators nationwide by early evening, including 5,500 in Paris, against 565,000 on 17 October. Unauthorised marches formed in several cities, with tear gas used in Bordeaux and Lyon and water cannon in Marseille and Toulouse. CNews reported that Interior Minister Laurent Nuñez put arrests at 662; Paris police alone reported 7,000 checks and 44 arrests by late afternoon. Nuñez had called it a day of calls for disorder and said the security operation had worked.",
+      "why": "France's social unrest and its strained public finances are a concern for the eurozone, and the scale of the police response revives debate on the right to protest.",
+      "left": {
+        "angle": "Centre-left coverage stressed that the feared repeat of the 17 October riots did not happen and gave room to protesters who felt the bans amounted to stopping them from demonstrating at all. Unions' refusal of the static rally offered in Paris was a recurring thread.",
+        "outlets": [
+          {
+            "name": "HuffPost France (via Yahoo)",
+            "lean": "Centre-left",
+            "url": "https://fr.news.yahoo.com/sport/mobilisation-19-d%C3%A9cembre-malgr%C3%A9-craintes-173256434.html",
+            "note": "'A new 17 October did not happen': low turnout, plus protesters' complaints of repression."
+          },
+          {
+            "name": "Le Monde live (republished by Titres-Presse)",
+            "lean": "Centre-left",
+            "url": "https://www.titrespresse.com/33465382603/direct-solidaires-cgt",
+            "note": "Live blog framed the day around the minister's warnings and the unions' rejection of the Vincennes rally."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning outlets led with public order: the size of the deployment, the arrest tally and the risk of looting and attacks on police. They described the organisers as leftist or radical groups and treated cost of living as a backdrop rather than the main story.",
+        "outlets": [
+          {
+            "name": "CNews",
+            "lean": "Right",
+            "url": "https://www.cnews.fr/france/2026-12-19/mobilisation-du-19-decembre-des-appels-manifester-dans-de-nombreuses-villes-70000",
+            "note": "Live coverage headlined on 662 arrests announced by the interior minister."
+          },
+          {
+            "name": "Breitbart",
+            "lean": "Right",
+            "url": "https://www.breitbart.com/europe/2026/12/19/france-deploys-70000-police-amid-threat-of-leftist-riots/",
+            "note": "Frames the day as a threatened rerun of October's riots by 'leftist' groups."
+          }
+        ]
+      },
+      "differ": "Left-leaning coverage asked whether the bans had stifled legitimate protest; right-leaning coverage asked whether the state had contained a riot threat.",
+      "sources": [
+        {
+          "name": "Connexion France",
+          "url": "https://www.connexionfrance.com/news/france-december-19-protests-low-turnout-so-far-despite-70000-police-deployment/836881"
+        },
+        {
+          "name": "TRT World",
+          "url": "https://www.trtworld.com/article/9f972c411315"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html"
+        }
+      ]
+    },
+    {
+      "topic": "Member states · Spain",
+      "title": "PP and Vox race to share out Spain's parliamentary posts before the Cortes open on 23 December",
+      "summary": "Spain's People's Party and Vox, which together hold 186 of 350 seats in Congress, were finalising a deal on the governing bodies of Congress and the Senate before both chambers are constituted on Wednesday 23 December. PP sources say the party will keep both presidencies, with deputy leader Cuca Gamarra the likeliest Speaker, while a reported draft gives Vox one vice-presidency and one secretary post on the Congress bureau. Vox says its programme minimums are 'national priority' in access to welfare, 'remigration' and economic deregulation, and that the programme must come before any decision on Santiago Abascal joining the government. Alberto Núñez Feijóo's investiture is expected in the first half of January. The talks continue despite the European Public Prosecutor's Office probe into the hiring of assistants by Vox MEP Jorge Buxadé.",
+      "why": "A PP–Vox government would bring a hard-right party into power in one of the EU's big four economies, and the Buxadé probe could require a European Parliament vote on lifting his immunity.",
+      "left": {
+        "angle": "Left-leaning coverage kept the focus on the EU prosecutors' investigation, scrutinising how Vox used European Parliament money to pay a now-elected deputy for reports. It presents the PP as tying itself to a party under a cloud.",
+        "outlets": [
+          {
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/politica/vox-defiende-diputado-buxade-contrato-dinero-parlamento-europeo-informes_1_13747116.html",
+            "note": "Centres on Vox defending a deputy Buxadé hired with European Parliament funds."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning outlets treated the talks as the routine mechanics of a new majority: who gets which post, the parliamentary arithmetic and the timetable. They stressed that the PP is keeping both presidencies and that the Buxadé affair has not derailed the negotiation.",
+        "outlets": [
+          {
+            "name": "The Objective",
+            "lean": "Right",
+            "url": "https://theobjective.com/espana/politica/2026-12-19/vox-pp-congreso-senado/",
+            "note": "PP-sourced scoop: the presidencies 'will not be ceded' and a deal is close."
+          },
+          {
+            "name": "El Debate",
+            "lean": "Right",
+            "url": "https://www.eldebate.com/espana/20261219/pp-vox-apuran-ultimos-dias-pactar-primeros-nombres-quienes-presidiran-congreso-senado_493241.html",
+            "note": "Procedural explainer on how the bureaus are elected and who may preside."
+          }
+        ]
+      },
+      "differ": "The left frames the pact through the EU fraud probe hanging over Vox; the right frames it as a power-sharing negotiation that is on schedule.",
+      "sources": [
+        {
+          "name": "Estrella Digital",
+          "url": "https://www.estrelladigital.es/espana/pp-vox-cuatro-dias-cortes-mesa-congreso-gamarra-condiciones-abascal-23-diciembre/20261219064500455372.html"
+        },
+        {
+          "name": "Moncloa.com",
+          "url": "https://www.moncloa.com/2026/12/19/negociacion-pp-vox-buxade-3489866"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [
+      {
+        "title": "France’s crisis is an acute threat, but bailouts aren’t the answer",
+        "outlet": "EUobserver",
+        "lean": "Centre-left",
+        "url": "https://euobserver.com/260333/frances-crisis-is-an-acute-threat-but-bailouts-arent-the-answer/"
+      }
+    ],
+    "right": [
+      {
+        "title": "European electricity prices surge past €500/MWh to four-year highs",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/european-electricity-prices-surge-past-e500-mwh-to-four-year-highs/"
+      },
+      {
+        "title": "Digital euro deal shows globalism is alive and well in Brussels",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/digital-euro-deal-shows-globalism-is-alive-and-well-in-brussels/"
+      }
+    ]
+  }
+}
