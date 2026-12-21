@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T05:38:58Z",
+  "mode": "written",
+  "topline": "Italy plans a mission to Rwanda to study a migrant return centre days after the Lampedusa shipwreck; US intelligence reportedly blames Russia for the deadly explosives factory blast in Serbia; and Russia and Ukraine trade heavy strikes three days before their holiday truce.",
+  "stories": [
+    {
+      "topic": "Migration · Italy and Rwanda",
+      "title": "Italy prepares a mission to Rwanda to assess a centre for migrants facing expulsion",
+      "summary": "Italy's interior ministry is preparing to send technicians to Kigali early in the new year to check whether a centre for migrants due to be expelled could open in Rwanda, ANSA reported on Sunday, following up a story first published by la Repubblica. Talks with Rwandan authorities are already open, but Italy has not signed a deal. Germany, Austria, Denmark, the Netherlands and Greece announced their own arrangement with Rwanda on 16 November; Rwandan minister Vincent Biruta says Kigali aims to sign a memorandum with the five in January and receive a first group by mid-2027. The news came two days after a shipwreck off Lampedusa in which at least 19 people died, nine of them children. Democratic Party and +Europa politicians condemned the plan, while Brothers of Italy MEP Carlo Fidanza called the five-country project a win for Meloni's approach.",
+      "why": "Italy would become the sixth member state to pursue a Rwanda centre, making the country a main test of the 'return hubs' that new EU migration rules allow. Legal challenges like those that dogged Italy's centres in Albania could shape how far the model spreads.",
+      "left": {
+        "angle": "Left-leaning coverage ties the plan to the Lampedusa deaths and to the poor record of Italy's Albania centres. It dwells on unsettled details, legal obstacles and conditions in Rwanda, and treats the idea as a repeat of a model that has not delivered.",
+        "outlets": [
+          {
+            "name": "Fanpage",
+            "lean": "Centre-left",
+            "url": "https://www.fanpage.it/politica/migranti-altri-13-soccorsi-a-lampedusa-dopo-la-strage-in-mare-il-governo-prepara-il-piano-ruanda/",
+            "note": "Opens with new rescues after the shipwreck, then notes that Italy's deal is unsigned and numbers are not set."
+          },
+          {
+            "name": "Open",
+            "lean": "Centre-left",
+            "url": "https://www.open.online/2026/12/21/giorgia-meloni-immigrazione-albania-ruanda/",
+            "note": "Sceptical dossier on the Rwanda site, court limits and Albania's lack of direct returns."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage presents the mission as the logical next step after Albania and as proof that Europe is moving towards Italy's position. It casts offshore centres as a way to break the smugglers' business and save lives, and criticises the left; opposition objections and legal doubts are largely missing.",
+        "outlets": [
+          {
+            "name": "Il Giornale",
+            "lean": "Right",
+            "url": "https://www.ilgiornale.it/news/governo/migranti-litalia-guarda-al-ruanda-per-i-nuovi-centri-di-rimpatrio-una-missione-a-kigali-gia-allinizio-del-2027/",
+            "note": "Stresses the EU's shift towards return hubs and attacks the left as ideological; no mention of the shipwreck."
+          },
+          {
+            "name": "Secolo d'Italia",
+            "lean": "Right",
+            "url": "https://www.secoloditalia.it/2026/12/migranti-dopo-il-dolore-lazione-per-difendere-la-vita-dal-business-mortale-dei-trafficanti-il-viminale-prepara-una-missione-in-ruanda/",
+            "note": "Frames the plan as action against traffickers after the tragedy, citing the Pope and the interior minister."
+          }
+        ]
+      },
+      "differ": "The left asks whether the scheme is lawful, workable or humane after Albania; the right sees a policy Europe is now copying and a way to stop deaths at sea.",
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/20/migranti-pronta-una-missione-dellitalia-in-ruanda_cc4f792a-b0ec-41b2-af8f-ad340b3159be.html"
+        },
+        {
+          "name": "Agenzia Dire",
+          "url": "https://www.dire.it/20-12-2026/1301457-il-viminale-prepara-una-missione-in-ruanda-per-valutare-lapertura-di-un-centro-migranti/"
+        },
+        {
+          "name": "Quotidiano Nazionale",
+          "url": "https://www.quotidiano.net/politica/hub-per-migranti-in-ruanda-il-governo-accelera-sul-piano-il-pd-fallimento-annunciato-aktkewa1"
+        }
+      ]
+    },
+    {
+      "topic": "Security · Serbia",
+      "title": "US intelligence reportedly blames Russia for the deadly blast at a Serbian explosives factory",
+      "summary": "US intelligence believes Russia's military spy agency was behind the 12 December explosions at the Prva Iskra plant in Barič, near Belgrade, the New York Times reported on Saturday, citing unnamed American and allied officials. At least 16 people were killed and more than 1,700 injured at the site, one of Europe's largest producers of TNT. Serbia has not announced a cause: caretaker defence minister Bratislav Gašić has not ruled out sabotage, while its military intelligence chief said there was no evidence of it. Russia's ambassador called the accusation 'an absolute lie', and foreign ministry spokeswoman Maria Zakharova had already rejected such speculation on Friday. Eurojust experts were due in Serbia on Monday to help the investigation.",
+      "why": "Serbia is an EU candidate with close ties to Moscow, and its explosives industry feeds European supply chains, including, according to the report, a Czech firm supplying Ukraine. If confirmed, it would be among the deadliest acts of sabotage linked to Russia in Europe.",
+      "left": {
+        "angle": "The left-leaning piece found puts Putin at the centre, with a headline that states the attribution as fact although the text is more cautious. It links the blast to an explosives shipment meant for Ukraine's Czech supplier, to other suspected sabotage in NATO states and to Washington's warm contacts with Moscow. No major left-leaning European outlet's coverage turned up in our search.",
+        "outlets": [
+          {
+            "name": "The Daily Beast",
+            "lean": "Left",
+            "url": "https://www.thedailybeast.com/putin-outed-for-deadly-blast-that-killed-14-in-allied-country",
+            "note": "Headline says Putin has been 'outed'; carries no Russian or Serbian response."
+          }
+        ]
+      },
+      "right": {
+        "angle": "The right-leaning piece found treats the claim as an apparent escalation that could amount to an act of war against a country traditionally friendly to the Kremlin. It gives more space to Serbian officials' uncertainty about the cause, but says Moscow had not commented, although other outlets carried Russian denials.",
+        "outlets": [
+          {
+            "name": "Breitbart",
+            "lean": "Right",
+            "url": "https://www.breitbart.com/europe/2026/12/20/u-s-intelligence-blames-russia-for-massive-explosion-at-serbian-arms-factory-report/",
+            "note": "Stresses the risk of escalation while noting that Serbia has yet to establish sabotage."
+          }
+        ]
+      },
+      "differ": "Both rest on the same New York Times report. The left-leaning piece makes it a story about Putin's impunity; the right-leaning one about escalation and an inquiry that is still open.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/20/us-intelligence-believes-russia-was-behind-deadly-serbia-explosives-factory-blast-report"
+        },
+        {
+          "name": "ABC News Australia (Reuters/AP)",
+          "url": "https://www.abc.net.au/news/2026-12-21/us-intelligence-finds-russia-behind-serbia-factory-explosions/107523336"
+        },
+        {
+          "name": "Al Arabiya English (AFP)",
+          "url": "https://english.alarabiya.net/News/world/2026/12/20/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says"
+        }
+      ]
+    },
+    {
+      "topic": "Ukraine · Holiday truce",
+      "title": "Russia and Ukraine trade heavy strikes days before their Christmas truce is due to begin",
+      "summary": "Russian attacks on Zaporizhzhia killed four people and wounded 65, President Volodymyr Zelensky said on Sunday, and damage to a substation cut power to more than 40,000 families. Ukraine struck the Crimean Bridge for the second time in three days; Russian-installed officials counted more than 200 drones and missiles, and Kyiv's General Staff said all transport links to Crimea had stopped. The first of three 48-hour ceasefires brokered by the United States is due to start at 00:01 Moscow time on 24 December, followed by pauses from 31 December and 6 January. Zelensky has said he wants the truces extended beyond 8 January. Ukraine also expects a €9.8 billion EU payment this week.",
+      "why": "The truce will show whether a wider ceasefire is realistic just as EU leaders prepare to decide in January on a further €45 billion loan for Ukraine. Commission President Ursula von der Leyen has said the pause could be the start of a lasting peace.",
+      "left": {
+        "angle": "Left-leaning coverage concentrates on civilian harm and on doubts that Moscow will keep its word, recalling earlier truces that broke down amid mutual accusations. It reports the escalation on both sides, including Putin's threat to retaliate for the bridge attacks.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again",
+            "note": "Leads with the dead in Zaporizhzhia and sets out strikes by both sides."
+          },
+          {
+            "name": "The Independent (via Yahoo)",
+            "lean": "Centre-left",
+            "url": "https://uk.news.yahoo.com/putin-history-breaking-ceasefires-ukrainians-103709775.html",
+            "note": "Reviews Putin's record on past ceasefires and Ukrainians' distrust of this one."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning outlets give more weight to diplomacy, with the truce presented as Washington's achievement and Ukraine's bridge strikes set beside Zelensky's plea for more time. This is thinner than the left-leaning side: one piece is agency copy from 19 December and the other is earlier coverage from 17 December.",
+        "outlets": [
+          {
+            "name": "Breitbart (AP copy)",
+            "lean": "Right",
+            "url": "https://www.breitbart.com/europe/2026/12/19/ukraine-strikes-crimeas-kerch-bridge-again-as-zelensky-urges-for-extended-ceasefire/",
+            "note": "Pairs Friday's bridge strike with Zelensky's appeal to Trump to extend the truces."
+          },
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/von-der-leyen-pins-hopes-of-lasting-peace-on-trump-brokered-christmas-truce/",
+            "note": "Earlier coverage (17 December): von der Leyen welcomes a Trump-brokered pause as EU funding decisions slip to January."
+          }
+        ]
+      },
+      "differ": "Left-leaning reports ask whether Putin can be trusted and count the victims; right-leaning ones focus on the US-brokered diplomacy and the EU's secondary role.",
+      "sources": [
+        {
+          "name": "The Moscow Times (Reuters)",
+          "url": "https://www.themoscowtimes.com/2026/12/20/new-ukrainian-strikes-halt-transport-across-crimean-bridge-kyiv-says-a812579"
+        },
+        {
+          "name": "France 24/AFP via Yahoo",
+          "url": "https://uk.news.yahoo.com/russia-confirms-three-holiday-ceasefires-151251066.html"
+        },
+        {
+          "name": "The Independent live via Yahoo",
+          "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-putin-044224186.html"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [
+      {
+        "title": "Negociando cómo perseguir a los inmigrantes",
+        "outlet": "elDiario.es",
+        "lean": "Left",
+        "url": "https://www.eldiario.es/blog/politica-para-supervivientes/negociando-perseguir-inmigrantes_132_13747308.html"
+      }
+    ],
+    "right": []
+  }
+}
