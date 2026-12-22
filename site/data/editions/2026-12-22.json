@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T05:37:45Z",
+  "mode": "written",
+  "topline": "France's Jean-Noël Barrot makes a disputed, brief crossing into Gaza; former Serbian PM Miloš Vučević is arrested in a corruption probe; and Marine Le Pen says she would keep arming Ukraine but offer no new French money as the EU rushes nearly €10bn to Kyiv.",
+  "stories": [
+    {
+      "topic": "Foreign policy · Gaza",
+      "title": "France's foreign minister briefly crosses into Gaza with an aid convoy, and Israel disputes his account",
+      "summary": "French Foreign Minister Jean-Noël Barrot accompanied seven trucks of French-supplied tents through the Kerem Shalom crossing on 21 December and said he had entered Gaza, the first foreign minister to do so since the war began. French officials told AFP he was inside for only a few minutes; reporters on the Israeli side could not see the crossing because Israel still bars international journalists from Gaza. Barrot said the door to Gaza had opened and must not close again, and that about 90 tonnes of French aid and ambulances would follow in the coming days, coordinated with the EU. Israeli officials quoted by Israeli media said he stayed within a fenced area of the crossing and rejected his claim that a blockade had been lifted, while Foreign Minister Yair Lapid told him aid must reach children, not Hamas. The visit came days after Gadi Eisenkot's government replaced Netanyahu's on 10 December.",
+      "why": "France is testing whether Israel's new government will loosen access to Gaza, and Barrot linked any further EU sanctions on Israel to whether that government keeps its commitments.",
+      "left": {
+        "angle": "Left-leaning and Arab-world outlets lead with Barrot's call to lift the blockade and the scale of the humanitarian crisis. They stress that Israeli strikes continued on the day of the visit and argue that the Eisenkot government has so far kept Netanyahu's restrictive policies; Israel's version of the crossing gets little or no space.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade",
+            "note": "Frames the visit as a call to end the blockade and cites at least 47 deaths in the new government's first 10 days."
+          },
+          {
+            "name": "The New Arab",
+            "lean": "Lean left",
+            "url": "https://www.newarab.com/news/frances-barrot-enters-gaza-briefly-first-foreign-minister-war",
+            "note": "Stresses the 'symbolic' entry, flooding and displacement, and eight Palestinians killed the same day."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning, pro-Israel outlets lead with Israeli officials' account that Barrot never truly entered Gaza and clashed with army officers at the crossing. They put 'blockade' in scare quotes, highlight Lapid's objection to France's recognition of a Palestinian state, and give humanitarian conditions little weight.",
+        "outlets": [
+          {
+            "name": "JNS",
+            "lean": "Right",
+            "url": "https://www.jns.org/news/israel-news/french-fm-briefly-enters-gaza-says-netanyahu-era-blockade-lifted",
+            "note": "Treats the blockade claim sceptically and reports Israeli security officials calling his conduct rude."
+          },
+          {
+            "name": "All Israel News",
+            "lean": "Right",
+            "url": "https://allisraelnews.com/french-foreign-minister-criticizes-israel-during-visit-claims-to-break-gaza-blockade",
+            "note": "Headline says he 'falsely' claimed to break a blockade; centres anonymous Israeli sources on a heated exchange."
+          }
+        ]
+      },
+      "differ": "The left asks why Gaza is still sealed and treats the crossing as a diplomatic breakthrough; the right asks whether he crossed at all and treats it as a French publicity stunt aimed at Israel.",
+      "sources": [
+        {
+          "name": "France 24 / AFP (via Yahoo News)",
+          "url": "https://uk.news.yahoo.com/frances-barrot-steps-gaza-deliver-134740954.html"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/21/frances-barrot-becomes-first-foreign-minister-to-enter-gaza-since-war-began"
+        },
+        {
+          "name": "Arab News",
+          "url": "https://www.arabnews.com/middle-east/frances-barrot-enters-gaza-briefly-calls-for-more-aid-to-be-allowed-in-3017242"
+        }
+      ]
+    },
+    {
+      "topic": "Enlargement · Serbia",
+      "title": "Former Serbian prime minister Miloš Vučević arrested in Novi Sad land-deal corruption case",
+      "summary": "Prosecutors in Novi Sad said on 21 December that former prime minister Miloš Vučević and eight others had been detained on suspicion of abuse of office, money laundering and tax evasion. They allege that, while Vučević was mayor of Novi Sad (2012–2022), a private company was paid about 38 million dinars (roughly €322,000) in inflated land-expropriation payments for a road that was never built. Suspects can be held for 48 hours. Former president Aleksandar Vučić, whose SNS party lost the 25 October election to a student-backed list, called the arrests political persecution and 'revolutionary terror'. More than 70 people linked to the old order have been arrested since the vote.",
+      "why": "Rule of law and anti-corruption are the core of Serbia's EU accession talks, so the new majority's prosecutions will be read in Brussels as a test of both reform and judicial independence.",
+      "left": {
+        "angle": "Centre-left and liberal outlets put the arrest in the context of the Novi Sad canopy collapse that killed 16 and the student movement's anti-corruption mandate. Vučić's 'persecution' charge is reported as his claim, and analysts quoted tend to see it as a defensive narrative from a defeated party.",
+        "outlets": [
+          {
+            "name": "The Independent",
+            "lean": "Centre-left",
+            "url": "https://uk.news.yahoo.com/serbia-former-prime-minister-arrested-100443536.html",
+            "note": "Ties the arrest to the station collapse, student protests and Vučević's closeness to Vučić."
+          },
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption",
+            "note": "Stresses the anti-corruption mandate behind the new majority; reports Vučić's persecution claim as his view."
+          }
+        ]
+      },
+      "right": {
+        "angle": "We could not find a right-leaning outlet's take on the arrest in the last day. The closest available framing is Vučić's own: his SNS presents the wave of arrests as political revenge by the new majority, an argument it has also taken to the Council of Europe and OSCE.",
+        "outlets": []
+      },
+      "differ": "Mainstream coverage treats the case as overdue accountability after 14 years of SNS rule; the SNS's line, which no right-leaning outlet we found has yet carried, is that it is victors' justice.",
+      "sources": [
+        {
+          "name": "AP (via ABC News)",
+          "url": "https://abcnews.com/International/wireStory/former-serbian-prime-minister-arrested-alleged-corruption-139085245"
+        },
+        {
+          "name": "Politico (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/world/articles/former-serbian-pm-vu-evi-134857502.html"
+        },
+        {
+          "name": "European Western Balkans (earlier analysis, 30 Nov)",
+          "url": "https://europeanwesternbalkans.com/2026/11/30/revolutionary-terror-a-defensive-narrative-of-sns-following-its-election-defeat/"
+        }
+      ]
+    },
+    {
+      "topic": "Ukraine · Funding",
+      "title": "Le Pen says she would keep arming Ukraine but rule out new French money, as the EU rushes nearly €10bn to Kyiv",
+      "summary": "In an LCP programme broadcast over the weekend, Marine Le Pen said that if elected in April 2027 she would keep supplying weapons, humanitarian aid and training to Ukraine, but would not commit to new financial packages because French public finances are near breaking point. In October she had told VRT she would end financial aid after six months in office; she now says she meant only new money. Meanwhile President Zelensky said the EU will pay Ukraine €9.85bn before the end of 2026, more than €8bn of it for defence, which he said fully covers Ukraine's 2026 defence budget; EU diplomats expect about €8.4bn in defence funding to be announced on 23 December. The money comes from the EU's €90bn loan for 2026–27, while the next €45bn tranche has slipped to a January summit with Hungary, Slovakia and the Czech Republic refusing to take part.",
+      "why": "France is the EU's second-largest economy; a president who refuses new money would put more of Ukraine's financing burden on Germany and the EU budget just as donor fatigue grows.",
+      "left": {
+        "angle": "Centre-left coverage of the same broadcast focused less on Ukraine than on Le Pen's near-silence when novelist Marc Levy pressed her about antisemitic writings attributed to figures in her camp. Her Ukraine stance is mentioned as a repeat of her wish to limit aid. Left-leaning analysis of the new EU payments themselves was thin.",
+        "outlets": [
+          {
+            "name": "HuffPost France (via Yahoo)",
+            "lean": "Centre-left",
+            "url": "https://fr.news.yahoo.com/sport/coincee-marc-levy-l-antisemitisme-155149979.html",
+            "note": "Leads with Le Pen being cornered on antisemitism; Ukraine is a secondary point."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Centre-right coverage takes Le Pen's Ukraine line seriously as policy, presenting it as a pledge not to abandon Kyiv paired with a decision to close the French purse. It stresses that Ukraine's resistance matters for French and European security and contrasts France's cross-party consensus with divisions in Italy.",
+        "outlets": [
+          {
+            "name": "Il Foglio",
+            "lean": "Centre-right",
+            "url": "https://www.ilfoglio.it/en/world/2026/12/21/news/marine-le-pen-dice-non-abbandonera-kyiv-ma-chiude-il-portafoglio-francese--417362",
+            "note": "Frames her stance as 'not abandoning Kyiv' but shutting the wallet; notes the left's firmer aid pledge."
+          }
+        ]
+      },
+      "differ": "The left used the interview to question Le Pen's fitness on antisemitism, while the right weighed her Ukraine policy on its merits and fiscal logic.",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/zelensky-announces-almost-10-billion-euros-in-eu-aid-to-come-by-end-of-2026/"
+        },
+        {
+          "name": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/21/zelensky-eu-ukraine-defense/"
+        },
+        {
+          "name": "bne IntelliNews",
+          "url": "https://www.intellinews.com/ukraines-allies-rush-e16bn-to-kyiv-as-the-year-runs-out/"
+        },
+        {
+          "name": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/article/le-pen-ukraine-hilfe-waffen-lcp-marc-levy-10724190"
+        },
+        {
+          "name": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/93509"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [],
+    "right": []
+  }
+}
