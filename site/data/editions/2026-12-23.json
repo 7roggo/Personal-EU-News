@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T05:42:29Z",
+  "mode": "written",
+  "topline": "Spain's outgoing Sánchez government partially pardons its convicted ex-attorney general; Merz rejects a federal-state group to study an AfD ban; Russia strikes Kyiv and Zaporizhzhia before the Christmas truce; and Brussels protests the US MATCH Act chip curbs.",
+  "stories": [
+    {
+      "topic": "Rule of law · Spain",
+      "title": "Spain's caretaker government grants a partial pardon to former attorney general García Ortiz",
+      "summary": "At what was expected to be its last cabinet meeting before handing power to the incoming right-of-centre majority, Pedro Sánchez's caretaker government on Monday approved a partial pardon for Álvaro García Ortiz, the former attorney general convicted by the Supreme Court in late 2025 for revealing confidential data about a tax case involving the partner of Madrid regional leader Isabel Díaz Ayuso. The pardon cuts the remaining two-year ban on holding the post to one month; the conviction, the €10,000 damages and court costs stand. A full pardon was not possible because the Supreme Court opposed it in a June report, while the prosecution service backed clemency. The government cited justice, equity and 'disproportionate' reputational harm, and pointed to pardons granted by earlier caretaker governments; the PP, Vox and Ayuso condemned the move.",
+      "why": "The case has become a test of judicial independence and of what an outgoing government may do in a handover, issues that feed the EU's annual rule-of-law scrutiny of member states.",
+      "left": {
+        "angle": "Left-leaning Spanish outlets present the pardon as largely symbolic, since the ban was nearly spent, and give room to the government's argument that the sentence was out of proportion. Some revisit doubts about the evidence behind the conviction, though elDiario.es also sets out the Supreme Court's objections.",
+        "outlets": [
+          {
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/politica/gobierno-indulta-ex-fiscal-general-afirma-actuo-preservar-prestigio-fiscalia_1_13749941.html",
+            "note": "Leads with the government's case that he acted to protect the prosecution service, calls the pardon more symbolic than practical."
+          },
+          {
+            "name": "Público",
+            "lean": "Left",
+            "url": "https://www.publico.es/politica/gobierno-indultara-ex-fiscal-general.html",
+            "note": "Stresses that he was convicted 'sin prueba directa' and that journalists denied he was their source."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning outlets frame the pardon as a government rescuing one of its own on its way out the door, against the Supreme Court's advice. They foreground the court's refusal and treat Moncloa's language about the prosecutor's 'brilliance' with open sarcasm.",
+        "outlets": [
+          {
+            "name": "OKDIARIO",
+            "lean": "Right",
+            "url": "https://okdiario.com/espana/gobierno-indulta-brillante-ex-fiscal-general-garcia-ortiz-justicia-equidad-reparar-dano-reputacional-21441101",
+            "note": "Puts the government's praise of García Ortiz in scare quotes and highlights the Supreme Court's rejection."
+          },
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/caretaker-spanish-government-pardons-its-own-convicted-attorney-general/",
+            "note": "Headline frames it as a caretaker government pardoning 'its own' convicted attorney general."
+          }
+        ]
+      },
+      "differ": "The left asks whether the conviction was fair and says the pardon changes little in practice; the right sees a political favour that defies the courts.",
+      "sources": [
+        {
+          "name": "Euronews (Spanish)",
+          "url": "https://es.euronews.com/2026/12/21/el-gobierno-indultara-parcialmente-al-ex-fiscal-general-garcia-ortiz"
+        },
+        {
+          "name": "Ara (English)",
+          "url": "https://en.ara.cat/politics/the-spanish-government-will-pardon-the-former-attorney-general_1_5949781.html"
+        }
+      ]
+    },
+    {
+      "topic": "Democracy · Germany",
+      "title": "Merz rules out a federal-state working group to examine an AfD ban",
+      "summary": "Chancellor Friedrich Merz said on Monday there would be no joint federal-state working group to prepare a possible ban of the Alternative for Germany, days after 12 of the 16 states, including five led by his own CDU, backed the idea in the Bundesrat. Merz argued the states already have the evidence and can file a ban petition at the Constitutional Court on their own, as they did against the NPD in 2013. Interior Minister Alexander Dobrindt has instead proposed a six-judge expert panel. The row comes two weeks after the AfD's Ulrich Siegmund became premier of Saxony-Anhalt, and the coalition partner SPD is pressing for faster action; the next Bundesrat session is on 30 January.",
+      "why": "How Germany handles a far-right party now in state government will shape debates across the EU about the limits of 'militant democracy' and the cordon sanitaire.",
+      "left": {
+        "angle": "Left-leaning coverage centres on the split Merz has opened with CDU premiers and the SPD, and on what the states can still do without Berlin. Al Jazeera, separately, turns to the grassroots organising against the new AfD government in Saxony-Anhalt.",
+        "outlets": [
+          {
+            "name": "taz",
+            "lean": "Left",
+            "url": "https://taz.de/Pruefverfahren-fuer-Parteiverbot/!6240517/",
+            "note": "Leads with Merz's refusal and the clash with his own party's state leaders."
+          },
+          {
+            "name": "taz",
+            "lean": "Left",
+            "url": "https://taz.de/Streit-um-AfD-Verbotsverfahren/!6240709/",
+            "note": "Legal explainer on routes left open, including a states-only effort backed by domestic intelligence."
+          },
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist",
+            "note": "Ground-level piece from Magdeburg on residents organising against the AfD-led state government."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage reports the rejection alongside the AfD's poll strength and a survey showing more Germans oppose a ban than support it. It gives prominence to AfD leader Alice Weidel's charge that the push is an attack on the opposition.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/german-government-rejects-states-call-for-joint-review-of-afd-ban/",
+            "note": "Pairs the decision with a Forsa poll (51% against a ban) and Weidel's reaction."
+          }
+        ]
+      },
+      "differ": "The left treats the ban as a live democratic safeguard that Merz is stalling; the right frames it as an unpopular move against the main opposition party.",
+      "sources": [
+        {
+          "name": "ZDFheute",
+          "url": "https://zdfheute.de/politik/deutschland/bund-laender-arbeitsgruppe-afd-verbotsverfahren-merz-100.html"
+        },
+        {
+          "name": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/article/merz-afd-verbotsverfahren-bundesrat-dobrindt-cdu-ministerpraesidenten-10726568"
+        },
+        {
+          "name": "Courthouse News (AFP)",
+          "url": "https://www.courthousenews.com/germanys-merz-rejects-study-group-on-banning-far-right-afd/"
+        }
+      ]
+    },
+    {
+      "topic": "Ukraine · War",
+      "title": "Russian strikes kill at least seven in Ukraine hours before the Christmas truce",
+      "summary": "Russia hit Kyiv with ballistic missiles late on Tuesday, killing one person, wounding at least 14 and damaging homes and a school, while strikes on Zaporizhzhia killed at least six. The attacks caused emergency power, heating and water cuts in and around the capital. They came less than two days before the first of three US-brokered holiday ceasefires begins on 24 December, with further pauses planned over New Year and Orthodox Christmas. On Monday President Zelensky said Ukraine had for the first time struck a Russian target with a domestically produced missile.",
+      "why": "The truces are the first concrete product of the US-led peace push in which the EU has struggled for a seat; whether they hold will colour Europe's next steps on aid, sanctions and security guarantees.",
+      "left": {
+        "angle": "Lean-left coverage leads with casualties and damage, treating the truce as a backdrop, and quotes Zelensky's charge that Russia wants to divide Zaporizhzhia. It notes prisoner exchanges as one of the few tangible results of the peace effort.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+            "note": "Casualty-led report with Zelensky's accusation and the truce timetable."
+          }
+        ]
+      },
+      "right": {
+        "angle": "We found no right-leaning take on this week's pre-truce strikes. Earlier right-leaning coverage framed the holiday ceasefire mainly as a diplomatic win for President Trump.",
+        "outlets": [
+          {
+            "name": "Fox News",
+            "lean": "Right",
+            "url": "https://www.foxnews.com/politics/trump-announces-traditional-christmas-ceasefire-russia-ukraine-war",
+            "note": "Earlier coverage: centres the truce on Trump's announcement of Russia's agreement."
+          }
+        ]
+      },
+      "differ": "Available left-leaning coverage stresses the human cost on the eve of the pause; earlier right-leaning coverage stressed who brokered it.",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/22/zelenskyy-claims-first-strike-on-russian-target-using-domestically-produced-missile"
+        }
+      ]
+    },
+    {
+      "topic": "Trade · Semiconductors",
+      "title": "EU protests US MATCH Act chip-equipment curbs and keeps retaliation options open",
+      "summary": "The European Commission said it regrets the US Congress's unanimous passage of the MATCH Act, which tightens controls on chipmaking equipment sales to China and would reach into European export rules; Ursula von der Leyen urged Washington to reconsider. A Commission spokesperson said on Tuesday the EU prefers dialogue but did not rule out its never-used Anti-Coercion Instrument when asked. The Dutch prime minister called the law unwise and unnecessary, and shares in ASML, which sells roughly a fifth of its output to Chinese customers, fell about 3% on Tuesday. The bill now sits with President Trump, who has signalled doubts about signing it.",
+      "why": "The law tests whether the EU can defend its own export-control powers and its chip champion against extraterritorial US rules, at a time when the bloc is divided on how hard to push back on Washington.",
+      "left": {
+        "angle": "Centre-left and lean-left coverage focuses on escalation risk and EU weakness: whether Brussels would really use its 'trade bazooka' given past divisions. US tech-press coverage frames the story mainly as a Trump-Nvidia conflict of interest, with Europe secondary.",
+        "outlets": [
+          {
+            "name": "EUobserver",
+            "lean": "Centre-left",
+            "url": "https://euobserver.com/261402/eu-wont-rule-out-trade-action-over-us-bill-targeting-chip-equipment-sales-to-china/",
+            "note": "Leads with the EU not ruling out trade retaliation, and questions member-state unity."
+          },
+          {
+            "name": "Gizmodo",
+            "lean": "Lean left",
+            "url": "https://gizmodo.com/trump-may-veto-unanimously-passed-ai-chip-export-control-bill-because-that-worked-with-the-epstein-files-right-2000855840",
+            "note": "Sardonic piece on a possible Trump veto, citing EU and Dutch objections."
+          }
+        ]
+      },
+      "right": {
+        "angle": "We found no right-leaning take on the EU's reaction to the MATCH Act in the past day.",
+        "outlets": []
+      },
+      "differ": "Only left-leaning and business coverage was found; it splits between an EU-sovereignty angle and a US domestic-politics angle.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/22/eu-regrets-us-adoption-of-chip-export-restrictions-as-von-der-leyen-urges-rethink"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/eu-match-act-chip-export-controls-asml-122226"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [
+      {
+        "title": "The German government risks losing the public on foreign policy",
+        "outlet": "Al Jazeera",
+        "lean": "Lean left",
+        "url": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy"
+      }
+    ],
+    "right": [
+      {
+        "title": "Austria approves fines and benefit cuts for immigrants who shirk integration duties",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/austria-approves-fines-and-benefit-cuts-for-immigrants-who-shirk-integration-duties/"
+      },
+      {
+        "title": "EU-Cuba deal faces loss of Madrid's backing as PP and Vox near power",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/eu-cuba-deal-faces-loss-of-madrids-backing-as-pp-and-vox-near-power/"
+      },
+      {
+        "title": "EU sanctions regime against migrant smugglers starts with no one on the list",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/eu-sanctions-regime-against-migrant-smugglers-starts-with-no-one-on-the-list/"
+      }
+    ]
+  }
+}
