@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T05:38:36Z",
+  "mode": "written",
+  "topline": "Finland shoots down an unidentified object that crossed from Russia; PP and Vox take control of Spain's new parliament; and a NYT report that Russian-ordered drones caused Serbia's Barič blasts puts Moscow's sabotage campaign back in focus.",
+  "stories": [
+    {
+      "topic": "Defence · Finland",
+      "title": "Finnish jets shoot down an unidentified object that crossed the Russian border",
+      "summary": "Finland's air force shot down an unmanned object over central Finland on 23 December, around 20 km north-east of Pihtipudas, after tracking it for more than half an hour as it came in across the eastern border with Russia. Air Force commander Timo Herranen said officials could not yet say whether it was a drone or a missile, and it is believed to be the first time since the Second World War that Finland has fired on a hostile target over its own territory. Defence Minister Antti Häkkänen authorised the interception, and the Border Guard opened a suspected airspace-violation case and contacted its Russian counterpart. Nobody was hurt; President Alexander Stubb said the war next door was being felt in Finland, and PM Petteri Orpo spoke with Nordic and Baltic leaders. Russia gave no immediate comment.",
+      "why": "It is the first live shoot-down over a NATO member's territory on the Finnish-Russian frontier, the EU's longest land border with Russia, and tests how the eastern flank handles stray or deliberate incursions.",
+      "left": {
+        "angle": "Al Jazeera, the main left-leaning outlet we found covering it, puts the shoot-down in the wider run of drone incidents along NATO's eastern flank, including stray Ukrainian drones. It stresses that the object's origin is still unconfirmed and that Russia had not commented, rather than pinning blame.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation",
+            "note": "Stresses uncertainty over whether it was a drone or missile and where it came from."
+          }
+        ]
+      },
+      "right": {
+        "angle": "We could not find a right-leaning outlet's own take on the shoot-down in this cycle. Ukrainian outlet Kyiv Independent (not on our lean list) leads with the defence minister's message that Finland's air surveillance works, and links the incident to earlier drone crashes and talk of intercepting Russian missiles.",
+        "outlets": []
+      },
+      "differ": "Coverage so far is cautious across the board: the left-leaning piece dwells on the unknown origin and regional pattern, while Ukrainian and security-minded coverage foregrounds Finnish readiness against a Russian threat.",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia"
+        },
+        {
+          "name": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/article/finnland-raetselhaftes-flugobjekt-abgeschossen-nato-luftraum-10732350"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation"
+        }
+      ]
+    },
+    {
+      "topic": "Politics · Spain",
+      "title": "PP and Vox take control of Spain's new parliament as coalition talks continue",
+      "summary": "Spain's new Cortes, elected on 29 November, opened on 23 December with the conservative Popular Party (132–133 seats) and Vox (52) using a deal struck on 21 December to take control of both chambers. PP's Cayetana Álvarez de Toledo was elected speaker of Congress in the first round with 186 votes, ten above the absolute majority, against 157 for outgoing Socialist speaker Francina Armengol; Vox's Pepa Millán joins the governing Bureau as a vice-president, and PP's Pedro Rollán continues to lead the Senate, where PP holds an absolute majority. A full PP-Vox government programme is still unagreed, with immigration and Spain's stance towards the EU among the sticking points, and Feijóo's investiture vote is expected in January. The Socialists called the speaker pick a statement of intent and described her as being on the radical right.",
+      "why": "Spain is the EU's fourth-largest economy, and a PP government reliant on Vox would bring a hard-right party into power in a large member state, changing Madrid's line on migration and EU files.",
+      "left": {
+        "angle": "Left-leaning Spanish coverage zooms in on the new speaker herself, profiling Álvarez de Toledo as an aristocratic, combative figure whose record of parliamentary battles sits awkwardly with a role meant to be neutral. It highlights that the deal formally brings Vox back into the chamber's leadership while the programme talks have slipped past Feijóo's own deadline.",
+        "outlets": [
+          {
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://eldiario.es/politica/cayetana-alvarez-toledo-aristocrata-presidir-congreso_1_13753616.html",
+            "note": "Critical profile focused on her confrontational past and rehabilitation by Feijóo."
+          },
+          {
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/politica/pp-presidira-congreso-senado-llegar-primer-acuerdo-vox_1_13751086.html",
+            "note": "Frames the Bureau pact as a first PP-Vox deal while government talks stall."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage treats the vote as a clean victory and the first test of a working right-wing majority. It leads with the end of Socialist control of the lower house, sets out the arithmetic of the win and looks ahead to Feijóo's investiture in January.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/pp-and-vox-take-control-of-spains-congress-with-election-of-new-speaker",
+            "note": "Says the result \"has ended Socialist control of the lower house\"."
+          }
+        ]
+      },
+      "differ": "The left questions whether a polarising speaker and Vox's return to the Bureau bode well for parliament; the right frames the same vote as proof the PP-Vox majority works.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/23/spains-new-parliament-opens-amid-talks-on-right-wing-coalition"
+        },
+        {
+          "name": "Infobae",
+          "url": "https://www.infobae.com/espana/2026/12/23/constitucion-del-congreso-y-el-senado-en-directo-ultima-hora-sobre-los-nuevos-diputados-la-mayoria-pp-vox-y-cayetana-alvarez-de-toledo/"
+        },
+        {
+          "name": "Vozpópuli",
+          "url": "https://www.vozpopuli.com/espana/politica/feijoo-designa-a-cayetana-alvarez-de-toledo-para-presidir-el-congreso-y-a-pedro-rollan-el-senado.html"
+        },
+        {
+          "name": "El Independiente",
+          "url": "https://www.elindependiente.com/espana/2026/12/23/alvarez-de-toledo-un-verso-libre-rehabilitado-feijoo-deja-trinchera-arbitrar-congreso/"
+        }
+      ]
+    },
+    {
+      "topic": "Security · Serbia",
+      "title": "Report says Russian-ordered drones caused the deadly Barič explosives-plant blasts in Serbia",
+      "summary": "The New York Times reported on 22 December that armed drones, apparently launched on Russia's orders, set off the 12 December explosions at the state-owned Prva Iskra plant in Barič near Belgrade, following an earlier report that US intelligence blamed Russia's GRU. The blasts killed at least 20 people, sent nearly 1,800 for treatment and registered as a magnitude 2.8 tremor; the plant is one of Europe's few major TNT makers and is reported to have indirectly supplied Ukraine. Officials described the evidence as preliminary, and Serbia's caretaker authorities have not named a cause, though they are seeking Eurojust help. The Kremlin rejected the claims as baseless, a visiting Russian minister called them an information attack, and Commission spokesperson Olof Gill said the EU was deeply concerned but that investigating was for Serbia.",
+      "why": "If confirmed, it would be among the deadliest Russian sabotage acts in Europe, hitting an EU candidate country during a fragile post-Vučić transition and the continent's ammunition supply chain.",
+      "left": {
+        "angle": "Centre-left commentary treats the report as a wake-up call, arguing the attack looks more like an act of war than terrorism and that Europe should expect similar mass-casualty strikes inside the EU unless it closes ranks. It focuses on Putin's motives and Europe's exposure rather than on the gaps in the evidence or Moscow's denial.",
+        "outlets": [
+          {
+            "name": "EUobserver",
+            "lean": "Centre-left",
+            "url": "https://euobserver.com/261016/russias-reported-guilt-for-the-serbia-factory-explosion-is-the-last-warning-before-we-also-see-a-mass-killing-incident-inside-the-eu/",
+            "note": "Opinion by foreign editor Andrew Rettman: a warning to the EU, written in strong terms."
+          }
+        ]
+      },
+      "right": {
+        "angle": "The centre-right Italian piece we found reports the US intelligence reconstruction in detail, linking it to Russian sabotage against countries that help Ukraine and to Europe's defence industry, while giving space to Peskov's denial and the preliminary nature of the evidence. Brussels Signal's coverage (earlier, from 14 December) predates the attribution and focused on Serbia's own sabotage debate and Vučić's suspicions.",
+        "outlets": [
+          {
+            "name": "Quotidiano Nazionale",
+            "lean": "Centre-right",
+            "url": "https://www.quotidiano.net/esteri/droni-russi-esplosioni-baric-ko8e4fvg",
+            "note": "Leads with the GRU 'shadow' and the threat to arms suppliers, noting the Kremlin denial."
+          },
+          {
+            "name": "Brussels Signal (earlier coverage)",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/serbia-weighs-sabotage-after-deadly-blasts-at-explosives-plant-near-belgrade/",
+            "note": "Earlier, 14 Dec: Serbia weighs sabotage; caretaker government and Vučić reactions."
+          }
+        ]
+      },
+      "differ": "The left-leaning commentary draws a sweeping lesson for EU security, while right-leaning reporting stays closer to the intelligence details, the denials and Serbia's own unresolved inquiry.",
+      "sources": [
+        {
+          "name": "European Western Balkans",
+          "url": "https://europeanwesternbalkans.com/2026/12/23/new-york-times-russia-apparently-ordered-a-drone-attack-on-baric/"
+        },
+        {
+          "name": "N1",
+          "url": "https://n1info.rs/english/news/us-intelligence-believes-russia-was-behind-baric-explosions/"
+        },
+        {
+          "name": "Vreme",
+          "url": "https://vreme.com/en/vesti/baric-prva-iskra-rusija-gru-dronovi-njujork-tajms/"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russia-suspected-of-directing-drones-at-serbian-defense-plant-ahead-of-deadly-blast-nyt-reports/"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [
+      {
+        "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+        "outlet": "Al Jazeera",
+        "lean": "Lean left",
+        "url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year"
+      },
+      {
+        "title": "French students from Jewish schools 'volunteered at Israeli bases'",
+        "outlet": "Al Jazeera",
+        "lean": "Lean left",
+        "url": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases"
+      }
+    ],
+    "right": []
+  }
+}
