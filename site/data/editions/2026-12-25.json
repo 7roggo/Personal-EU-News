@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T05:41:56Z",
+  "mode": "written",
+  "topline": "European leaders push to stretch Trump's holiday truces in Ukraine into a full ceasefire; the EU agrees a roadmap to reset ties with Israel's new Eisenkot government; and Poland's president vetoes a Russia-sanctions enforcement law.",
+  "stories": [
+    {
+      "topic": "Ukraine · Ceasefire",
+      "title": "Christmas truce in Ukraine largely holds as EU and European leaders call for an unbroken ceasefire to 8 January",
+      "summary": "A US-brokered Christmas pause in fighting began on the evening of 24 December, after Russian strikes the day before killed at least 15–17 people and hit energy and water infrastructure. Both sides reported violations: Kyiv logged more than 100 Russian breaches on the first day, while Moscow's defence ministry accused Ukraine of hundreds of drone launches; neither claim can be independently verified, and US European Command is monitoring. In a joint statement, the presidents of the European Council and Commission and the leaders of France, Germany, Italy, Poland and the UK welcomed the three holiday windows announced by President Trump (24–26 Dec, 31 Dec–2 Jan, 6–8 Jan) and urged a continuous ceasefire across the whole period that could be extended further. Zelensky backed an extension; the Kremlin said no extension had been discussed.",
+      "why": "Europe is trying to turn a short, Washington-brokered pause into a platform for talks in which it has a seat, after months of being sidelined from US–Russia–Ukraine diplomacy.",
+      "left": {
+        "angle": "Left-leaning coverage centres on the human cost and the fragility of the truce: it leads with the deadly strikes on the eve of the pause and the dueling violation claims, and gives prominence to EU foreign-policy chief Kaja Kallas's condemnation of Moscow. Trump's role is noted mainly through his strained ties with Zelensky.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+            "note": "Leads with mutual violation charges and the pre-truce death toll; quotes Kallas that Kremlin brutality is 'on full display'."
+          }
+        ]
+      },
+      "right": {
+        "angle": "We found no fresh right-leaning take on the truce's first day. Earlier right-leaning coverage credited Trump with brokering the pause and stressed that it was 'not negotiated in Brussels', treating von der Leyen's hopes for lasting peace as the EU riding on Washington's diplomacy.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/von-der-leyen-pins-hopes-of-lasting-peace-on-trump-brokered-christmas-truce/",
+            "note": "Earlier coverage (17 Dec): frames the truce as Trump's achievement and the EU as a bystander with a pared-down summit."
+          }
+        ]
+      },
+      "differ": "The left-leaning framing stresses Russian strikes and verification problems; the right-leaning framing stresses who gets the credit, putting Washington's deal-making ahead of Brussels' statements.",
+      "sources": [
+        {
+          "name": "Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/"
+        },
+        {
+          "name": "ITV News",
+          "url": "https://www.itv.com/news/2026-12-24/ukraine-christmas-ceasefire-chance-for-lasting-peace-say-european-leaders"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162"
+        }
+      ]
+    },
+    {
+      "topic": "Foreign policy · Israel",
+      "title": "EU and Israel agree a roadmap to reset relations under Prime Minister Eisenkot",
+      "summary": "The European Commission said on 23 December that the EU and Israel had agreed a joint roadmap to restore ties strained during Benjamin Netanyahu's tenure, two weeks after Gadi Eisenkot took office and a week after Kaja Kallas visited Israel. The plan revives political dialogue and subcommittees under the EU-Israel Association Agreement, reviews Israel's participation in Horizon Europe and invites Foreign Minister Yair Lapid to an EU Foreign Affairs Council. In return the EU cites Israeli steps including reinstated administrative detention for violent extremist settlers, dismantling of illegal outposts, support for the US 20-point Gaza plan, humanitarian access and keeping the Palestinian Authority financially stable. Ursula von der Leyen called it a chance to 'start afresh'; Hamas condemned it.",
+      "why": "It reverses the drift toward EU sanctions on Israel, including a stalled proposal to suspend trade preferences, and tests whether Brussels can use renewed engagement as leverage on Gaza and the West Bank.",
+      "left": {
+        "angle": "Left-leaning outlets focus on what the roadmap leaves out: no demand to halt strikes in Gaza, no deadlines or penalties for non-compliance and nothing on ending the occupation. They argue the EU is rewarding a change of leader rather than a change of policy, noting continued Palestinian deaths since Eisenkot took office.",
+        "outlets": [
+          {
+            "name": "Ara",
+            "lean": "Centre-left",
+            "url": "https://en.ara.cat/international/the-eu-agrees-roadmap-with-the-new-government-of-israel-without-demanding-it-the-end-of-the-attacks-in-gaza_1_5952649.html",
+            "note": "Headline stresses the EU did not demand an end to attacks in Gaza; lists the roadmap's missing conditions."
+          },
+          {
+            "name": "EUobserver",
+            "lean": "Centre-left",
+            "url": "https://euobserver.com/261278/on-the-new-israeli-government-europe-is-rewarding-a-change-of-faces-not-a-change-of-policy/",
+            "note": "Opinion piece arguing Europe is rewarding 'a change of faces, not a change of policy'."
+          },
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel",
+            "note": "Earlier coverage (16 Dec): traces how pro-Palestinian EU states moved to normalise ties."
+          }
+        ]
+      },
+      "right": {
+        "angle": "We found no right-leaning reaction to the roadmap itself. Earlier right-leaning coverage welcomed Eisenkot's arrival as an opening to repair ties, played down the sanctions threat as never actually adopted and argued the EU had little leverage, while acknowledging hostile European public opinion.",
+        "outlets": [
+          {
+            "name": "Israel Hayom",
+            "lean": "Right",
+            "url": "https://www.israelhayom.com/2026/12/16/israels-faces-opportunity-to-rebuild-ties-with-europe/",
+            "note": "Earlier coverage (16 Dec): Kallas visit framed as a chance to rebuild ties; says Horizon sanctions were never approved."
+          },
+          {
+            "name": "The Jerusalem Post",
+            "lean": "Centre-right",
+            "url": "https://www.jpost.com/international/article-917900",
+            "note": "Earlier coverage (12 Dec): European leaders cautiously hail a 'new chapter', with caveats on Eisenkot's positions."
+          }
+        ]
+      },
+      "differ": "Left-leaning coverage judges the reset by Gaza and the occupation and finds it too soft; right-leaning coverage judges it by Israel's diplomatic standing and sees an overdue end to isolation.",
+      "sources": [
+        {
+          "name": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/eu-agrees-on-roadmap-to-reset-relations-with-israel-under-new-eisenkot-government/"
+        },
+        {
+          "name": "Le Monde (English)",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/23/eu-and-israel-set-roadmap-to-reset-ties-under-new-israeli-government_6811345_4.html"
+        },
+        {
+          "name": "Arab News",
+          "url": "https://www.arabnews.com/middle-east/eu-announces-roadmap-to-reset-israel-ties-3017544"
+        }
+      ]
+    },
+    {
+      "topic": "Sanctions · Poland",
+      "title": "Poland's president vetoes law to enforce EU sanctions on Russia, citing free speech",
+      "summary": "President Karol Nawrocki vetoed the government's bill on restrictive measures, which implements the EU directive criminalising sanctions evasion, along with an Electoral Code amendment. The bill would have let the interior minister list people and firms and freeze their assets with immediate effect, with court review only afterwards, and added a listing ground for manipulating the information environment; serious violations carried up to 12 years in prison. Nawrocki said only 13 of its 95 articles implement EU rules and warned against an 'Orwellian' state; Prime Minister Donald Tusk said the president was shamelessly weakening the state. The ruling coalition lacks the three-fifths Sejm majority needed to override.",
+      "why": "Poland is a frontline state on Russia, and the veto delays its transposition of EU sanctions-enforcement rules while deepening a cohabitation standoff ahead of the 2027 election.",
+      "left": {
+        "angle": "Left-leaning coverage leads with the government's anger, treating the veto as part of a pattern of obstruction that harms national security. It notes that Russian state media quickly celebrated the veto, and casts the free-speech objection as a pretext.",
+        "outlets": [
+          {
+            "name": "OKO.press",
+            "lean": "Left",
+            "url": "https://oko.press/na-zywo/na-zywo-relacja/dwa-kolejne-weta-nawrockiego-w-tym-dla-ustawy-sankcyjnej",
+            "note": "Live-blog item foregrounds Tusk's condemnation and TASS's quick reporting of the veto."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage frames the veto as a defence of civil liberties against ministerial power to freeze assets without a judge, citing a free-market think tank's view that the law went beyond the EU directive. It presents Tusk's defence of the trade-offs as an admission that he wanted to curb freedoms.",
+        "outlets": [
+          {
+            "name": "wPolityce",
+            "lean": "Right",
+            "url": "https://wpolityce.pl/polityka/tusk-wprost-przyznal-ze-chcial-ograniczac-wolnosci-polakow,447139",
+            "note": "Headline says Tusk openly admitted he wanted to limit Poles' freedoms; quotes Konfederacja's praise."
+          }
+        ]
+      },
+      "differ": "One side sees a security gap that helps Moscow; the other sees a rule-of-law safeguard against executive overreach dressed up as EU compliance.",
+      "sources": [
+        {
+          "name": "Notes from Poland",
+          "url": "https://notesfrompoland.com/2026/12/22/polish-president-vetoes-bill-on-russia-sanctions-citing-threat-to-free-speech/"
+        },
+        {
+          "name": "Rzeczpospolita",
+          "url": "https://www.rp.pl/polityka/art45673101-wetomat-uruchomiony-na-zlosc-rzadowi-koalicja-grzmi-po-wetach-nawrockiego-konfederacja-sie-cieszy"
+        },
+        {
+          "name": "Xinhua",
+          "url": "https://english.news.cn/20261223/315a5447f6f941c6aeb39c3ecc197794/c.html"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [],
+    "right": []
+  }
+}
