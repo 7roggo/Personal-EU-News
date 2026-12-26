@@ -1,159 +1,165 @@
 {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T05:41:56Z",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T05:38:22Z",
   "mode": "written",
-  "topline": "European leaders push to stretch Trump's holiday truces in Ukraine into a full ceasefire; the EU agrees a roadmap to reset ties with Israel's new Eisenkot government; and Poland's president vetoes a Russia-sanctions enforcement law.",
+  "topline": "Russian missiles hit Kyiv within an hour of the Christmas truce ending; Finland says the object it shot down was likely a Russian cruise missile as the EU pledges to bolster its eastern flank; and Spain's king urges a calm, rights-based immigration debate as the PP and Vox negotiate a government.",
   "stories": [
     {
       "topic": "Ukraine · Ceasefire",
-      "title": "Christmas truce in Ukraine largely holds as EU and European leaders call for an unbroken ceasefire to 8 January",
-      "summary": "A US-brokered Christmas pause in fighting began on the evening of 24 December, after Russian strikes the day before killed at least 15–17 people and hit energy and water infrastructure. Both sides reported violations: Kyiv logged more than 100 Russian breaches on the first day, while Moscow's defence ministry accused Ukraine of hundreds of drone launches; neither claim can be independently verified, and US European Command is monitoring. In a joint statement, the presidents of the European Council and Commission and the leaders of France, Germany, Italy, Poland and the UK welcomed the three holiday windows announced by President Trump (24–26 Dec, 31 Dec–2 Jan, 6–8 Jan) and urged a continuous ceasefire across the whole period that could be extended further. Zelensky backed an extension; the Kremlin said no extension had been discussed.",
-      "why": "Europe is trying to turn a short, Washington-brokered pause into a platform for talks in which it has a seat, after months of being sidelined from US–Russia–Ukraine diplomacy.",
+      "title": "Russia strikes Kyiv shortly after the 48-hour Christmas truce expires",
+      "summary": "The holiday truce between Russia and Ukraine ended at 11:01pm Kyiv time on 25 December, and about an hour later Kyiv mayor Vitali Klitschko reported a ballistic missile attack and told residents to take shelter. He said an infrastructure facility was hit, and Ukrainian media reported power and water cuts; casualty figures were not yet available. During the pause the two sides traded accusations: Moscow claimed more than 3,000 Ukrainian violations, while Kyiv reported two people killed in Donetsk and thousands of Russian drone strikes along the front. US European Command said neither side had carried out major long-range strikes while the truce held. The Kremlin rebuffed calls from Kyiv and European leaders to extend it into one continuous ceasefire, leaving only further short pauses planned around New Year and Orthodox Christmas.",
+      "why": "European leaders and the EU had pushed to turn the US-brokered holiday pauses into an unbroken ceasefire to 8 January; the quick resumption of strikes undercuts that effort and puts pressure back on Europe's sanctions and support policy.",
       "left": {
-        "angle": "Left-leaning coverage centres on the human cost and the fragility of the truce: it leads with the deadly strikes on the eve of the pause and the dueling violation claims, and gives prominence to EU foreign-policy chief Kaja Kallas's condemnation of Moscow. Trump's role is noted mainly through his strained ties with Zelensky.",
+        "angle": "Left-leaning coverage leads with the immediate human situation in Kyiv — the mayor's shelter warning and outages to power and water — and presents the truce as fragile from the start, with both sides trading violation claims. It notes that European leaders called the pause a unique opening for peace and that Moscow showed no interest in extending it, placing the episode in a history of short-lived deals.",
         "outlets": [
           {
             "name": "Al Jazeera",
             "lean": "Lean left",
-            "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
-            "note": "Leads with mutual violation charges and the pre-truce death toll; quotes Kallas that Kremlin brutality is 'on full display'."
+            "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+            "note": "Opens with Klitschko's warning and the outages, then the mutual violation claims and the failed extension talks."
           }
         ]
       },
       "right": {
-        "angle": "We found no fresh right-leaning take on the truce's first day. Earlier right-leaning coverage credited Trump with brokering the pause and stressed that it was 'not negotiated in Brussels', treating von der Leyen's hopes for lasting peace as the EU riding on Washington's diplomacy.",
+        "angle": "We found no right-leaning outlet's report on the post-truce strikes at the time of writing. Earlier centre-right coverage, from the truce's opening hours, framed it as a test of whether Putin would defy Trump, leading with Zelensky's accusation of breaches and a heavy pre-truce barrage, and quoting the UK defence secretary that Russia has never honoured a ceasefire.",
         "outlets": [
           {
-            "name": "Brussels Signal",
-            "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/12/von-der-leyen-pins-hopes-of-lasting-peace-on-trump-brokered-christmas-truce/",
-            "note": "Earlier coverage (17 Dec): frames the truce as Trump's achievement and the EU as a bystander with a pared-down summit."
-          }
-        ]
-      },
-      "differ": "The left-leaning framing stresses Russian strikes and verification problems; the right-leaning framing stresses who gets the credit, putting Washington's deal-making ahead of Brussels' statements.",
-      "sources": [
-        {
-          "name": "Council of the EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/"
-        },
-        {
-          "name": "ITV News",
-          "url": "https://www.itv.com/news/2026-12-24/ukraine-christmas-ceasefire-chance-for-lasting-peace-say-european-leaders"
-        },
-        {
-          "name": "ABC News",
-          "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162"
-        }
-      ]
-    },
-    {
-      "topic": "Foreign policy · Israel",
-      "title": "EU and Israel agree a roadmap to reset relations under Prime Minister Eisenkot",
-      "summary": "The European Commission said on 23 December that the EU and Israel had agreed a joint roadmap to restore ties strained during Benjamin Netanyahu's tenure, two weeks after Gadi Eisenkot took office and a week after Kaja Kallas visited Israel. The plan revives political dialogue and subcommittees under the EU-Israel Association Agreement, reviews Israel's participation in Horizon Europe and invites Foreign Minister Yair Lapid to an EU Foreign Affairs Council. In return the EU cites Israeli steps including reinstated administrative detention for violent extremist settlers, dismantling of illegal outposts, support for the US 20-point Gaza plan, humanitarian access and keeping the Palestinian Authority financially stable. Ursula von der Leyen called it a chance to 'start afresh'; Hamas condemned it.",
-      "why": "It reverses the drift toward EU sanctions on Israel, including a stalled proposal to suspend trade preferences, and tests whether Brussels can use renewed engagement as leverage on Gaza and the West Bank.",
-      "left": {
-        "angle": "Left-leaning outlets focus on what the roadmap leaves out: no demand to halt strikes in Gaza, no deadlines or penalties for non-compliance and nothing on ending the occupation. They argue the EU is rewarding a change of leader rather than a change of policy, noting continued Palestinian deaths since Eisenkot took office.",
-        "outlets": [
-          {
-            "name": "Ara",
-            "lean": "Centre-left",
-            "url": "https://en.ara.cat/international/the-eu-agrees-roadmap-with-the-new-government-of-israel-without-demanding-it-the-end-of-the-attacks-in-gaza_1_5952649.html",
-            "note": "Headline stresses the EU did not demand an end to attacks in Gaza; lists the roadmap's missing conditions."
-          },
-          {
-            "name": "EUobserver",
-            "lean": "Centre-left",
-            "url": "https://euobserver.com/261278/on-the-new-israeli-government-europe-is-rewarding-a-change-of-faces-not-a-change-of-policy/",
-            "note": "Opinion piece arguing Europe is rewarding 'a change of faces, not a change of policy'."
-          },
-          {
-            "name": "Al Jazeera",
-            "lean": "Lean left",
-            "url": "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel",
-            "note": "Earlier coverage (16 Dec): traces how pro-Palestinian EU states moved to normalise ties."
-          }
-        ]
-      },
-      "right": {
-        "angle": "We found no right-leaning reaction to the roadmap itself. Earlier right-leaning coverage welcomed Eisenkot's arrival as an opening to repair ties, played down the sanctions threat as never actually adopted and argued the EU had little leverage, while acknowledging hostile European public opinion.",
-        "outlets": [
-          {
-            "name": "Israel Hayom",
-            "lean": "Right",
-            "url": "https://www.israelhayom.com/2026/12/16/israels-faces-opportunity-to-rebuild-ties-with-europe/",
-            "note": "Earlier coverage (16 Dec): Kallas visit framed as a chance to rebuild ties; says Horizon sanctions were never approved."
-          },
-          {
-            "name": "The Jerusalem Post",
+            "name": "The Telegraph (earlier coverage, 24 Dec)",
             "lean": "Centre-right",
-            "url": "https://www.jpost.com/international/article-917900",
-            "note": "Earlier coverage (12 Dec): European leaders cautiously hail a 'new chapter', with caveats on Eisenkot's positions."
+            "url": "https://www.yahoo.com/news/world/articles/putin-defies-trump-strikes-hours-094720234.html",
+            "note": "Earlier piece: Zelensky says Putin breached the truce; framed around Trump's request to Moscow."
           }
         ]
       },
-      "differ": "Left-leaning coverage judges the reset by Gaza and the occupation and finds it too soft; right-leaning coverage judges it by Israel's diplomatic standing and sees an overdue end to isolation.",
+      "differ": "Left-leaning coverage centres the civilian impact and the fragility of diplomacy; the earlier right-leaning take centred Putin's credibility and his relationship with Trump.",
       "sources": [
         {
-          "name": "The Times of Israel",
-          "url": "https://www.timesofisrael.com/eu-agrees-on-roadmap-to-reset-relations-with-israel-under-new-eisenkot-government/"
+          "name": "RFE/RL",
+          "url": "https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html"
         },
         {
-          "name": "Le Monde (English)",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/23/eu-and-israel-set-roadmap-to-reset-ties-under-new-israeli-government_6811345_4.html"
-        },
-        {
-          "name": "Arab News",
-          "url": "https://www.arabnews.com/middle-east/eu-announces-roadmap-to-reset-israel-ties-3017544"
+          "name": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706"
         }
       ]
     },
     {
-      "topic": "Sanctions · Poland",
-      "title": "Poland's president vetoes law to enforce EU sanctions on Russia, citing free speech",
-      "summary": "President Karol Nawrocki vetoed the government's bill on restrictive measures, which implements the EU directive criminalising sanctions evasion, along with an Electoral Code amendment. The bill would have let the interior minister list people and firms and freeze their assets with immediate effect, with court review only afterwards, and added a listing ground for manipulating the information environment; serious violations carried up to 12 years in prison. Nawrocki said only 13 of its 95 articles implement EU rules and warned against an 'Orwellian' state; Prime Minister Donald Tusk said the president was shamelessly weakening the state. The ruling coalition lacks the three-fifths Sejm majority needed to override.",
-      "why": "Poland is a frontline state on Russia, and the veto delays its transposition of EU sanctions-enforcement rules while deepening a cohabitation standoff ahead of the 2027 election.",
+      "topic": "Defence · Finland",
+      "title": "Finland says downed object was likely a Russian cruise missile; EU vows stronger eastern-flank defences",
+      "summary": "Finnish fighter jets shot down an object over sparsely populated central Finland on 23 December, believed to be the first time Finland has fired on a hostile target on its own territory since the Second World War. On 25 December President Alexander Stubb said it was highly likely an explosives-carrying Russian Kh-101 cruise missile, but that there were so far no grounds to think it was a deliberate act against Finland. Late the same day Finland reported a new suspected Russian airspace violation over the Gulf of Finland near Porvoo and summoned Russia's ambassador; the Kremlin said it would not comment before an investigation. Commission President Ursula von der Leyen called such actions unacceptable and pointed to the Eastern Flank Watch and European Air Shield initiatives and a European Security Strategy due early next year, while EU foreign-policy chief Kaja Kallas and NATO's Mark Rutte also condemned Moscow.",
+      "why": "A Russian missile landing inside an EU and NATO member sharpens the debate on air defence along the eastern flank, including Poland's push to intercept Russian missiles before they reach allied territory.",
       "left": {
-        "angle": "Left-leaning coverage leads with the government's anger, treating the veto as part of a pattern of obstruction that harms national security. It notes that Russian state media quickly celebrated the veto, and casts the free-speech objection as a pretext.",
+        "angle": "Left-leaning coverage leads with the uncertainty — what the object was and where it came from — and frames the incident as spillover from the war in Ukraine, part of a pattern that has also included stray Ukrainian drones over the Baltics and Finland. Later pieces foreground diplomatic solidarity, such as Britain's pledge of support, and Finnish leaders' warnings about escalation risks.",
         "outlets": [
           {
-            "name": "OKO.press",
-            "lean": "Left",
-            "url": "https://oko.press/na-zywo/na-zywo-relacja/dwa-kolejne-weta-nawrockiego-w-tym-dla-ustawy-sankcyjnej",
-            "note": "Live-blog item foregrounds Tusk's condemnation and TASS's quick reporting of the veto."
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation",
+            "note": "Stresses the unknowns and regional spillover from the war, quoting Stubb that war is close to Finland's borders."
+          },
+          {
+            "name": "The Independent",
+            "lean": "Centre-left",
+            "url": "https://uk.news.yahoo.com/uk-pledges-solidarity-finland-suspected-172710883.html",
+            "note": "Leads with the UK's pledge of solidarity; the Kh-101 identification comes second."
           }
         ]
       },
       "right": {
-        "angle": "Right-leaning coverage frames the veto as a defence of civil liberties against ministerial power to freeze assets without a judge, citing a free-market think tank's view that the law went beyond the EU directive. It presents Tusk's defence of the trade-offs as an admission that he wanted to curb freedoms.",
+        "angle": "Right-leaning coverage leads with the Kh-101 identification and the explosives, and places the incident within a wider pattern of Russian hybrid warfare across Europe — missile landings in Poland, sabotage blamed on Moscow and drone attacks on shipping. It gives less weight to the possibility of accident, though it reports Stubb's view that the strike did not appear deliberate.",
         "outlets": [
           {
-            "name": "wPolityce",
-            "lean": "Right",
-            "url": "https://wpolityce.pl/polityka/tusk-wprost-przyznal-ze-chcial-ograniczac-wolnosci-polakow,447139",
-            "note": "Headline says Tusk openly admitted he wanted to limit Poles' freedoms; quotes Konfederacja's praise."
+            "name": "The Telegraph",
+            "lean": "Centre-right",
+            "url": "https://www.yahoo.com/news/world/articles/russian-cruise-missile-shot-down-111520629.html",
+            "note": "Frames the downing as one front in Russia's broader hybrid war against Europe."
           }
         ]
       },
-      "differ": "One side sees a security gap that helps Moscow; the other sees a rule-of-law safeguard against executive overreach dressed up as EU compliance.",
+      "differ": "The left emphasises uncertainty and war spillover, including stray Ukrainian drones; the right emphasises Russian culpability and a deliberate pattern of hybrid pressure on Europe.",
       "sources": [
         {
-          "name": "Notes from Poland",
-          "url": "https://notesfrompoland.com/2026/12/22/polish-president-vetoes-bill-on-russia-sanctions-citing-threat-to-free-speech/"
+          "name": "Reuters",
+          "url": "https://uk.news.yahoo.com/finlands-president-says-object-shot-105840901.html"
         },
         {
-          "name": "Rzeczpospolita",
-          "url": "https://www.rp.pl/polityka/art45673101-wetomat-uruchomiony-na-zlosc-rzadowi-koalicja-grzmi-po-wetach-nawrockiego-konfederacja-sie-cieszy"
+          "name": "RFE/RL",
+          "url": "https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html"
         },
         {
-          "name": "Xinhua",
-          "url": "https://english.news.cn/20261223/315a5447f6f941c6aeb39c3ecc197794/c.html"
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/"
+        }
+      ]
+    },
+    {
+      "topic": "Migration · Spain",
+      "title": "Spain's king calls for a calm, rights-based immigration debate as PP and Vox negotiate a government",
+      "summary": "In his Christmas Eve address King Felipe VI said immigration concerns many Spaniards and should be debated in depth and calmly, while respecting the law, the dignity and basic rights of migrants, and building integration mechanisms. He warned against normalising a climate of confrontation and division and said young people should not inherit an angry, divided country. Among the year's hardships he cited a 'massive assault' on the border at Ceuta, without naming Morocco. The speech came as the conservative PP negotiates with the far-right Vox, whose demands reportedly include 'national priority' and 'remigration', ahead of investiture consultations on 28–29 December; PP leader Alberto Núñez Feijóo praised the address, and Vox did not comment on it at first.",
+      "why": "How Spain's likely new right-wing government handles migration will shape its stance on the EU migration and asylum pact and its relations with Morocco over Ceuta and Melilla.",
+      "left": {
+        "angle": "Left-leaning coverage reads the speech as an implicit rebuke of the right's 'remigration' agenda, leading with the king's new and explicit defence of migrants' rights. It notes that the PP praised the address while skipping the immigration passage, records the PSOE's complaint that it ignored gender violence, and gives space to left-wing parties who called it vacuous or falsely even-handed. It also flags what the king left out on Ceuta, such as Morocco and the migrants who died.",
+        "outlets": [
+          {
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/politica/rey-reclama-proteger-derechos-basicos-inmigrantes-plena-ofensiva-derechas_1_13758407.html",
+            "note": "Frames the call to protect migrants' rights against a 'full offensive' from the PP and Vox."
+          },
+          {
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/politica/pp-celebra-mensaje-rey-obvia-referente-inmigracion-psoe-lamenta-no-hable-violencia-machista_1_13758841.html",
+            "note": "Party reactions: PP praise that skips immigration, PSOE disappointment, scorn from smaller left parties."
+          }
+        ]
+      },
+      "right": {
+        "angle": "The right-leaning coverage we found presents the speech as legitimising a national debate on immigration management, leads with Ceuta — describing it in its own voice as an 'invasion' — and puts the outgoing Sánchez government's mass regularisation of migrants at the centre. It does not mention the PP–Vox talks or 'remigration'. We did not find a major Spanish right-leaning paper's take in our searches.",
+        "outlets": [
+          {
+            "name": "Breitbart",
+            "lean": "Right",
+            "url": "https://www.breitbart.com/europe/2026/12/25/king-felipe-vi-calls-for-debate-on-immigration-management-during-christmas-address/",
+            "note": "Stresses the call for a debate on immigration management and the Sánchez government's regularisation."
+          }
+        ]
+      },
+      "differ": "The left hears a warning to the incoming right about migrants' rights; the right hears royal endorsement for debating tighter immigration control.",
+      "sources": [
+        {
+          "name": "Qué!",
+          "url": "https://www.que.es/2026/12/25/discurso-navidad-felipe-vi/"
+        },
+        {
+          "name": "Hespress",
+          "url": "https://en.hespress.com/151782-spains-king-reaffirms-commitment-to-ceuta-and-melilla-in-christmas-address.html"
         }
       ]
     }
   ],
   "oneSided": {
-    "left": [],
-    "right": []
+    "left": [
+      {
+        "title": "Fewer arrivals, greater risks: Europe's deadly Mediterranean migration policies in 2026",
+        "outlet": "The New Arab",
+        "lean": "Lean left",
+        "url": "https://www.newarab.com/news/europes-migration-crackdown-made-mediterranean-deadlier-2026"
+      }
+    ],
+    "right": [
+      {
+        "title": "Belgium hit by another wave of cyberattacks",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/belgium-hit-by-another-wave-of-cyberattacks/"
+      },
+      {
+        "title": "Belgium is out of money, warns National Bank governor",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/belgium-is-out-of-money-warns-national-bank-governor/"
+      }
+    ]
   }
 }

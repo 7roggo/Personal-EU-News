@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T05:38:22Z",
+  "mode": "written",
+  "topline": "Russian missiles hit Kyiv within an hour of the Christmas truce ending; Finland says the object it shot down was likely a Russian cruise missile as the EU pledges to bolster its eastern flank; and Spain's king urges a calm, rights-based immigration debate as the PP and Vox negotiate a government.",
+  "stories": [
+    {
+      "topic": "Ukraine · Ceasefire",
+      "title": "Russia strikes Kyiv shortly after the 48-hour Christmas truce expires",
+      "summary": "The holiday truce between Russia and Ukraine ended at 11:01pm Kyiv time on 25 December, and about an hour later Kyiv mayor Vitali Klitschko reported a ballistic missile attack and told residents to take shelter. He said an infrastructure facility was hit, and Ukrainian media reported power and water cuts; casualty figures were not yet available. During the pause the two sides traded accusations: Moscow claimed more than 3,000 Ukrainian violations, while Kyiv reported two people killed in Donetsk and thousands of Russian drone strikes along the front. US European Command said neither side had carried out major long-range strikes while the truce held. The Kremlin rebuffed calls from Kyiv and European leaders to extend it into one continuous ceasefire, leaving only further short pauses planned around New Year and Orthodox Christmas.",
+      "why": "European leaders and the EU had pushed to turn the US-brokered holiday pauses into an unbroken ceasefire to 8 January; the quick resumption of strikes undercuts that effort and puts pressure back on Europe's sanctions and support policy.",
+      "left": {
+        "angle": "Left-leaning coverage leads with the immediate human situation in Kyiv — the mayor's shelter warning and outages to power and water — and presents the truce as fragile from the start, with both sides trading violation claims. It notes that European leaders called the pause a unique opening for peace and that Moscow showed no interest in extending it, placing the episode in a history of short-lived deals.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+            "note": "Opens with Klitschko's warning and the outages, then the mutual violation claims and the failed extension talks."
+          }
+        ]
+      },
+      "right": {
+        "angle": "We found no right-leaning outlet's report on the post-truce strikes at the time of writing. Earlier centre-right coverage, from the truce's opening hours, framed it as a test of whether Putin would defy Trump, leading with Zelensky's accusation of breaches and a heavy pre-truce barrage, and quoting the UK defence secretary that Russia has never honoured a ceasefire.",
+        "outlets": [
+          {
+            "name": "The Telegraph (earlier coverage, 24 Dec)",
+            "lean": "Centre-right",
+            "url": "https://www.yahoo.com/news/world/articles/putin-defies-trump-strikes-hours-094720234.html",
+            "note": "Earlier piece: Zelensky says Putin breached the truce; framed around Trump's request to Moscow."
+          }
+        ]
+      },
+      "differ": "Left-leaning coverage centres the civilian impact and the fragility of diplomacy; the earlier right-leaning take centred Putin's credibility and his relationship with Trump.",
+      "sources": [
+        {
+          "name": "RFE/RL",
+          "url": "https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html"
+        },
+        {
+          "name": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706"
+        }
+      ]
+    },
+    {
+      "topic": "Defence · Finland",
+      "title": "Finland says downed object was likely a Russian cruise missile; EU vows stronger eastern-flank defences",
+      "summary": "Finnish fighter jets shot down an object over sparsely populated central Finland on 23 December, believed to be the first time Finland has fired on a hostile target on its own territory since the Second World War. On 25 December President Alexander Stubb said it was highly likely an explosives-carrying Russian Kh-101 cruise missile, but that there were so far no grounds to think it was a deliberate act against Finland. Late the same day Finland reported a new suspected Russian airspace violation over the Gulf of Finland near Porvoo and summoned Russia's ambassador; the Kremlin said it would not comment before an investigation. Commission President Ursula von der Leyen called such actions unacceptable and pointed to the Eastern Flank Watch and European Air Shield initiatives and a European Security Strategy due early next year, while EU foreign-policy chief Kaja Kallas and NATO's Mark Rutte also condemned Moscow.",
+      "why": "A Russian missile landing inside an EU and NATO member sharpens the debate on air defence along the eastern flank, including Poland's push to intercept Russian missiles before they reach allied territory.",
+      "left": {
+        "angle": "Left-leaning coverage leads with the uncertainty — what the object was and where it came from — and frames the incident as spillover from the war in Ukraine, part of a pattern that has also included stray Ukrainian drones over the Baltics and Finland. Later pieces foreground diplomatic solidarity, such as Britain's pledge of support, and Finnish leaders' warnings about escalation risks.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation",
+            "note": "Stresses the unknowns and regional spillover from the war, quoting Stubb that war is close to Finland's borders."
+          },
+          {
+            "name": "The Independent",
+            "lean": "Centre-left",
+            "url": "https://uk.news.yahoo.com/uk-pledges-solidarity-finland-suspected-172710883.html",
+            "note": "Leads with the UK's pledge of solidarity; the Kh-101 identification comes second."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage leads with the Kh-101 identification and the explosives, and places the incident within a wider pattern of Russian hybrid warfare across Europe — missile landings in Poland, sabotage blamed on Moscow and drone attacks on shipping. It gives less weight to the possibility of accident, though it reports Stubb's view that the strike did not appear deliberate.",
+        "outlets": [
+          {
+            "name": "The Telegraph",
+            "lean": "Centre-right",
+            "url": "https://www.yahoo.com/news/world/articles/russian-cruise-missile-shot-down-111520629.html",
+            "note": "Frames the downing as one front in Russia's broader hybrid war against Europe."
+          }
+        ]
+      },
+      "differ": "The left emphasises uncertainty and war spillover, including stray Ukrainian drones; the right emphasises Russian culpability and a deliberate pattern of hybrid pressure on Europe.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://uk.news.yahoo.com/finlands-president-says-object-shot-105840901.html"
+        },
+        {
+          "name": "RFE/RL",
+          "url": "https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/finland-shoots-down-unidentified-aerial-object-that-entered-airspace-from-russia/"
+        }
+      ]
+    },
+    {
+      "topic": "Migration · Spain",
+      "title": "Spain's king calls for a calm, rights-based immigration debate as PP and Vox negotiate a government",
+      "summary": "In his Christmas Eve address King Felipe VI said immigration concerns many Spaniards and should be debated in depth and calmly, while respecting the law, the dignity and basic rights of migrants, and building integration mechanisms. He warned against normalising a climate of confrontation and division and said young people should not inherit an angry, divided country. Among the year's hardships he cited a 'massive assault' on the border at Ceuta, without naming Morocco. The speech came as the conservative PP negotiates with the far-right Vox, whose demands reportedly include 'national priority' and 'remigration', ahead of investiture consultations on 28–29 December; PP leader Alberto Núñez Feijóo praised the address, and Vox did not comment on it at first.",
+      "why": "How Spain's likely new right-wing government handles migration will shape its stance on the EU migration and asylum pact and its relations with Morocco over Ceuta and Melilla.",
+      "left": {
+        "angle": "Left-leaning coverage reads the speech as an implicit rebuke of the right's 'remigration' agenda, leading with the king's new and explicit defence of migrants' rights. It notes that the PP praised the address while skipping the immigration passage, records the PSOE's complaint that it ignored gender violence, and gives space to left-wing parties who called it vacuous or falsely even-handed. It also flags what the king left out on Ceuta, such as Morocco and the migrants who died.",
+        "outlets": [
+          {
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/politica/rey-reclama-proteger-derechos-basicos-inmigrantes-plena-ofensiva-derechas_1_13758407.html",
+            "note": "Frames the call to protect migrants' rights against a 'full offensive' from the PP and Vox."
+          },
+          {
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/politica/pp-celebra-mensaje-rey-obvia-referente-inmigracion-psoe-lamenta-no-hable-violencia-machista_1_13758841.html",
+            "note": "Party reactions: PP praise that skips immigration, PSOE disappointment, scorn from smaller left parties."
+          }
+        ]
+      },
+      "right": {
+        "angle": "The right-leaning coverage we found presents the speech as legitimising a national debate on immigration management, leads with Ceuta — describing it in its own voice as an 'invasion' — and puts the outgoing Sánchez government's mass regularisation of migrants at the centre. It does not mention the PP–Vox talks or 'remigration'. We did not find a major Spanish right-leaning paper's take in our searches.",
+        "outlets": [
+          {
+            "name": "Breitbart",
+            "lean": "Right",
+            "url": "https://www.breitbart.com/europe/2026/12/25/king-felipe-vi-calls-for-debate-on-immigration-management-during-christmas-address/",
+            "note": "Stresses the call for a debate on immigration management and the Sánchez government's regularisation."
+          }
+        ]
+      },
+      "differ": "The left hears a warning to the incoming right about migrants' rights; the right hears royal endorsement for debating tighter immigration control.",
+      "sources": [
+        {
+          "name": "Qué!",
+          "url": "https://www.que.es/2026/12/25/discurso-navidad-felipe-vi/"
+        },
+        {
+          "name": "Hespress",
+          "url": "https://en.hespress.com/151782-spains-king-reaffirms-commitment-to-ceuta-and-melilla-in-christmas-address.html"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [
+      {
+        "title": "Fewer arrivals, greater risks: Europe's deadly Mediterranean migration policies in 2026",
+        "outlet": "The New Arab",
+        "lean": "Lean left",
+        "url": "https://www.newarab.com/news/europes-migration-crackdown-made-mediterranean-deadlier-2026"
+      }
+    ],
+    "right": [
+      {
+        "title": "Belgium hit by another wave of cyberattacks",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/belgium-hit-by-another-wave-of-cyberattacks/"
+      },
+      {
+        "title": "Belgium is out of money, warns National Bank governor",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/belgium-is-out-of-money-warns-national-bank-governor/"
+      }
+    ]
+  }
+}
