@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T05:41:59Z",
+  "mode": "written",
+  "topline": "Serbia votes for a new president with Vučić's party sitting the race out; Zelensky warns of a big Russian strike before New Year as Kyiv counts the damage after the Christmas truce; and a new US farm law that treats protected European food names as generic angers EU producers.",
+  "stories": [
+    {
+      "topic": "Enlargement · Serbia election",
+      "title": "Serbia elects a president as Vučić's party boycotts and a student-backed professor leads",
+      "summary": "Serbians vote on Sunday 27 December in a snap presidential election, with about 6.4 million people registered. Three candidates are running: chemistry professor Radomir Saičić, backed by the student movement that won a parliamentary majority in October; Socialist leader and outgoing interior minister Ivica Dačić; and businessman Bogoljub Karić, who has been under EU sanctions since 2022. Aleksandar Vučić's Serbian Progressive Party (SNS) is not fielding or endorsing anyone, citing arrests and corruption probes of its members. The campaign was suspended after blasts at the state-owned Prva Iskra explosives plant at Barič on 12 December, which killed at least 20 people; the cause has not been officially established. A candidate needs more than half of all votes cast to win outright, otherwise a run-off follows within 15 days.",
+      "why": "Serbia is an EU candidate that has refused to join sanctions on Russia; a student-backed president alongside a new majority could reset its accession path and its ties with Moscow. The EPP suspended the SNS earlier this month over democratic backsliding.",
+      "left": {
+        "angle": "Left-leaning coverage centres on the student movement's rise from the protests that followed the 2024 Novi Sad canopy collapse, presenting the vote as the end of a long era of one-party dominance. It also stresses the shadow cast by the Barič blasts and the uncertainty over who was behind them.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts",
+            "note": "Leads with the student-backed frontrunner and the factory blasts that disrupted the campaign; notes there were no polls."
+          },
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election",
+            "note": "Explainer that frames the vote as the next step after the governing party lost its dominance in October."
+          },
+          {
+            "name": "taz (earlier coverage, November)",
+            "lean": "Left",
+            "url": "https://taz.de/Nach-Wahlen-in-Serbien/!6234746/",
+            "note": "Earlier piece on the chemistry professor's candidacy after the October parliamentary vote."
+          }
+        ]
+      },
+      "right": {
+        "angle": "No same-day right-leaning coverage of the vote turned up. The most relevant recent right-leaning piece is Brussels Signal's report on the EPP suspending Vučić's party, which frames the SNS as a party under EU-level review over the rule of law and its ties with Russia and China.",
+        "outlets": [
+          {
+            "name": "Brussels Signal (earlier coverage, 8 Dec)",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/epp-suspends-vucics-party-over-democratic-backsliding-in-serbia/",
+            "note": "Covers the EPP's unanimous suspension of the SNS and its demands, including respecting the 27 December result."
+          }
+        ]
+      },
+      "differ": "Left-leaning outlets tell the story through the student movement and the blasts; the right-leaning coverage available looks at it from Brussels, through EU party discipline and Belgrade's Russia ties.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/26/serbia-holds-presidential-elections-after-factory-blast-and-political-shift"
+        },
+        {
+          "name": "RTÉ",
+          "url": "https://www.rte.ie/news/2026/1227/1604089-serba-presidential-vote/"
+        },
+        {
+          "name": "US News (AP)",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-26/serbia-to-choose-a-president-in-vote-overshadowed-by-deadly-munitions-plant-explosion"
+        }
+      ]
+    },
+    {
+      "topic": "Ukraine · Ceasefire",
+      "title": "Zelensky warns of a major Russian strike before New Year as Kyiv loses heating after the truce",
+      "summary": "Russian strikes that began less than an hour after the 48-hour Christmas truce ended on 25 December left more than 3,000 apartment blocks in Kyiv without heating, according to President Zelensky, who said 11 ballistic missiles and dozens of drones were fired, hitting power plants and a water pumping station. At least three people were killed across Ukraine and Kyiv's mayor reported 14 wounded. On 26 December Zelensky said intelligence pointed to a possible large attack in the days before New Year. Ukraine and Russia accused each other of thousands of truce violations. Ukraine, the UK, France, Germany, Italy, Poland and the EU had asked for the ceasefire to continue, but the Kremlin said Putin had received no concrete proposals; further 48-hour truces are planned for New Year's Eve and Orthodox Christmas.",
+      "why": "European leaders had invested in the Christmas truce as a route to a longer ceasefire; its quick collapse tests that strategy and Ukraine's winter energy resilience.",
+      "left": {
+        "angle": "Left-leaning coverage focuses on the strikes themselves and on civilian harm in Kyiv, and gives space to both sides' competing claims about truce violations, presenting the ceasefire as fragile and largely symbolic.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+            "note": "Reports the missile attack on Kyiv as the truce ended, sourced to the city's mayor."
+          },
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations",
+            "note": "Sets Moscow's claim that the truce was holding against both sides' reports of thousands of violations."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage builds the story around Zelensky's warning of a coming 'massive attack', relying mainly on his statements and stressing Russian bad faith around agreed ceasefires.",
+        "outlets": [
+          {
+            "name": "Fox News",
+            "lean": "Lean right",
+            "url": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
+            "note": "Headline leads on the warning of a strike before New Year; draws largely on Zelensky's address."
+          }
+        ]
+      },
+      "differ": "Al Jazeera frames the truce as contested by both sides' claims; Fox foregrounds the threat of fresh escalation as Zelensky describes it.",
+      "sources": [
+        {
+          "name": "AFP via Yahoo News",
+          "url": "https://www.yahoo.com/news/world/articles/ukraine-russia-report-violations-christmas-104642149.html"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+        }
+      ]
+    },
+    {
+      "topic": "Trade · Food names",
+      "title": "New US farm law lets American producers use protected European food names abroad",
+      "summary": "President Trump signed the US farm bill on 23 December, a roughly $1.4 trillion ten-year package. Its section 3202 creates a 'priority term' category that lets the US Department of Agriculture treat names such as parmesan, gorgonzola, feta, prosciutto, camembert and brie as common product names, helping US producers sell under them in third-country markets. The EU protects around 1,900 such names as geographical indications. French dairy groups said about 30% of AOP Brie de Meaux goes to the US, and Italy's agriculture minister Francesco Lollobrigida, who had pressed Commissioner Christophe Hansen in November, said the measures would harm Europe's food sector. The US Dairy Export Council welcomed the law as a counter to what it calls EU misuse of geographical indications; no formal Commission response has been reported.",
+      "why": "Geographical indications are a core EU trade interest, protected in deals like the one with Mexico; a US push in third markets opens a new transatlantic trade front.",
+      "left": {
+        "angle": "No left-leaning take on the signed law turned up in today's research; coverage so far has come mainly from wires, agricultural trade media and right-leaning outlets.",
+        "outlets": []
+      },
+      "right": {
+        "angle": "Right-leaning outlets treat it as an attack on national food heritage and producers. The Italian press frames it as a trade war that follows tariffs, while British coverage stresses French and Italian farmers' fears of being undercut by unregulated copies.",
+        "outlets": [
+          {
+            "name": "The Telegraph (via Yahoo)",
+            "lean": "Centre-right",
+            "url": "https://www.yahoo.com/news/politics/articles/american-parmesan-prosciutto-no-thing-145746460.html",
+            "note": "Foregrounds French cheesemakers and Rungis market, with a shorter account of the US dairy lobby's case."
+          },
+          {
+            "name": "Il Giornale",
+            "lean": "Right",
+            "url": "https://www.ilgiornale.it/news/esteri/dopo-i-dazi-washington-muove-guerra-alle-dop-cosi-lamerica-vuole-appropriarsi-dei-nomi-dei-formaggi-italiani/",
+            "note": "Casts the law as Washington 'appropriating' Italian cheese names after the tariff fight."
+          },
+          {
+            "name": "Brussels Signal (earlier coverage, November)",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/11/twelve-eu-states-push-back-as-us-texts-class-feta-asiago-and-jerez-as-common-names/",
+            "note": "Details the Italian-led push by 12 EU states for a common strategy before the bill passed."
+          }
+        ]
+      },
+      "differ": "Right-leaning coverage frames the law as a threat to national producers and calls for a firm EU line; a distinct left-leaning take was not found.",
+      "sources": [
+        {
+          "name": "RFI via Yahoo News",
+          "url": "https://uk.news.yahoo.com/european-food-producers-slam-us-084720633.html"
+        },
+        {
+          "name": "AGI",
+          "url": "https://www.agi.it/estero/news/2026-12-23/trump-farm-bill-dop-igp-italian-40602286/"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [
+      {
+        "title": "Europe's far right says it is saving Christmas; but from whom?",
+        "outlet": "Al Jazeera",
+        "lean": "Lean left",
+        "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom"
+      }
+    ],
+    "right": []
+  }
+}
