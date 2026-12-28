@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T05:38:20Z",
+  "mode": "written",
+  "topline": "Student-backed professor Radomir Saičić wins Serbia's presidency on a low turnout after Vučić's party sat the vote out; and Spain's King opens consultations with Feijóo holding the votes for investiture but no coalition deal yet with Vox.",
+  "stories": [
+    {
+      "topic": "Enlargement · Serbia election",
+      "title": "Saičić wins Serbia's presidency by a landslide as turnout halves",
+      "summary": "Radomir Saičić, a 65-year-old chemistry professor backed by the Student List, won Sunday's presidential election in the first round. With about 98.5% of polling stations counted, the electoral commission put him on 84.75%, ahead of Socialist leader Ivica Dačić (8.5%) and businessman Bogoljub Karić (4.19%). Turnout was about a third of voters, per the watchdog CRTA, against nearly 70% at October's parliamentary vote, after Aleksandar Vučić's SNS fielded no candidate and urged a boycott. Saičić pledged to serve those who did not vote for him too, while a new government under prime minister-designate Dejan Šoškić is expected in January or February. The campaign was overshadowed by the 12 December blasts at the Barič munitions plant, which killed at least 20 people and which US intelligence reportedly links to Russia; Moscow denies it.",
+      "why": "Saičić says he will count his term a failure without real progress towards EU membership, which has stalled over rule of law, Kosovo and Serbia's refusal to sanction Russia. He also opposes those sanctions, so Brussels gets a reform-minded partner who still diverges on Moscow.",
+      "left": {
+        "angle": "Left-leaning coverage welcomed the defeat of Vučić's system but stressed how hollow the turnout made the win look. It dwelt on Vučić as the absent figure shaping the vote through his boycott, and on a short, subdued campaign after the Barič disaster. The EU and Russia barely featured.",
+        "outlets": [
+          {
+            "name": "Il Fatto Quotidiano",
+            "lean": "Lean left",
+            "url": "https://www.ilfattoquotidiano.it/2026/12/27/elezioni-serbia-saicic-presidente-notizie/8613858/",
+            "note": "Headlines the collapse in turnout alongside the win and calls the result bittersweet."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage framed the result as the close of a 14-year era and the consolidation of October's change, and leaned on Saičić's promise to revive the stalled EU bid. Earlier Brussels Signal pieces had focused on how hard it would be for Brussels to see off Vučić; no fresh take from that outlet on the result was found.",
+        "outlets": [
+          {
+            "name": "Vozpópuli",
+            "lean": "Centre-right",
+            "url": "https://www.vozpopuli.com/internacional/serbia-consolida-el-cambio-de-ciclo-con-la-victoria-de-la-lista-estudiantil-en-las-elecciones-presidenciales.html",
+            "note": "Frames the vote as the end of the Vučić cycle and highlights the EU-accession agenda."
+          },
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/06/not-easy-for-brussels-to-get-rid-of-vucic-he-is-a-cunning-serbian-politician/",
+            "note": "Earlier coverage (June 2026): argues Vučić is a shrewd survivor Brussels cannot easily sideline."
+          }
+        ]
+      },
+      "differ": "The left-leaning piece dwells on the boycott and the low turnout as a cloud over the win; the right-leaning piece stresses a clean break with Vučić and a fresh EU push.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+        },
+        {
+          "name": "SBS News (Reuters)",
+          "url": "https://www.sbs.com.au/news/article/student-backed-candidate-wins-serbian-presidential-election-in-the-shadow-of-deadly-attack/ku30lfqtz"
+        },
+        {
+          "name": "AP via ABC News",
+          "url": "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629"
+        },
+        {
+          "name": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/27/el-candidato-de-los-estudiantes-gano-las-elecciones-presidenciales-de-serbia-con-el-866-de-los-votos/"
+        }
+      ]
+    },
+    {
+      "topic": "Member states · Spain government",
+      "title": "Spain's King opens talks on a new government as PP and Vox still lack a deal",
+      "summary": "King Felipe VI holds consultations with party leaders on 28 and 29 December after the 29 November election gave the right a majority in Congress. PP, Vox and UPN together hold 186 of 350 seats, a bloc that already elected PP's Cayetana Álvarez de Toledo as Speaker on 23 December. Vox, with 52 seats, has promised to back Alberto Núñez Feijóo's investiture but has not decided whether to join his cabinet; party sources put the odds at about 50%, and Santiago Abascal says he would sit in any government Vox enters. The PP wants the investiture debate on 11–12 January, while Vox says no date can be fixed yet and points to the week of 18 January.",
+      "why": "Feijóo wants to be sworn in before the 21–22 January European Council, and Spain's transition has already helped push the 2028–2034 EU budget talks into 2027. Vox has also warned it will not govern if the European People's Party shapes PP policy, which ties Madrid's coalition to its stance in Brussels.",
+      "left": {
+        "angle": "Left-leaning coverage casts the talks as secretive and stresses the divisions inside both Vox and the PP. It labels Vox far-right, puts its 'remigration' agenda and foreign policy up front as sticking points, and highlights the right bloc's moves to take control of Congress.",
+        "outlets": [
+          {
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/politica/feijoo-llega-ronda-consultas-acuerdo-vox-ofrecer-rey_1_13758203.html",
+            "note": "Feijóo goes to the King with votes but no agreed government; stresses Vox's internal split."
+          },
+          {
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/politica/vox-amenaza-pp-si-partido-popular-europeo-decide-politicas-pp-no-estaremos-gobierno_1_13736193.html",
+            "note": "Earlier (14 Dec): leads on Vox's threat to stay out if the EPP dictates PP policy."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage treats the majority as settled and focuses on the PP's timetable, saying Feijóo starts with the advantage and casting Vox as the party holding out on details. It presents control of both chambers as the first proof that the new right-wing majority works.",
+        "outlets": [
+          {
+            "name": "Vozpópuli",
+            "lean": "Centre-right",
+            "url": "https://www.vozpopuli.com/espana/politica/las-navidades-de-feijoo-consultas-con-el-rey-negociaciones-con-vox-e-investidura-en-enero.html",
+            "note": "Maps Feijóo's route to power before the January EU summit; sees him in a strong position."
+          },
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/pp-and-vox-take-control-of-spains-congress-with-election-of-new-speaker/",
+            "note": "Earlier (23 Dec): presents the Speaker vote as the right's first joint win."
+          }
+        ]
+      },
+      "differ": "The left-leaning outlet stresses division and Vox's hard-line demands; the right-leaning outlets stress a working majority and a government that is a matter of timing.",
+      "sources": [
+        {
+          "name": "El Diario de Madrid",
+          "url": "https://www.eldiariodemadrid.es/politica/vox-frena-prisas-pp-acuerdo-gobierno-investidura-feijoo/20261227100946150288.html"
+        },
+        {
+          "name": "Moncloa.com",
+          "url": "https://www.moncloa.com/2026/12/27/constitucion-cortes-claves-negociacion-pp-vox-3494684"
+        },
+        {
+          "name": "EU Reporter",
+          "url": "https://www.eureporter.co/world/spain/2026/12/10/spains-transition-of-power-pushes-eu-long-term-budget-talks-into-2027/"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [
+      {
+        "title": "Un ministrable de Vox ataca la “invasión” de la energía solar mientras su familia ingresa millones con plantas fotovoltaicas",
+        "outlet": "elDiario.es",
+        "lean": "Left",
+        "url": "https://www.eldiario.es/economia/ministrable-vox-ataca-invasion-energia-solar-familia-ingresa-millones-plantas-fotovoltaicas_1_13753701.html"
+      }
+    ],
+    "right": [
+      {
+        "title": "Brussels freezes part of Spain’s final recovery payment",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/brussels-freezes-part-of-spains-final-recovery-payment-over-unmet-reform-pledges/"
+      },
+      {
+        "title": "Belgium is out of money, warns National Bank governor",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/belgium-is-out-of-money-warns-national-bank-governor/"
+      }
+    ]
+  }
+}

@@ -1,154 +1,114 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T05:41:59Z",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T05:38:20Z",
   "mode": "written",
-  "topline": "Serbia votes for a new president with Vučić's party sitting the race out; Zelensky warns of a big Russian strike before New Year as Kyiv counts the damage after the Christmas truce; and a new US farm law that treats protected European food names as generic angers EU producers.",
+  "topline": "Student-backed professor Radomir Saičić wins Serbia's presidency on a low turnout after Vučić's party sat the vote out; and Spain's King opens consultations with Feijóo holding the votes for investiture but no coalition deal yet with Vox.",
   "stories": [
     {
       "topic": "Enlargement · Serbia election",
-      "title": "Serbia elects a president as Vučić's party boycotts and a student-backed professor leads",
-      "summary": "Serbians vote on Sunday 27 December in a snap presidential election, with about 6.4 million people registered. Three candidates are running: chemistry professor Radomir Saičić, backed by the student movement that won a parliamentary majority in October; Socialist leader and outgoing interior minister Ivica Dačić; and businessman Bogoljub Karić, who has been under EU sanctions since 2022. Aleksandar Vučić's Serbian Progressive Party (SNS) is not fielding or endorsing anyone, citing arrests and corruption probes of its members. The campaign was suspended after blasts at the state-owned Prva Iskra explosives plant at Barič on 12 December, which killed at least 20 people; the cause has not been officially established. A candidate needs more than half of all votes cast to win outright, otherwise a run-off follows within 15 days.",
-      "why": "Serbia is an EU candidate that has refused to join sanctions on Russia; a student-backed president alongside a new majority could reset its accession path and its ties with Moscow. The EPP suspended the SNS earlier this month over democratic backsliding.",
+      "title": "Saičić wins Serbia's presidency by a landslide as turnout halves",
+      "summary": "Radomir Saičić, a 65-year-old chemistry professor backed by the Student List, won Sunday's presidential election in the first round. With about 98.5% of polling stations counted, the electoral commission put him on 84.75%, ahead of Socialist leader Ivica Dačić (8.5%) and businessman Bogoljub Karić (4.19%). Turnout was about a third of voters, per the watchdog CRTA, against nearly 70% at October's parliamentary vote, after Aleksandar Vučić's SNS fielded no candidate and urged a boycott. Saičić pledged to serve those who did not vote for him too, while a new government under prime minister-designate Dejan Šoškić is expected in January or February. The campaign was overshadowed by the 12 December blasts at the Barič munitions plant, which killed at least 20 people and which US intelligence reportedly links to Russia; Moscow denies it.",
+      "why": "Saičić says he will count his term a failure without real progress towards EU membership, which has stalled over rule of law, Kosovo and Serbia's refusal to sanction Russia. He also opposes those sanctions, so Brussels gets a reform-minded partner who still diverges on Moscow.",
       "left": {
-        "angle": "Left-leaning coverage centres on the student movement's rise from the protests that followed the 2024 Novi Sad canopy collapse, presenting the vote as the end of a long era of one-party dominance. It also stresses the shadow cast by the Barič blasts and the uncertainty over who was behind them.",
+        "angle": "Left-leaning coverage welcomed the defeat of Vučić's system but stressed how hollow the turnout made the win look. It dwelt on Vučić as the absent figure shaping the vote through his boycott, and on a short, subdued campaign after the Barič disaster. The EU and Russia barely featured.",
         "outlets": [
           {
-            "name": "Al Jazeera",
+            "name": "Il Fatto Quotidiano",
             "lean": "Lean left",
-            "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts",
-            "note": "Leads with the student-backed frontrunner and the factory blasts that disrupted the campaign; notes there were no polls."
-          },
-          {
-            "name": "Al Jazeera",
-            "lean": "Lean left",
-            "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election",
-            "note": "Explainer that frames the vote as the next step after the governing party lost its dominance in October."
-          },
-          {
-            "name": "taz (earlier coverage, November)",
-            "lean": "Left",
-            "url": "https://taz.de/Nach-Wahlen-in-Serbien/!6234746/",
-            "note": "Earlier piece on the chemistry professor's candidacy after the October parliamentary vote."
+            "url": "https://www.ilfattoquotidiano.it/2026/12/27/elezioni-serbia-saicic-presidente-notizie/8613858/",
+            "note": "Headlines the collapse in turnout alongside the win and calls the result bittersweet."
           }
         ]
       },
       "right": {
-        "angle": "No same-day right-leaning coverage of the vote turned up. The most relevant recent right-leaning piece is Brussels Signal's report on the EPP suspending Vučić's party, which frames the SNS as a party under EU-level review over the rule of law and its ties with Russia and China.",
+        "angle": "Right-leaning coverage framed the result as the close of a 14-year era and the consolidation of October's change, and leaned on Saičić's promise to revive the stalled EU bid. Earlier Brussels Signal pieces had focused on how hard it would be for Brussels to see off Vučić; no fresh take from that outlet on the result was found.",
         "outlets": [
           {
-            "name": "Brussels Signal (earlier coverage, 8 Dec)",
-            "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/12/epp-suspends-vucics-party-over-democratic-backsliding-in-serbia/",
-            "note": "Covers the EPP's unanimous suspension of the SNS and its demands, including respecting the 27 December result."
-          }
-        ]
-      },
-      "differ": "Left-leaning outlets tell the story through the student movement and the blasts; the right-leaning coverage available looks at it from Brussels, through EU party discipline and Belgrade's Russia ties.",
-      "sources": [
-        {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/26/serbia-holds-presidential-elections-after-factory-blast-and-political-shift"
-        },
-        {
-          "name": "RTÉ",
-          "url": "https://www.rte.ie/news/2026/1227/1604089-serba-presidential-vote/"
-        },
-        {
-          "name": "US News (AP)",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-26/serbia-to-choose-a-president-in-vote-overshadowed-by-deadly-munitions-plant-explosion"
-        }
-      ]
-    },
-    {
-      "topic": "Ukraine · Ceasefire",
-      "title": "Zelensky warns of a major Russian strike before New Year as Kyiv loses heating after the truce",
-      "summary": "Russian strikes that began less than an hour after the 48-hour Christmas truce ended on 25 December left more than 3,000 apartment blocks in Kyiv without heating, according to President Zelensky, who said 11 ballistic missiles and dozens of drones were fired, hitting power plants and a water pumping station. At least three people were killed across Ukraine and Kyiv's mayor reported 14 wounded. On 26 December Zelensky said intelligence pointed to a possible large attack in the days before New Year. Ukraine and Russia accused each other of thousands of truce violations. Ukraine, the UK, France, Germany, Italy, Poland and the EU had asked for the ceasefire to continue, but the Kremlin said Putin had received no concrete proposals; further 48-hour truces are planned for New Year's Eve and Orthodox Christmas.",
-      "why": "European leaders had invested in the Christmas truce as a route to a longer ceasefire; its quick collapse tests that strategy and Ukraine's winter energy resilience.",
-      "left": {
-        "angle": "Left-leaning coverage focuses on the strikes themselves and on civilian harm in Kyiv, and gives space to both sides' competing claims about truce violations, presenting the ceasefire as fragile and largely symbolic.",
-        "outlets": [
-          {
-            "name": "Al Jazeera",
-            "lean": "Lean left",
-            "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
-            "note": "Reports the missile attack on Kyiv as the truce ended, sourced to the city's mayor."
-          },
-          {
-            "name": "Al Jazeera",
-            "lean": "Lean left",
-            "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations",
-            "note": "Sets Moscow's claim that the truce was holding against both sides' reports of thousands of violations."
-          }
-        ]
-      },
-      "right": {
-        "angle": "Right-leaning coverage builds the story around Zelensky's warning of a coming 'massive attack', relying mainly on his statements and stressing Russian bad faith around agreed ceasefires.",
-        "outlets": [
-          {
-            "name": "Fox News",
-            "lean": "Lean right",
-            "url": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
-            "note": "Headline leads on the warning of a strike before New Year; draws largely on Zelensky's address."
-          }
-        ]
-      },
-      "differ": "Al Jazeera frames the truce as contested by both sides' claims; Fox foregrounds the threat of fresh escalation as Zelensky describes it.",
-      "sources": [
-        {
-          "name": "AFP via Yahoo News",
-          "url": "https://www.yahoo.com/news/world/articles/ukraine-russia-report-violations-christmas-104642149.html"
-        },
-        {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends"
-        },
-        {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
-        }
-      ]
-    },
-    {
-      "topic": "Trade · Food names",
-      "title": "New US farm law lets American producers use protected European food names abroad",
-      "summary": "President Trump signed the US farm bill on 23 December, a roughly $1.4 trillion ten-year package. Its section 3202 creates a 'priority term' category that lets the US Department of Agriculture treat names such as parmesan, gorgonzola, feta, prosciutto, camembert and brie as common product names, helping US producers sell under them in third-country markets. The EU protects around 1,900 such names as geographical indications. French dairy groups said about 30% of AOP Brie de Meaux goes to the US, and Italy's agriculture minister Francesco Lollobrigida, who had pressed Commissioner Christophe Hansen in November, said the measures would harm Europe's food sector. The US Dairy Export Council welcomed the law as a counter to what it calls EU misuse of geographical indications; no formal Commission response has been reported.",
-      "why": "Geographical indications are a core EU trade interest, protected in deals like the one with Mexico; a US push in third markets opens a new transatlantic trade front.",
-      "left": {
-        "angle": "No left-leaning take on the signed law turned up in today's research; coverage so far has come mainly from wires, agricultural trade media and right-leaning outlets.",
-        "outlets": []
-      },
-      "right": {
-        "angle": "Right-leaning outlets treat it as an attack on national food heritage and producers. The Italian press frames it as a trade war that follows tariffs, while British coverage stresses French and Italian farmers' fears of being undercut by unregulated copies.",
-        "outlets": [
-          {
-            "name": "The Telegraph (via Yahoo)",
+            "name": "Vozpópuli",
             "lean": "Centre-right",
-            "url": "https://www.yahoo.com/news/politics/articles/american-parmesan-prosciutto-no-thing-145746460.html",
-            "note": "Foregrounds French cheesemakers and Rungis market, with a shorter account of the US dairy lobby's case."
+            "url": "https://www.vozpopuli.com/internacional/serbia-consolida-el-cambio-de-ciclo-con-la-victoria-de-la-lista-estudiantil-en-las-elecciones-presidenciales.html",
+            "note": "Frames the vote as the end of the Vučić cycle and highlights the EU-accession agenda."
           },
           {
-            "name": "Il Giornale",
+            "name": "Brussels Signal",
             "lean": "Right",
-            "url": "https://www.ilgiornale.it/news/esteri/dopo-i-dazi-washington-muove-guerra-alle-dop-cosi-lamerica-vuole-appropriarsi-dei-nomi-dei-formaggi-italiani/",
-            "note": "Casts the law as Washington 'appropriating' Italian cheese names after the tariff fight."
-          },
-          {
-            "name": "Brussels Signal (earlier coverage, November)",
-            "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/11/twelve-eu-states-push-back-as-us-texts-class-feta-asiago-and-jerez-as-common-names/",
-            "note": "Details the Italian-led push by 12 EU states for a common strategy before the bill passed."
+            "url": "https://brusselssignal.eu/2026/06/not-easy-for-brussels-to-get-rid-of-vucic-he-is-a-cunning-serbian-politician/",
+            "note": "Earlier coverage (June 2026): argues Vučić is a shrewd survivor Brussels cannot easily sideline."
           }
         ]
       },
-      "differ": "Right-leaning coverage frames the law as a threat to national producers and calls for a firm EU line; a distinct left-leaning take was not found.",
+      "differ": "The left-leaning piece dwells on the boycott and the low turnout as a cloud over the win; the right-leaning piece stresses a clean break with Vučić and a fresh EU push.",
       "sources": [
         {
-          "name": "RFI via Yahoo News",
-          "url": "https://uk.news.yahoo.com/european-food-producers-slam-us-084720633.html"
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
         },
         {
-          "name": "AGI",
-          "url": "https://www.agi.it/estero/news/2026-12-23/trump-farm-bill-dop-igp-italian-40602286/"
+          "name": "SBS News (Reuters)",
+          "url": "https://www.sbs.com.au/news/article/student-backed-candidate-wins-serbian-presidential-election-in-the-shadow-of-deadly-attack/ku30lfqtz"
+        },
+        {
+          "name": "AP via ABC News",
+          "url": "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629"
+        },
+        {
+          "name": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/27/el-candidato-de-los-estudiantes-gano-las-elecciones-presidenciales-de-serbia-con-el-866-de-los-votos/"
+        }
+      ]
+    },
+    {
+      "topic": "Member states · Spain government",
+      "title": "Spain's King opens talks on a new government as PP and Vox still lack a deal",
+      "summary": "King Felipe VI holds consultations with party leaders on 28 and 29 December after the 29 November election gave the right a majority in Congress. PP, Vox and UPN together hold 186 of 350 seats, a bloc that already elected PP's Cayetana Álvarez de Toledo as Speaker on 23 December. Vox, with 52 seats, has promised to back Alberto Núñez Feijóo's investiture but has not decided whether to join his cabinet; party sources put the odds at about 50%, and Santiago Abascal says he would sit in any government Vox enters. The PP wants the investiture debate on 11–12 January, while Vox says no date can be fixed yet and points to the week of 18 January.",
+      "why": "Feijóo wants to be sworn in before the 21–22 January European Council, and Spain's transition has already helped push the 2028–2034 EU budget talks into 2027. Vox has also warned it will not govern if the European People's Party shapes PP policy, which ties Madrid's coalition to its stance in Brussels.",
+      "left": {
+        "angle": "Left-leaning coverage casts the talks as secretive and stresses the divisions inside both Vox and the PP. It labels Vox far-right, puts its 'remigration' agenda and foreign policy up front as sticking points, and highlights the right bloc's moves to take control of Congress.",
+        "outlets": [
+          {
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/politica/feijoo-llega-ronda-consultas-acuerdo-vox-ofrecer-rey_1_13758203.html",
+            "note": "Feijóo goes to the King with votes but no agreed government; stresses Vox's internal split."
+          },
+          {
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/politica/vox-amenaza-pp-si-partido-popular-europeo-decide-politicas-pp-no-estaremos-gobierno_1_13736193.html",
+            "note": "Earlier (14 Dec): leads on Vox's threat to stay out if the EPP dictates PP policy."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage treats the majority as settled and focuses on the PP's timetable, saying Feijóo starts with the advantage and casting Vox as the party holding out on details. It presents control of both chambers as the first proof that the new right-wing majority works.",
+        "outlets": [
+          {
+            "name": "Vozpópuli",
+            "lean": "Centre-right",
+            "url": "https://www.vozpopuli.com/espana/politica/las-navidades-de-feijoo-consultas-con-el-rey-negociaciones-con-vox-e-investidura-en-enero.html",
+            "note": "Maps Feijóo's route to power before the January EU summit; sees him in a strong position."
+          },
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/pp-and-vox-take-control-of-spains-congress-with-election-of-new-speaker/",
+            "note": "Earlier (23 Dec): presents the Speaker vote as the right's first joint win."
+          }
+        ]
+      },
+      "differ": "The left-leaning outlet stresses division and Vox's hard-line demands; the right-leaning outlets stress a working majority and a government that is a matter of timing.",
+      "sources": [
+        {
+          "name": "El Diario de Madrid",
+          "url": "https://www.eldiariodemadrid.es/politica/vox-frena-prisas-pp-acuerdo-gobierno-investidura-feijoo/20261227100946150288.html"
+        },
+        {
+          "name": "Moncloa.com",
+          "url": "https://www.moncloa.com/2026/12/27/constitucion-cortes-claves-negociacion-pp-vox-3494684"
+        },
+        {
+          "name": "EU Reporter",
+          "url": "https://www.eureporter.co/world/spain/2026/12/10/spains-transition-of-power-pushes-eu-long-term-budget-talks-into-2027/"
         }
       ]
     }
@@ -156,12 +116,25 @@
   "oneSided": {
     "left": [
       {
-        "title": "Europe's far right says it is saving Christmas; but from whom?",
-        "outlet": "Al Jazeera",
-        "lean": "Lean left",
-        "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom"
+        "title": "Un ministrable de Vox ataca la “invasión” de la energía solar mientras su familia ingresa millones con plantas fotovoltaicas",
+        "outlet": "elDiario.es",
+        "lean": "Left",
+        "url": "https://www.eldiario.es/economia/ministrable-vox-ataca-invasion-energia-solar-familia-ingresa-millones-plantas-fotovoltaicas_1_13753701.html"
       }
     ],
-    "right": []
+    "right": [
+      {
+        "title": "Brussels freezes part of Spain’s final recovery payment",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/brussels-freezes-part-of-spains-final-recovery-payment-over-unmet-reform-pledges/"
+      },
+      {
+        "title": "Belgium is out of money, warns National Bank governor",
+        "outlet": "Brussels Signal",
+        "lean": "Right",
+        "url": "https://brusselssignal.eu/2026/12/belgium-is-out-of-money-warns-national-bank-governor/"
+      }
+    ]
   }
 }
