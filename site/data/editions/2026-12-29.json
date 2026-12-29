@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T05:44:46Z",
+  "mode": "written",
+  "topline": "Europe scrambles for a common line after US strikes on Havana; Slovakia's Fico takes his case against EU sanctions and the Russian gas ban to Putin in Moscow; and Putin tells Finland's Stubb the missile downed over Finland was Russian and strayed by 'technical malfunction'.",
+  "stories": [
+    {
+      "topic": "Foreign policy · US strikes on Cuba",
+      "title": "EU leaders urge restraint after US strikes on Havana, but the bloc struggles to agree a joint line",
+      "summary": "US aircraft struck a military facility and a naval shipyard in Havana's port in the early hours of 28 December; Trump said the target was a Cuban drone and missile programme and told Fox News 32 bombs were dropped. Cuba's president said one person was wounded, denied having offensive weapons, and Havana broke off diplomatic ties with Washington. Commission President von der Leyen called for maximum restraint and respect for international law while also pointing to Cuba's human-rights record; Council President Costa said \"international law applies to everyone, everywhere.\" Macron called the strike a breach of international law, Germany said it had seen insufficient evidence to justify it, and Italy's Tajani urged Washington to stop there, but member states had not agreed wording for a joint EU statement more than eight hours after the attack.",
+      "why": "It is another test of whether the EU can speak with one voice when its main ally acts outside international law, and it lands in Spain's politics just as the PP needs Vox, which backed the strike, to form a government.",
+      "left": {
+        "angle": "Left-leaning coverage leads with doubts about Washington's justification, stressing the absence of public evidence for a Cuban threat, Cuba's denials and the strike's place in a long line of US interventions on the island. Spanish left commentary, written as the strike loomed, argued the US had no legal right to attack at all.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+            "note": "Foregrounds Cuba's denial and analysts who say there is no evidence of a threat; calls it the most direct US attack since the Bay of Pigs."
+          },
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know",
+            "note": "Explainer that notes the US claims came without evidence and gathers condemnations, including Macron's."
+          },
+          {
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/opinion/zona-critica/derecho-estados-unidos-atacar-cuba_129_13760829.html",
+            "note": "Earlier coverage (27 Dec, before the strike): Isaac Rosa column arguing the US has no right to attack Cuba and has acted with impunity for decades."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage leads with the operation itself and the administration's case: the drone and missile threat, the F-35s and the warning of overwhelming force if Cuba retaliates. Criticism appears mainly as a domestic US debate over evidence and war powers; European reactions get little space, though Spain's Vox openly welcomed the strike as a blow to a communist dictatorship.",
+        "outlets": [
+          {
+            "name": "Fox News",
+            "lean": "Right",
+            "url": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba",
+            "note": "Live blog built around Trump's and Hegseth's account and the operational details; airs congressional sceptics but barely mentions Europe."
+          },
+          {
+            "name": "The Daily Caller",
+            "lean": "Right",
+            "url": "https://dailycaller.com/2026/12/28/trump-precision-strike-cuban-offensive-drone-missile-program/",
+            "note": "Relays Trump's claim of complete success, while placing Cuba in a growing list of US foreign entanglements and noting allied unease."
+          }
+        ]
+      },
+      "differ": "Left-leaning outlets ask whether there was any threat at all and treat the strike as unlawful; right-leaning outlets start from the administration's threat case and treat the legal fight as a Washington argument rather than a European one.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/28/eu-urges-trump-to-show-restraint-after-us-strikes-on-cuba"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/28/international-condemnation-of-trumps-attack-on-cuba-grows-as-eu-stays-silent"
+        },
+        {
+          "name": "Anadolu (via US Muslims)",
+          "url": "https://www.usmuslims.com/us-strikes-on-cuba-expose-political-divisions-in-spain-amid-government-formation-389763h.htm"
+        }
+      ]
+    },
+    {
+      "topic": "Energy · Slovakia and Russia",
+      "title": "Fico meets Putin in Moscow and attacks EU sanctions and the Russian gas phase-out",
+      "summary": "Slovak Prime Minister Robert Fico held unannounced talks with Vladimir Putin in the Kremlin on 28 December, his latest in a series of trips to Russia since late 2024. Fico told Putin the EU and Russia need each other, said he opposed a new 'Iron Curtain' and called the EU's sanctions and gas decisions wrong, while saying Slovakia must respect EU decisions it disagrees with. Slovakia is challenging at the EU Court of Justice the bloc's plan to end Russian gas imports in 2027; the research group CREA says Slovak imports of Russian gas rose about 40% in the first ten months of 2026. Putin said he hoped the visit would help restore ties with European countries, while opposition leader Michal Šimečka said Fico had no government or parliamentary mandate for the trip.",
+      "why": "A sitting EU head of government openly lobbying Moscow against EU energy policy complicates the bloc's sanctions unity and its legal push to phase out Russian gas.",
+      "left": {
+        "angle": "No distinct left-leaning analysis surfaced within the window; the centre-left British outlet found ran wire copy that frames the visit as a rare and controversial EU trip to Moscow. Coverage on that side stresses Fico's isolation in the EU and the domestic opposition's anger rather than his energy arguments.",
+        "outlets": [
+          {
+            "name": "The Independent",
+            "lean": "Centre-left",
+            "url": "https://www.independent.co.uk/news/world/europe/vladimir-putin-russia-robert-fico-ukraine-moscow-b3109048.html",
+            "note": "AP report headlined on how rare an EU leader's visit to Moscow is."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning outlets give more room to Fico's own case: the headline of Die Welt's report is his line that the EU needs Russia and casts the visit as a bid for rapprochement, while Brussels Signal frames it as talks on Ukraine and energy. The emphasis falls on energy security and dialogue more than on the breach with EU partners.",
+        "outlets": [
+          {
+            "name": "Die Welt",
+            "lean": "Centre-right",
+            "url": "https://www.welt.de/politik/ausland/article6b3243d3d4ca574e749cc17b/ukraine-krieg-die-eu-braucht-russland-slowakischer-ministerpraesident-fico-setzt-bei-putin-auf-wiederannaeherung.html",
+            "note": "Headline quotes Fico that the EU needs Russia and presents his push for rapprochement."
+          },
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/slovak-prime-minister-meets-putin-in-kremlin-for-talks-on-ukraine-and-energy/",
+            "note": "Presents the meeting neutrally as Kremlin talks on Ukraine and energy."
+          }
+        ]
+      },
+      "differ": "Left-of-centre coverage treats the trip as a provocation that isolates Fico; right-of-centre coverage puts his energy and dialogue arguments at the front.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/slovak-pm-fico-putin-discuss-ukraine-energy-supplies-informal-kremlin-talks-2026-12-28/"
+        },
+        {
+          "name": "AP",
+          "url": "https://apnews.com/article/russia-putin-slovakia-fico-ukraine-war-b26ba8553d961ca586f46c9617468094"
+        },
+        {
+          "name": "RBC-Ukraine",
+          "url": "https://newsukraine.rbc.ua/news/fico-tells-putin-that-eu-and-russia-cannot-1798468623.html"
+        }
+      ]
+    },
+    {
+      "topic": "Defence · Finland airspace",
+      "title": "Putin tells Finland's president the missile shot down over Finland was Russian and strayed by malfunction",
+      "summary": "Vladimir Putin phoned Finnish President Alexander Stubb on 28 December and, according to Stubb's office, acknowledged that the cruise missile Finnish fighters shot down on 23 December was Russian and blamed a technical malfunction. Finnish authorities had identified it as a Kh-101, and the air force commander said it had been heading for a weapons depot. Stubb demanded a full account and cooperation between the two countries' authorities, said nothing like it must happen again, and said further steps would be decided with EU and NATO allies. Finland summoned Russia's ambassador on 26 December, and NATO chief Mark Rutte called it another dangerous incident caused by Russia's war on Ukraine.",
+      "why": "It is the most serious Russian incursion into an EU and NATO member's airspace in this war, and Moscow's admission sets up a test of how the EU and NATO respond to 'accidental' spillover.",
+      "left": {
+        "angle": "No fresh left-leaning take on Putin's admission surfaced; earlier coverage from 25 December led with NATO's pledge to strengthen the eastern flank and with Finnish caution that the strike did not appear deliberate.",
+        "outlets": [
+          {
+            "name": "The Guardian",
+            "lean": "Centre-left",
+            "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+            "note": "Earlier coverage (25 Dec): NATO promises to bolster defences after the shoot-down."
+          },
+          {
+            "name": "CNN",
+            "lean": "Lean left",
+            "url": "https://www.cnn.com/2026/12/25/world/russian-missile-carrying-explosives-shot-down-intl",
+            "note": "Earlier coverage (25 Dec): stresses the missile carried explosives."
+          }
+        ]
+      },
+      "right": {
+        "angle": "No fresh right-leaning take on Putin's call surfaced either; the Telegraph's earlier report likewise led with NATO vowing to boost defences, framed around a Russian missile breaching alliance territory.",
+        "outlets": [
+          {
+            "name": "The Telegraph",
+            "lean": "Centre-right",
+            "url": "https://www.telegraph.co.uk/world-news/2026/12/25/russian-cruise-missile-shot-down-over-finland-president/",
+            "note": "Earlier coverage (25 Dec): NATO vows to boost defences after a Russian missile is downed."
+          }
+        ]
+      },
+      "differ": "On this story the two sides converge: both framed the shoot-down around NATO's response, and neither had yet offered a distinct reading of Putin's malfunction explanation.",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/"
+        },
+        {
+          "name": "The Moscow Times (AFP)",
+          "url": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/28/putin-blames-finland-missile-incursion-on-technical-malfunction-finnish-president-says"
+        },
+        {
+          "name": "Politico Europe",
+          "url": "https://www.politico.eu/article/eu-and-nato-rally-behind-finland-after-helsinki-shot-down-russian-missile-in-its-airspace/"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [],
+    "right": []
+  }
+}

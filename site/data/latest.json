@@ -1,140 +1,179 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T05:38:20Z",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T05:44:46Z",
   "mode": "written",
-  "topline": "Student-backed professor Radomir Saičić wins Serbia's presidency on a low turnout after Vučić's party sat the vote out; and Spain's King opens consultations with Feijóo holding the votes for investiture but no coalition deal yet with Vox.",
+  "topline": "Europe scrambles for a common line after US strikes on Havana; Slovakia's Fico takes his case against EU sanctions and the Russian gas ban to Putin in Moscow; and Putin tells Finland's Stubb the missile downed over Finland was Russian and strayed by 'technical malfunction'.",
   "stories": [
     {
-      "topic": "Enlargement · Serbia election",
-      "title": "Saičić wins Serbia's presidency by a landslide as turnout halves",
-      "summary": "Radomir Saičić, a 65-year-old chemistry professor backed by the Student List, won Sunday's presidential election in the first round. With about 98.5% of polling stations counted, the electoral commission put him on 84.75%, ahead of Socialist leader Ivica Dačić (8.5%) and businessman Bogoljub Karić (4.19%). Turnout was about a third of voters, per the watchdog CRTA, against nearly 70% at October's parliamentary vote, after Aleksandar Vučić's SNS fielded no candidate and urged a boycott. Saičić pledged to serve those who did not vote for him too, while a new government under prime minister-designate Dejan Šoškić is expected in January or February. The campaign was overshadowed by the 12 December blasts at the Barič munitions plant, which killed at least 20 people and which US intelligence reportedly links to Russia; Moscow denies it.",
-      "why": "Saičić says he will count his term a failure without real progress towards EU membership, which has stalled over rule of law, Kosovo and Serbia's refusal to sanction Russia. He also opposes those sanctions, so Brussels gets a reform-minded partner who still diverges on Moscow.",
+      "topic": "Foreign policy · US strikes on Cuba",
+      "title": "EU leaders urge restraint after US strikes on Havana, but the bloc struggles to agree a joint line",
+      "summary": "US aircraft struck a military facility and a naval shipyard in Havana's port in the early hours of 28 December; Trump said the target was a Cuban drone and missile programme and told Fox News 32 bombs were dropped. Cuba's president said one person was wounded, denied having offensive weapons, and Havana broke off diplomatic ties with Washington. Commission President von der Leyen called for maximum restraint and respect for international law while also pointing to Cuba's human-rights record; Council President Costa said \"international law applies to everyone, everywhere.\" Macron called the strike a breach of international law, Germany said it had seen insufficient evidence to justify it, and Italy's Tajani urged Washington to stop there, but member states had not agreed wording for a joint EU statement more than eight hours after the attack.",
+      "why": "It is another test of whether the EU can speak with one voice when its main ally acts outside international law, and it lands in Spain's politics just as the PP needs Vox, which backed the strike, to form a government.",
       "left": {
-        "angle": "Left-leaning coverage welcomed the defeat of Vučić's system but stressed how hollow the turnout made the win look. It dwelt on Vučić as the absent figure shaping the vote through his boycott, and on a short, subdued campaign after the Barič disaster. The EU and Russia barely featured.",
+        "angle": "Left-leaning coverage leads with doubts about Washington's justification, stressing the absence of public evidence for a Cuban threat, Cuba's denials and the strike's place in a long line of US interventions on the island. Spanish left commentary, written as the strike loomed, argued the US had no legal right to attack at all.",
         "outlets": [
           {
-            "name": "Il Fatto Quotidiano",
+            "name": "Al Jazeera",
             "lean": "Lean left",
-            "url": "https://www.ilfattoquotidiano.it/2026/12/27/elezioni-serbia-saicic-presidente-notizie/8613858/",
-            "note": "Headlines the collapse in turnout alongside the win and calls the result bittersweet."
+            "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+            "note": "Foregrounds Cuba's denial and analysts who say there is no evidence of a threat; calls it the most direct US attack since the Bay of Pigs."
+          },
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know",
+            "note": "Explainer that notes the US claims came without evidence and gathers condemnations, including Macron's."
+          },
+          {
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/opinion/zona-critica/derecho-estados-unidos-atacar-cuba_129_13760829.html",
+            "note": "Earlier coverage (27 Dec, before the strike): Isaac Rosa column arguing the US has no right to attack Cuba and has acted with impunity for decades."
           }
         ]
       },
       "right": {
-        "angle": "Right-leaning coverage framed the result as the close of a 14-year era and the consolidation of October's change, and leaned on Saičić's promise to revive the stalled EU bid. Earlier Brussels Signal pieces had focused on how hard it would be for Brussels to see off Vučić; no fresh take from that outlet on the result was found.",
+        "angle": "Right-leaning coverage leads with the operation itself and the administration's case: the drone and missile threat, the F-35s and the warning of overwhelming force if Cuba retaliates. Criticism appears mainly as a domestic US debate over evidence and war powers; European reactions get little space, though Spain's Vox openly welcomed the strike as a blow to a communist dictatorship.",
         "outlets": [
           {
-            "name": "Vozpópuli",
-            "lean": "Centre-right",
-            "url": "https://www.vozpopuli.com/internacional/serbia-consolida-el-cambio-de-ciclo-con-la-victoria-de-la-lista-estudiantil-en-las-elecciones-presidenciales.html",
-            "note": "Frames the vote as the end of the Vučić cycle and highlights the EU-accession agenda."
+            "name": "Fox News",
+            "lean": "Right",
+            "url": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba",
+            "note": "Live blog built around Trump's and Hegseth's account and the operational details; airs congressional sceptics but barely mentions Europe."
           },
           {
-            "name": "Brussels Signal",
+            "name": "The Daily Caller",
             "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/06/not-easy-for-brussels-to-get-rid-of-vucic-he-is-a-cunning-serbian-politician/",
-            "note": "Earlier coverage (June 2026): argues Vučić is a shrewd survivor Brussels cannot easily sideline."
+            "url": "https://dailycaller.com/2026/12/28/trump-precision-strike-cuban-offensive-drone-missile-program/",
+            "note": "Relays Trump's claim of complete success, while placing Cuba in a growing list of US foreign entanglements and noting allied unease."
           }
         ]
       },
-      "differ": "The left-leaning piece dwells on the boycott and the low turnout as a cloud over the win; the right-leaning piece stresses a clean break with Vučić and a fresh EU push.",
+      "differ": "Left-leaning outlets ask whether there was any threat at all and treat the strike as unlawful; right-leaning outlets start from the administration's threat case and treat the legal fight as a Washington argument rather than a European one.",
       "sources": [
         {
           "name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+          "url": "https://www.euronews.com/2026/12/28/eu-urges-trump-to-show-restraint-after-us-strikes-on-cuba"
         },
         {
-          "name": "SBS News (Reuters)",
-          "url": "https://www.sbs.com.au/news/article/student-backed-candidate-wins-serbian-presidential-election-in-the-shadow-of-deadly-attack/ku30lfqtz"
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/28/international-condemnation-of-trumps-attack-on-cuba-grows-as-eu-stays-silent"
         },
         {
-          "name": "AP via ABC News",
-          "url": "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629"
-        },
-        {
-          "name": "Infobae",
-          "url": "https://www.infobae.com/america/mundo/2026/12/27/el-candidato-de-los-estudiantes-gano-las-elecciones-presidenciales-de-serbia-con-el-866-de-los-votos/"
+          "name": "Anadolu (via US Muslims)",
+          "url": "https://www.usmuslims.com/us-strikes-on-cuba-expose-political-divisions-in-spain-amid-government-formation-389763h.htm"
         }
       ]
     },
     {
-      "topic": "Member states · Spain government",
-      "title": "Spain's King opens talks on a new government as PP and Vox still lack a deal",
-      "summary": "King Felipe VI holds consultations with party leaders on 28 and 29 December after the 29 November election gave the right a majority in Congress. PP, Vox and UPN together hold 186 of 350 seats, a bloc that already elected PP's Cayetana Álvarez de Toledo as Speaker on 23 December. Vox, with 52 seats, has promised to back Alberto Núñez Feijóo's investiture but has not decided whether to join his cabinet; party sources put the odds at about 50%, and Santiago Abascal says he would sit in any government Vox enters. The PP wants the investiture debate on 11–12 January, while Vox says no date can be fixed yet and points to the week of 18 January.",
-      "why": "Feijóo wants to be sworn in before the 21–22 January European Council, and Spain's transition has already helped push the 2028–2034 EU budget talks into 2027. Vox has also warned it will not govern if the European People's Party shapes PP policy, which ties Madrid's coalition to its stance in Brussels.",
+      "topic": "Energy · Slovakia and Russia",
+      "title": "Fico meets Putin in Moscow and attacks EU sanctions and the Russian gas phase-out",
+      "summary": "Slovak Prime Minister Robert Fico held unannounced talks with Vladimir Putin in the Kremlin on 28 December, his latest in a series of trips to Russia since late 2024. Fico told Putin the EU and Russia need each other, said he opposed a new 'Iron Curtain' and called the EU's sanctions and gas decisions wrong, while saying Slovakia must respect EU decisions it disagrees with. Slovakia is challenging at the EU Court of Justice the bloc's plan to end Russian gas imports in 2027; the research group CREA says Slovak imports of Russian gas rose about 40% in the first ten months of 2026. Putin said he hoped the visit would help restore ties with European countries, while opposition leader Michal Šimečka said Fico had no government or parliamentary mandate for the trip.",
+      "why": "A sitting EU head of government openly lobbying Moscow against EU energy policy complicates the bloc's sanctions unity and its legal push to phase out Russian gas.",
       "left": {
-        "angle": "Left-leaning coverage casts the talks as secretive and stresses the divisions inside both Vox and the PP. It labels Vox far-right, puts its 'remigration' agenda and foreign policy up front as sticking points, and highlights the right bloc's moves to take control of Congress.",
+        "angle": "No distinct left-leaning analysis surfaced within the window; the centre-left British outlet found ran wire copy that frames the visit as a rare and controversial EU trip to Moscow. Coverage on that side stresses Fico's isolation in the EU and the domestic opposition's anger rather than his energy arguments.",
         "outlets": [
           {
-            "name": "elDiario.es",
-            "lean": "Left",
-            "url": "https://www.eldiario.es/politica/feijoo-llega-ronda-consultas-acuerdo-vox-ofrecer-rey_1_13758203.html",
-            "note": "Feijóo goes to the King with votes but no agreed government; stresses Vox's internal split."
-          },
-          {
-            "name": "elDiario.es",
-            "lean": "Left",
-            "url": "https://www.eldiario.es/politica/vox-amenaza-pp-si-partido-popular-europeo-decide-politicas-pp-no-estaremos-gobierno_1_13736193.html",
-            "note": "Earlier (14 Dec): leads on Vox's threat to stay out if the EPP dictates PP policy."
+            "name": "The Independent",
+            "lean": "Centre-left",
+            "url": "https://www.independent.co.uk/news/world/europe/vladimir-putin-russia-robert-fico-ukraine-moscow-b3109048.html",
+            "note": "AP report headlined on how rare an EU leader's visit to Moscow is."
           }
         ]
       },
       "right": {
-        "angle": "Right-leaning coverage treats the majority as settled and focuses on the PP's timetable, saying Feijóo starts with the advantage and casting Vox as the party holding out on details. It presents control of both chambers as the first proof that the new right-wing majority works.",
+        "angle": "Right-leaning outlets give more room to Fico's own case: the headline of Die Welt's report is his line that the EU needs Russia and casts the visit as a bid for rapprochement, while Brussels Signal frames it as talks on Ukraine and energy. The emphasis falls on energy security and dialogue more than on the breach with EU partners.",
         "outlets": [
           {
-            "name": "Vozpópuli",
+            "name": "Die Welt",
             "lean": "Centre-right",
-            "url": "https://www.vozpopuli.com/espana/politica/las-navidades-de-feijoo-consultas-con-el-rey-negociaciones-con-vox-e-investidura-en-enero.html",
-            "note": "Maps Feijóo's route to power before the January EU summit; sees him in a strong position."
+            "url": "https://www.welt.de/politik/ausland/article6b3243d3d4ca574e749cc17b/ukraine-krieg-die-eu-braucht-russland-slowakischer-ministerpraesident-fico-setzt-bei-putin-auf-wiederannaeherung.html",
+            "note": "Headline quotes Fico that the EU needs Russia and presents his push for rapprochement."
           },
           {
             "name": "Brussels Signal",
             "lean": "Right",
-            "url": "https://brusselssignal.eu/2026/12/pp-and-vox-take-control-of-spains-congress-with-election-of-new-speaker/",
-            "note": "Earlier (23 Dec): presents the Speaker vote as the right's first joint win."
+            "url": "https://brusselssignal.eu/2026/12/slovak-prime-minister-meets-putin-in-kremlin-for-talks-on-ukraine-and-energy/",
+            "note": "Presents the meeting neutrally as Kremlin talks on Ukraine and energy."
           }
         ]
       },
-      "differ": "The left-leaning outlet stresses division and Vox's hard-line demands; the right-leaning outlets stress a working majority and a government that is a matter of timing.",
+      "differ": "Left-of-centre coverage treats the trip as a provocation that isolates Fico; right-of-centre coverage puts his energy and dialogue arguments at the front.",
       "sources": [
         {
-          "name": "El Diario de Madrid",
-          "url": "https://www.eldiariodemadrid.es/politica/vox-frena-prisas-pp-acuerdo-gobierno-investidura-feijoo/20261227100946150288.html"
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow"
         },
         {
-          "name": "Moncloa.com",
-          "url": "https://www.moncloa.com/2026/12/27/constitucion-cortes-claves-negociacion-pp-vox-3494684"
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/slovak-pm-fico-putin-discuss-ukraine-energy-supplies-informal-kremlin-talks-2026-12-28/"
         },
         {
-          "name": "EU Reporter",
-          "url": "https://www.eureporter.co/world/spain/2026/12/10/spains-transition-of-power-pushes-eu-long-term-budget-talks-into-2027/"
+          "name": "AP",
+          "url": "https://apnews.com/article/russia-putin-slovakia-fico-ukraine-war-b26ba8553d961ca586f46c9617468094"
+        },
+        {
+          "name": "RBC-Ukraine",
+          "url": "https://newsukraine.rbc.ua/news/fico-tells-putin-that-eu-and-russia-cannot-1798468623.html"
+        }
+      ]
+    },
+    {
+      "topic": "Defence · Finland airspace",
+      "title": "Putin tells Finland's president the missile shot down over Finland was Russian and strayed by malfunction",
+      "summary": "Vladimir Putin phoned Finnish President Alexander Stubb on 28 December and, according to Stubb's office, acknowledged that the cruise missile Finnish fighters shot down on 23 December was Russian and blamed a technical malfunction. Finnish authorities had identified it as a Kh-101, and the air force commander said it had been heading for a weapons depot. Stubb demanded a full account and cooperation between the two countries' authorities, said nothing like it must happen again, and said further steps would be decided with EU and NATO allies. Finland summoned Russia's ambassador on 26 December, and NATO chief Mark Rutte called it another dangerous incident caused by Russia's war on Ukraine.",
+      "why": "It is the most serious Russian incursion into an EU and NATO member's airspace in this war, and Moscow's admission sets up a test of how the EU and NATO respond to 'accidental' spillover.",
+      "left": {
+        "angle": "No fresh left-leaning take on Putin's admission surfaced; earlier coverage from 25 December led with NATO's pledge to strengthen the eastern flank and with Finnish caution that the strike did not appear deliberate.",
+        "outlets": [
+          {
+            "name": "The Guardian",
+            "lean": "Centre-left",
+            "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+            "note": "Earlier coverage (25 Dec): NATO promises to bolster defences after the shoot-down."
+          },
+          {
+            "name": "CNN",
+            "lean": "Lean left",
+            "url": "https://www.cnn.com/2026/12/25/world/russian-missile-carrying-explosives-shot-down-intl",
+            "note": "Earlier coverage (25 Dec): stresses the missile carried explosives."
+          }
+        ]
+      },
+      "right": {
+        "angle": "No fresh right-leaning take on Putin's call surfaced either; the Telegraph's earlier report likewise led with NATO vowing to boost defences, framed around a Russian missile breaching alliance territory.",
+        "outlets": [
+          {
+            "name": "The Telegraph",
+            "lean": "Centre-right",
+            "url": "https://www.telegraph.co.uk/world-news/2026/12/25/russian-cruise-missile-shot-down-over-finland-president/",
+            "note": "Earlier coverage (25 Dec): NATO vows to boost defences after a Russian missile is downed."
+          }
+        ]
+      },
+      "differ": "On this story the two sides converge: both framed the shoot-down around NATO's response, and neither had yet offered a distinct reading of Putin's malfunction explanation.",
+      "sources": [
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/"
+        },
+        {
+          "name": "The Moscow Times (AFP)",
+          "url": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/28/putin-blames-finland-missile-incursion-on-technical-malfunction-finnish-president-says"
+        },
+        {
+          "name": "Politico Europe",
+          "url": "https://www.politico.eu/article/eu-and-nato-rally-behind-finland-after-helsinki-shot-down-russian-missile-in-its-airspace/"
         }
       ]
     }
   ],
   "oneSided": {
-    "left": [
-      {
-        "title": "Un ministrable de Vox ataca la “invasión” de la energía solar mientras su familia ingresa millones con plantas fotovoltaicas",
-        "outlet": "elDiario.es",
-        "lean": "Left",
-        "url": "https://www.eldiario.es/economia/ministrable-vox-ataca-invasion-energia-solar-familia-ingresa-millones-plantas-fotovoltaicas_1_13753701.html"
-      }
-    ],
-    "right": [
-      {
-        "title": "Brussels freezes part of Spain’s final recovery payment",
-        "outlet": "Brussels Signal",
-        "lean": "Right",
-        "url": "https://brusselssignal.eu/2026/12/brussels-freezes-part-of-spains-final-recovery-payment-over-unmet-reform-pledges/"
-      },
-      {
-        "title": "Belgium is out of money, warns National Bank governor",
-        "outlet": "Brussels Signal",
-        "lean": "Right",
-        "url": "https://brusselssignal.eu/2026/12/belgium-is-out-of-money-warns-national-bank-governor/"
-      }
-    ]
+    "left": [],
+    "right": []
   }
 }
