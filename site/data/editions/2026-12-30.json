@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T05:42:31Z",
+  "mode": "written",
+  "topline": "Spain's king names Feijóo to form a government, with an investiture vote set for 12–13 January and Vox's role still open; Russia and Ukraine prepare a 700-for-700 prisoner swap as Kyiv warns of a big strike before the New Year truce; and an NGO says 5,735 people died trying to reach Spain in 2026.",
+  "stories": [
+    {
+      "topic": "Member states · Spain government formation",
+      "title": "Feijóo gets the king's nod to form a government; investiture debate set for 12–13 January",
+      "summary": "After consultations with party leaders, King Felipe VI proposed People's Party leader Alberto Núñez Feijóo as candidate for prime minister, and Congress speaker Cayetana Álvarez de Toledo scheduled the investiture debate for 12–13 January. The PP won 132 of 350 seats in the 29 November election, so Feijóo needs 176 votes in the first ballot or more yes than no votes in a second ballot 48 hours later. Vox leader Santiago Abascal told the king he will vote for Feijóo whatever happens, but it is still undecided whether Vox enters a coalition, signs a programme deal from outside, or simply votes yes. Feijóo says a coalition is his preference; the Socialists' Francina Armengol said her deputies will vote against.",
+      "why": "A PP–Vox government would bring a Patriots for Europe party into government in the EU's fourth-largest economy, with Vox at odds with the PP on Ukraine, Mercosur and EU integration. The timing matters too: Feijóo's camp wants a government in place before the 21–22 January European Council.",
+      "left": {
+        "angle": "Left-leaning Spanish outlets treat the investiture itself as close to certain and focus on what Vox will extract. They stress the possibility of the far right entering the cabinet and the PP's dependence on Abascal, with the Socialists' warnings of a 'regressive' government quoted prominently.",
+        "outlets": [
+          {
+            "name": "elDiario.es",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/politica/funciona-debate-investidura-escenarios-hay-pp-vox_1_13764736.html",
+            "note": "Explainer setting out three PP–Vox scenarios, built around whether Vox gets ministries."
+          },
+          {
+            "name": "Público",
+            "lean": "Left",
+            "url": "https://www.publico.es/politica/ronda-consultas-rey-directo-vox-psoe-pp.html",
+            "note": "Live coverage of the royal consultations, centred on Vox's leverage and the opposition's reactions."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Centre-right coverage frames the process as a calendar and negotiation problem for Feijóo: getting the vote done quickly and closing a deal with Vox, possibly only after Epiphany. Vox's support is presented as a given, and the debate is about the form of the arrangement rather than whether it should happen.",
+        "outlets": [
+          {
+            "name": "Vozpópuli",
+            "lean": "Centre-right",
+            "url": "https://www.vozpopuli.com/espana/politica/las-navidades-de-feijoo-consultas-con-el-rey-negociaciones-con-vox-e-investidura-en-enero.html",
+            "note": "Earlier piece (24 Dec) on Feijóo's holiday timetable, with the Vox deal as the missing piece."
+          },
+          {
+            "name": "El Español",
+            "lean": "Centre-right",
+            "url": "https://www.elespanol.com/espana/politica/20261227/feijoo-heredara-creciente-crisis-migratoria-canarias-cierra-doble-irregulares-ano-anterior/1003744507378_0.html",
+            "note": "Earlier piece (27 Dec) on the Canary Islands migration pressure Feijóo will inherit from Sánchez."
+          }
+        ]
+      },
+      "differ": "The left asks how far the far right will get into government; the right asks how fast Feijóo can secure power and what problems he inherits.",
+      "sources": [
+        {
+          "name": "Segre (agencies)",
+          "url": "https://www.segre.com/es/nacional-internacional/261230/investidura-feijoo-fijada-12-13-enero-apoyo-garantizado-vox_1441987.html"
+        },
+        {
+          "name": "Qué!",
+          "url": "https://www.que.es/2026/12/29/investidura-feijoo-vox-gobierno-2/"
+        },
+        {
+          "name": "Chatham House",
+          "url": "https://www.chathamhouse.org/2026/11/spains-election-could-see-europes-far-right-firewall-begin-fall-apart"
+        }
+      ]
+    },
+    {
+      "topic": "Ukraine · Prisoner swap and truce",
+      "title": "Russia and Ukraine set a 700-for-700 prisoner swap as Kyiv warns of a strike before the New Year truce",
+      "summary": "Ukraine and Russia agreed to exchange 700 prisoners each over 30–31 December, as confirmed by Russian negotiator Vladimir Medinsky, adding to an exchange of just over 3,400 brokered by US envoys earlier this month. A US-brokered 48-hour New Year ceasefire follows, after a Christmas pause during which Ukraine's defence ministry recorded more than 7,000 Russian violations. On 29 December Russian attacks killed three people in Zaporizhzhia, and Ukraine's air force said 169 drones were launched overnight. President Zelenskyy has warned that Russia is preparing a large missile strike, possibly around 70 missiles, before the truce starts.",
+      "why": "The holiday truces and swaps are the most concrete output of the US-led track, which Moscow is trying to keep Europe out of; Russian Foreign Minister Lavrov again accused the EU and NATO of undermining peace.",
+      "left": {
+        "angle": "Left-leaning coverage leads with the human cost on the ground, putting civilian deaths ahead of the diplomacy. The swap is presented as a modest humanitarian step set against continued strikes, with both Kyiv's warnings and Moscow's denials reported.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap",
+            "note": "Opens with the Zaporizhzhia deaths, then turns to the swap and Lavrov's remarks."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage centres Zelenskyy's warning and casts Putin as uninterested in a genuine pause. It highlights the use of North Korean ballistic missiles and Zelenskyy's complaint that Washington has eased rather than tightened sanctions.",
+        "outlets": [
+          {
+            "name": "Fox News",
+            "lean": "Right",
+            "url": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years.amp",
+            "note": "Earlier piece (26 Dec) on Zelenskyy's 'massive attack' warning and the North Korean missiles."
+          }
+        ]
+      },
+      "differ": "Al Jazeera foregrounds casualties and the swap's humanitarian side; Fox foregrounds Russian bad faith and the sanctions question for Washington.",
+      "sources": [
+        {
+          "name": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/"
+        }
+      ]
+    },
+    {
+      "topic": "Migration · Routes to Spain",
+      "title": "NGO counts 5,735 deaths on migrant routes to Spain in 2026, nearly double last year",
+      "summary": "The Spanish NGO Caminando Fronteras says 5,735 people died or went missing trying to reach Spain between 1 January and 15 December, about 2,600 more than in 2025, including 510 minors. The Atlantic route to the Canary Islands accounted for 3,893 deaths, driven by a jump in departures from The Gambia. Spain's Interior Ministry counted 29,081 arrivals to the Canaries in January–November, up from 16,807 a year earlier, and El Hierro declared an emergency after record landings. Separately, Morocco's AMDH has estimated 145 deaths during the summer mass crossing attempts into Ceuta and Melilla, against 14 recorded by Moroccan authorities.",
+      "why": "The figures land six months after the EU Migration and Asylum Pact took effect and as an incoming PP–Vox government in Madrid promises a harder line, shaping Spain's stance in EU migration talks.",
+      "left": {
+        "angle": "Left-leaning coverage puts the death toll at the centre and treats it as a consequence of border policy, not just of dangerous seas. It gives space to the NGO's view that rescue failures and 'invasion' rhetoric from the election campaign are part of the problem.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says",
+            "note": "Leads with the toll and links the Atlantic surge to closed Mediterranean routes."
+          },
+          {
+            "name": "Público",
+            "lean": "Left",
+            "url": "https://www.publico.es/sociedad/migracion/helena-maleno-activista-objetivo-politicas-control-migratorio-personas-lleguen-aunque-mueran.html",
+            "note": "Interview with the NGO's founder, who blames state migration-control policy for the deaths."
+          }
+        ]
+      },
+      "right": {
+        "angle": "We found no right-leaning coverage of the NGO's death toll itself in this window. The nearest centre-right coverage, from a few days earlier, frames the Canaries as a growing crisis of irregular arrivals that the next government will inherit.",
+        "outlets": [
+          {
+            "name": "El Español",
+            "lean": "Centre-right",
+            "url": "https://www.elespanol.com/espana/politica/20261227/feijoo-heredara-creciente-crisis-migratoria-canarias-cierra-doble-irregulares-ano-anterior/1003744507378_0.html",
+            "note": "Earlier piece (27 Dec): arrivals doubled, framed as a crisis left to Feijóo."
+          }
+        ]
+      },
+      "differ": "The left counts the dead and questions border policy; the right counts arrivals and asks how the new government will stop them.",
+      "sources": [
+        {
+          "name": "Diario de Avisos (EFE)",
+          "url": "https://diariodeavisos.elespanol.com/2026/12/muertes-migrantes-llegan-a-canarias/"
+        },
+        {
+          "name": "The Olive Press",
+          "url": "https://www.theolivepress.es/spain-news/2026/12/29/migrant-deaths-double-within-a-year-on-dangerous-routes-to-spain/"
+        },
+        {
+          "name": "Hespress",
+          "url": "https://en.hespress.com/151471-moroccan-rights-group-raises-ceuta-and-melilla-migrant-death-toll-estimate-to-145.html"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [],
+    "right": []
+  }
+}
