@@ -1,143 +1,180 @@
 {
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T05:42:31Z",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T05:36:59Z",
   "mode": "written",
-  "topline": "Spain's king names Feijóo to form a government, with an investiture vote set for 12–13 January and Vox's role still open; Russia and Ukraine prepare a 700-for-700 prisoner swap as Kyiv warns of a big strike before the New Year truce; and an NGO says 5,735 people died trying to reach Spain in 2026.",
+  "topline": "The EU's anti-deforestation law finally applies to big firms; a 48-hour New Year truce starts in Ukraine after a 700-for-700 prisoner swap and heavy strikes; the US visa-waiver deadline for EU–US biometric data deals arrives; and Lithuania takes over the EU Council presidency on 1 January.",
   "stories": [
     {
-      "topic": "Member states · Spain government formation",
-      "title": "Feijóo gets the king's nod to form a government; investiture debate set for 12–13 January",
-      "summary": "After consultations with party leaders, King Felipe VI proposed People's Party leader Alberto Núñez Feijóo as candidate for prime minister, and Congress speaker Cayetana Álvarez de Toledo scheduled the investiture debate for 12–13 January. The PP won 132 of 350 seats in the 29 November election, so Feijóo needs 176 votes in the first ballot or more yes than no votes in a second ballot 48 hours later. Vox leader Santiago Abascal told the king he will vote for Feijóo whatever happens, but it is still undecided whether Vox enters a coalition, signs a programme deal from outside, or simply votes yes. Feijóo says a coalition is his preference; the Socialists' Francina Armengol said her deputies will vote against.",
-      "why": "A PP–Vox government would bring a Patriots for Europe party into government in the EU's fourth-largest economy, with Vox at odds with the PP on Ukraine, Mercosur and EU integration. The timing matters too: Feijóo's camp wants a government in place before the 21–22 January European Council.",
+      "topic": "Environment & trade · Deforestation law",
+      "title": "EU deforestation law applies to large and medium firms after two delays",
+      "summary": "From 30 December, large and medium-sized companies may only sell cattle, cocoa, coffee, palm oil, rubber, soy and wood in the EU if they can show the goods do not come from land deforested after 31 December 2020; small and micro firms have until 30 June 2027. Importers must supply geolocation data for where the goods were produced. The law, adopted in 2023, was postponed in 2024 and again in 2025, when it was also simplified; the Commission says compliance costs fall by about three quarters, to roughly €2 billion a year, and leather was taken out of scope. Indonesia, Brazil, the US and a group of 15 countries have objected, while the Commission says the rules target no particular country.",
+      "why": "It is a test of whether Brussels can hold a flagship Green Deal rule in place against pressure from major trading partners, including Mercosur countries whose new trade deal with the EU is just getting under way.",
       "left": {
-        "angle": "Left-leaning Spanish outlets treat the investiture itself as close to certain and focus on what Vox will extract. They stress the possibility of the far right entering the cabinet and the PP's dependence on Abascal, with the Socialists' warnings of a 'regressive' government quoted prominently.",
+        "angle": "No take from the mainstream left-leaning outlets on our list turned up within the window. Environmental reporting such as Mongabay treats the law as a real if belated step forward. It stresses how the law was weakened along the way by lobbying, the carve-outs, and the weak global record on halting deforestation.",
         "outlets": [
           {
-            "name": "elDiario.es",
-            "lean": "Left",
-            "url": "https://www.eldiario.es/politica/funciona-debate-investidura-escenarios-hay-pp-vox_1_13764736.html",
-            "note": "Explainer setting out three PP–Vox scenarios, built around whether Vox gets ministries."
+            "name": "Mongabay",
+            "lean": "Environmental outlet",
+            "url": "https://news.mongabay.com/2026/12/europe-is-closing-its-doors-to-deforestation-whether-the-world-can-catch-up-remains-unclear/",
+            "note": "Calls the law a bright spot but documents industry carve-outs and doubts other big markets will follow."
           }
         ]
       },
       "right": {
-        "angle": "Centre-right coverage frames the process as a calendar and negotiation problem for Feijóo: getting the vote done quickly and closing a deal with Vox, possibly only after Epiphany. Vox's support is presented as a given, and the debate is about the form of the arrangement rather than whether it should happen.",
+        "angle": "Right-leaning coverage leads with the objections from trading partners and the cost to farmers and consumers. It highlights how unready small producers abroad are to supply the required land data, and quotes US officials warning of higher prices.",
         "outlets": [
           {
-            "name": "Vozpópuli",
-            "lean": "Centre-right",
-            "url": "https://www.vozpopuli.com/espana/politica/las-navidades-de-feijoo-consultas-con-el-rey-negociaciones-con-vox-e-investidura-en-enero.html",
-            "note": "Earlier piece (24 Dec) on Feijóo's holiday timetable, with the Vox deal as the missing piece."
-          },
-          {
-            "name": "El Español",
-            "lean": "Centre-right",
-            "url": "https://www.elespanol.com/espana/politica/20261227/feijoo-heredara-creciente-crisis-migratoria-canarias-cierra-doble-irregulares-ano-anterior/1003744507378_0.html",
-            "note": "Earlier piece (27 Dec) on the Canary Islands migration pressure Feijóo will inherit from Sánchez."
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/eu-deforestation-law-takes-effect-despite-objections-from-trading-partners/",
+            "note": "Puts Brazilian and US objections and compliance costs at the centre, and treats the Commission's IT problems as one cause of the delays."
           }
         ]
       },
-      "differ": "The left asks how far the far right will get into government; the right asks how fast Feijóo can secure power and what problems he inherits.",
+      "differ": "Green-leaning reporting asks whether the watered-down law will be strict enough; right-leaning reporting asks whether it is worth the trade friction and the extra cost.",
       "sources": [
         {
-          "name": "Segre (agencies)",
-          "url": "https://www.segre.com/es/nacional-internacional/261230/investidura-feijoo-fijada-12-13-enero-apoyo-garantizado-vox_1441987.html"
+          "name": "Euronews",
+          "url": "https://euronews.com/2026/12/30/eu-anti-deforestation-rules-kick-in-after-years-of-resistance"
         },
         {
-          "name": "Qué!",
-          "url": "https://www.que.es/2026/12/29/investidura-feijoo-vox-gobierno-2/"
+          "name": "France 24 (AFP)",
+          "url": "https://www.france24.com/en/europe/20261230-landmark-eu-anti-deforestation-law-takes-effect"
         },
         {
-          "name": "Chatham House",
-          "url": "https://www.chathamhouse.org/2026/11/spains-election-could-see-europes-far-right-firewall-begin-fall-apart"
+          "name": "The Brussels Times",
+          "url": "https://www.brusselstimes.com/2459795/eu-deforestation-rules-tighten-as-products-linked-to-post-2020-forest-loss-banned"
         }
       ]
     },
     {
-      "topic": "Ukraine · Prisoner swap and truce",
-      "title": "Russia and Ukraine set a 700-for-700 prisoner swap as Kyiv warns of a strike before the New Year truce",
-      "summary": "Ukraine and Russia agreed to exchange 700 prisoners each over 30–31 December, as confirmed by Russian negotiator Vladimir Medinsky, adding to an exchange of just over 3,400 brokered by US envoys earlier this month. A US-brokered 48-hour New Year ceasefire follows, after a Christmas pause during which Ukraine's defence ministry recorded more than 7,000 Russian violations. On 29 December Russian attacks killed three people in Zaporizhzhia, and Ukraine's air force said 169 drones were launched overnight. President Zelenskyy has warned that Russia is preparing a large missile strike, possibly around 70 missiles, before the truce starts.",
-      "why": "The holiday truces and swaps are the most concrete output of the US-led track, which Moscow is trying to keep Europe out of; Russian Foreign Minister Lavrov again accused the EU and NATO of undermining peace.",
+      "topic": "Ukraine · New Year truce",
+      "title": "New Year truce takes effect in Ukraine after prisoner swap and a night of heavy strikes",
+      "summary": "A 48-hour ceasefire began at 23:01 Kyiv time on 30 December and runs until the same hour on 1 January. It is the second of three US-brokered holiday truces; the third covers Orthodox Christmas from 6 January. Before the truce, Russia and Ukraine began a 700-for-700 prisoner exchange via Belarus, with about 350 per side handed over in the first stage. In the hours before it, Russia launched around 350 drones and dozens of missiles, cutting power to more than 420,000 households, according to Kyiv. A Ukrainian strike on Lgov in Russia's Kursk region killed 10 people according to the regional governor, or 18 according to later reports.",
+      "why": "The truces and swaps are the main visible results of US-led diplomacy, and the EU, which funds much of Ukraine's defence, has pushed for a longer, full ceasefire rather than short pauses.",
       "left": {
-        "angle": "Left-leaning coverage leads with the human cost on the ground, putting civilian deaths ahead of the diplomacy. The swap is presented as a modest humanitarian step set against continued strikes, with both Kyiv's warnings and Moscow's denials reported.",
+        "angle": "No fresh left-leaning piece on the truce's start turned up in the window. Earlier left-leaning coverage stressed how fragile the pauses are and how the strikes go on around them. It also covered Zelensky's push to extend the truces into a longer ceasefire, and European doubts about Moscow's intentions.",
         "outlets": [
+          {
+            "name": "taz",
+            "lean": "Left",
+            "url": "https://www.taz.de/!6240945",
+            "note": "Earlier (24 Dec) live coverage: leads with Zelensky's call to extend the Christmas truce and the Kremlin's refusal."
+          },
           {
             "name": "Al Jazeera",
             "lean": "Lean left",
-            "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap",
-            "note": "Opens with the Zaporizhzhia deaths, then turns to the swap and Lavrov's remarks."
+            "url": "https://aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+            "note": "Earlier (12 Dec) piece asking whether the holiday ceasefires can hold at all."
           }
         ]
       },
       "right": {
-        "angle": "Right-leaning coverage centres Zelenskyy's warning and casts Putin as uninterested in a genuine pause. It highlights the use of North Korean ballistic missiles and Zelenskyy's complaint that Washington has eased rather than tightened sanctions.",
+        "angle": "US right-leaning coverage frames the swap and truce mainly as the result of Trump's direct diplomacy with Putin. It foregrounds Trump's statement that Putin wants the war to end, and puts the Russian strikes and the claims of violations further down.",
         "outlets": [
           {
             "name": "Fox News",
             "lean": "Right",
-            "url": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years.amp",
-            "note": "Earlier piece (26 Dec) on Zelenskyy's 'massive attack' warning and the North Korean missiles."
+            "url": "https://www.foxnews.com/politics/trump-speaks-putin-russia-ukraine-massive-new-year-prisoner-swap",
+            "note": "Leads with Trump's call with Putin and his pledge that the swap would be done before New Year."
           }
         ]
       },
-      "differ": "Al Jazeera foregrounds casualties and the swap's humanitarian side; Fox foregrounds Russian bad faith and the sanctions question for Washington.",
+      "differ": "Left-leaning coverage looks at how fragile the pauses are and why Kyiv wants a longer ceasefire; right-leaning US coverage credits Trump's personal diplomacy and is more upbeat about Putin's intentions.",
       "sources": [
         {
-          "name": "ABC News (Australia)",
-          "url": "https://www.abc.net.au/news/2026-12-30/ukraine-russia-pow-swap-new-years/107544344"
+          "name": "CBS News (AP)",
+          "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
         },
         {
-          "name": "Kyiv Independent",
-          "url": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/"
+          "name": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect"
+        },
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/europe/2026/12/30/prisoner-of-war-swap-begins-between-ukraine-and-russia-before-new-year-ceasefire/"
         }
       ]
     },
     {
-      "topic": "Migration · Routes to Spain",
-      "title": "NGO counts 5,735 deaths on migrant routes to Spain in 2026, nearly double last year",
-      "summary": "The Spanish NGO Caminando Fronteras says 5,735 people died or went missing trying to reach Spain between 1 January and 15 December, about 2,600 more than in 2025, including 510 minors. The Atlantic route to the Canary Islands accounted for 3,893 deaths, driven by a jump in departures from The Gambia. Spain's Interior Ministry counted 29,081 arrivals to the Canaries in January–November, up from 16,807 a year earlier, and El Hierro declared an emergency after record landings. Separately, Morocco's AMDH has estimated 145 deaths during the summer mass crossing attempts into Ceuta and Melilla, against 14 recorded by Moroccan authorities.",
-      "why": "The figures land six months after the EU Migration and Asylum Pact took effect and as an incoming PP–Vox government in Madrid promises a harder line, shaping Spain's stance in EU migration talks.",
+      "topic": "Justice & home affairs · EU–US biometric data",
+      "title": "US visa-waiver deadline arrives for EU states' biometric data-sharing deals",
+      "summary": "Today is the US deadline for visa-waiver countries to have an 'Enhanced Border Security Partnership' allowing US authorities to query their biometric databases, such as fingerprint records. Home Affairs Commissioner Magnus Brunner signed an EU–US framework agreement in Paris on 18 December. The Council allowed it to apply provisionally before the European Parliament gives its consent. Each member state still needs its own bilateral arrangement, and none had been reported signed as of 30 December. Reporting suggests missing the deadline would not immediately suspend visa-free travel, but could count against countries in later US compliance reviews.",
+      "why": "It sets the terms for how much of Europeans' sensitive police and immigration data flows to Washington. It also tests whether the EU can keep visa-free travel without breaching its own data-protection law, and it sidelines the Parliament until after the agreement is already being applied.",
       "left": {
-        "angle": "Left-leaning coverage puts the death toll at the centre and treats it as a consequence of border policy, not just of dangerous seas. It gives space to the NGO's view that rescue failures and 'invasion' rhetoric from the election campaign are part of the problem.",
+        "angle": "No fresh left-leaning piece on the deadline turned up in the window. Earlier civil-liberties analysis argues that the deal clashes with EU data-protection law. It warns that immigration violations could be treated as security risks, and that people would have weak means of redress against the US.",
         "outlets": [
           {
-            "name": "Al Jazeera",
-            "lean": "Lean left",
-            "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says",
-            "note": "Leads with the toll and links the Atlantic surge to closed Mediterranean routes."
+            "name": "Statewatch",
+            "lean": "Civil-liberties watchdog",
+            "url": "https://www.statewatch.org/analyses/2026/eu-us-data-exchange-proposal-in-conflict-with-eu-laws/",
+            "note": "Earlier (May 2026) analysis of a draft text, arguing it would violate EU law."
           },
           {
-            "name": "Público",
-            "lean": "Left",
-            "url": "https://www.publico.es/sociedad/migracion/helena-maleno-activista-objetivo-politicas-control-migratorio-personas-lleguen-aunque-mueran.html",
-            "note": "Interview with the NGO's founder, who blames state migration-control policy for the deaths."
+            "name": "EDRi",
+            "lean": "Digital-rights group",
+            "url": "https://edri.org/?p=63552",
+            "note": "Earlier campaign piece: argues the EU is trading sensitive data for visa-free travel."
           }
         ]
       },
       "right": {
-        "angle": "We found no right-leaning coverage of the NGO's death toll itself in this window. The nearest centre-right coverage, from a few days earlier, frames the Canaries as a growing crisis of irregular arrivals that the next government will inherit.",
+        "angle": "Right-leaning coverage frames the deadline mainly as a show of US leverage over European governments on immigration security. It notes that the arrangements run both ways, and treats the privacy concerns as a secondary issue.",
         "outlets": [
           {
-            "name": "El Español",
-            "lean": "Centre-right",
-            "url": "https://www.elespanol.com/espana/politica/20261227/feijoo-heredara-creciente-crisis-migratoria-canarias-cierra-doble-irregulares-ano-anterior/1003744507378_0.html",
-            "note": "Earlier piece (27 Dec): arrivals doubled, framed as a crisis left to Feijóo."
+            "name": "The National Pulse",
+            "lean": "Right",
+            "url": "https://thenationalpulse.com/2026/12/30/european-governments-face-deadline-to-meet-u-s-immigration-security-requirements",
+            "note": "Stresses Washington's leverage and the risk to countries that miss the deadline."
           }
         ]
       },
-      "differ": "The left counts the dead and questions border policy; the right counts arrivals and asks how the new government will stop them.",
+      "differ": "Civil-liberties voices on the left ask whether the EU is giving away fundamental rights; right-leaning coverage asks whether Europe will meet Washington's security demands in time.",
       "sources": [
         {
-          "name": "Diario de Avisos (EFE)",
-          "url": "https://diariodeavisos.elespanol.com/2026/12/muertes-migrantes-llegan-a-canarias/"
+          "name": "Immigration Analytics",
+          "url": "https://immigration-analytics.com/2026/12/20/eu-border-security-deal-visa-waiver/"
         },
         {
-          "name": "The Olive Press",
-          "url": "https://www.theolivepress.es/spain-news/2026/12/29/migrant-deaths-double-within-a-year-on-dangerous-routes-to-spain/"
+          "name": "Bytes Europe",
+          "url": "https://www.byteseu.com/2601030/"
         },
         {
-          "name": "Hespress",
-          "url": "https://en.hespress.com/151471-moroccan-rights-group-raises-ceuta-and-melilla-migrant-death-toll-estimate-to-145.html"
+          "name": "European Parliament Research Service",
+          "url": "https://research.europarl.europa.eu/EPRS_BRI(2026)785725"
+        }
+      ]
+    },
+    {
+      "topic": "EU institutions · Council presidency",
+      "title": "Lithuania takes over the EU Council presidency with the budget and Ukraine at the top of its agenda",
+      "summary": "Lithuania takes over the rotating presidency of the Council of the EU on 1 January for six months, its second turn since joining in 2004. Its stated priorities are security and defence, competitiveness, enlargement, the 2028–2034 EU budget and the social agenda; it will handle about 430 files. A budget summit is planned for 21 January, where leaders are also expected to discuss further funding for Ukraine. Lithuania, which now spends over 5% of GDP on defence, also wants frozen Russian assets back on the table. President Gitanas Nausėda calls the presidency an honour, and has flagged that getting the budget approved by the European Parliament will be a considerable challenge.",
+      "why": "The presidency chairs Council talks for the next six months, so a Kremlin-critical frontline state will be steering the budget fight and Ukraine's and Moldova's accession talks.",
+      "left": {
+        "angle": "We found no left-leaning take on the presidency in the window; coverage so far is mainly from agencies, Lithuanian public media and Euronews.",
+        "outlets": []
+      },
+      "right": {
+        "angle": "We found no right-leaning take on the presidency in the window either. Agency reporting does note friction with net payers, such as Austria, over the size of the budget.",
+        "outlets": []
+      },
+      "differ": "There is no clear partisan split yet. The coverage that exists treats the budget talks and Ukraine funding as the main risks.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/08/security-competitiveness-and-ukraine-lithuanias-agenda-for-europe"
+        },
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda"
+        },
+        {
+          "name": "VOL.AT (APA)",
+          "url": "https://www.vol.at/litauens-eu-vorsitz-im-zeichen-von-budgetstreit-und-ukraine/11700944"
+        },
+        {
+          "name": "Sigmalive",
+          "url": "https://en.sigmalive.com/lithuania-to-take-over-eu-council-presidency-on-1-january/"
         }
       ]
     }

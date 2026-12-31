@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T05:36:59Z",
+  "mode": "written",
+  "topline": "The EU's anti-deforestation law finally applies to big firms; a 48-hour New Year truce starts in Ukraine after a 700-for-700 prisoner swap and heavy strikes; the US visa-waiver deadline for EU–US biometric data deals arrives; and Lithuania takes over the EU Council presidency on 1 January.",
+  "stories": [
+    {
+      "topic": "Environment & trade · Deforestation law",
+      "title": "EU deforestation law applies to large and medium firms after two delays",
+      "summary": "From 30 December, large and medium-sized companies may only sell cattle, cocoa, coffee, palm oil, rubber, soy and wood in the EU if they can show the goods do not come from land deforested after 31 December 2020; small and micro firms have until 30 June 2027. Importers must supply geolocation data for where the goods were produced. The law, adopted in 2023, was postponed in 2024 and again in 2025, when it was also simplified; the Commission says compliance costs fall by about three quarters, to roughly €2 billion a year, and leather was taken out of scope. Indonesia, Brazil, the US and a group of 15 countries have objected, while the Commission says the rules target no particular country.",
+      "why": "It is a test of whether Brussels can hold a flagship Green Deal rule in place against pressure from major trading partners, including Mercosur countries whose new trade deal with the EU is just getting under way.",
+      "left": {
+        "angle": "No take from the mainstream left-leaning outlets on our list turned up within the window. Environmental reporting such as Mongabay treats the law as a real if belated step forward. It stresses how the law was weakened along the way by lobbying, the carve-outs, and the weak global record on halting deforestation.",
+        "outlets": [
+          {
+            "name": "Mongabay",
+            "lean": "Environmental outlet",
+            "url": "https://news.mongabay.com/2026/12/europe-is-closing-its-doors-to-deforestation-whether-the-world-can-catch-up-remains-unclear/",
+            "note": "Calls the law a bright spot but documents industry carve-outs and doubts other big markets will follow."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage leads with the objections from trading partners and the cost to farmers and consumers. It highlights how unready small producers abroad are to supply the required land data, and quotes US officials warning of higher prices.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/eu-deforestation-law-takes-effect-despite-objections-from-trading-partners/",
+            "note": "Puts Brazilian and US objections and compliance costs at the centre, and treats the Commission's IT problems as one cause of the delays."
+          }
+        ]
+      },
+      "differ": "Green-leaning reporting asks whether the watered-down law will be strict enough; right-leaning reporting asks whether it is worth the trade friction and the extra cost.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://euronews.com/2026/12/30/eu-anti-deforestation-rules-kick-in-after-years-of-resistance"
+        },
+        {
+          "name": "France 24 (AFP)",
+          "url": "https://www.france24.com/en/europe/20261230-landmark-eu-anti-deforestation-law-takes-effect"
+        },
+        {
+          "name": "The Brussels Times",
+          "url": "https://www.brusselstimes.com/2459795/eu-deforestation-rules-tighten-as-products-linked-to-post-2020-forest-loss-banned"
+        }
+      ]
+    },
+    {
+      "topic": "Ukraine · New Year truce",
+      "title": "New Year truce takes effect in Ukraine after prisoner swap and a night of heavy strikes",
+      "summary": "A 48-hour ceasefire began at 23:01 Kyiv time on 30 December and runs until the same hour on 1 January. It is the second of three US-brokered holiday truces; the third covers Orthodox Christmas from 6 January. Before the truce, Russia and Ukraine began a 700-for-700 prisoner exchange via Belarus, with about 350 per side handed over in the first stage. In the hours before it, Russia launched around 350 drones and dozens of missiles, cutting power to more than 420,000 households, according to Kyiv. A Ukrainian strike on Lgov in Russia's Kursk region killed 10 people according to the regional governor, or 18 according to later reports.",
+      "why": "The truces and swaps are the main visible results of US-led diplomacy, and the EU, which funds much of Ukraine's defence, has pushed for a longer, full ceasefire rather than short pauses.",
+      "left": {
+        "angle": "No fresh left-leaning piece on the truce's start turned up in the window. Earlier left-leaning coverage stressed how fragile the pauses are and how the strikes go on around them. It also covered Zelensky's push to extend the truces into a longer ceasefire, and European doubts about Moscow's intentions.",
+        "outlets": [
+          {
+            "name": "taz",
+            "lean": "Left",
+            "url": "https://www.taz.de/!6240945",
+            "note": "Earlier (24 Dec) live coverage: leads with Zelensky's call to extend the Christmas truce and the Kremlin's refusal."
+          },
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+            "note": "Earlier (12 Dec) piece asking whether the holiday ceasefires can hold at all."
+          }
+        ]
+      },
+      "right": {
+        "angle": "US right-leaning coverage frames the swap and truce mainly as the result of Trump's direct diplomacy with Putin. It foregrounds Trump's statement that Putin wants the war to end, and puts the Russian strikes and the claims of violations further down.",
+        "outlets": [
+          {
+            "name": "Fox News",
+            "lean": "Right",
+            "url": "https://www.foxnews.com/politics/trump-speaks-putin-russia-ukraine-massive-new-year-prisoner-swap",
+            "note": "Leads with Trump's call with Putin and his pledge that the swap would be done before New Year."
+          }
+        ]
+      },
+      "differ": "Left-leaning coverage looks at how fragile the pauses are and why Kyiv wants a longer ceasefire; right-leaning US coverage credits Trump's personal diplomacy and is more upbeat about Putin's intentions.",
+      "sources": [
+        {
+          "name": "CBS News (AP)",
+          "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+        },
+        {
+          "name": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect"
+        },
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/news/europe/2026/12/30/prisoner-of-war-swap-begins-between-ukraine-and-russia-before-new-year-ceasefire/"
+        }
+      ]
+    },
+    {
+      "topic": "Justice & home affairs · EU–US biometric data",
+      "title": "US visa-waiver deadline arrives for EU states' biometric data-sharing deals",
+      "summary": "Today is the US deadline for visa-waiver countries to have an 'Enhanced Border Security Partnership' allowing US authorities to query their biometric databases, such as fingerprint records. Home Affairs Commissioner Magnus Brunner signed an EU–US framework agreement in Paris on 18 December. The Council allowed it to apply provisionally before the European Parliament gives its consent. Each member state still needs its own bilateral arrangement, and none had been reported signed as of 30 December. Reporting suggests missing the deadline would not immediately suspend visa-free travel, but could count against countries in later US compliance reviews.",
+      "why": "It sets the terms for how much of Europeans' sensitive police and immigration data flows to Washington. It also tests whether the EU can keep visa-free travel without breaching its own data-protection law, and it sidelines the Parliament until after the agreement is already being applied.",
+      "left": {
+        "angle": "No fresh left-leaning piece on the deadline turned up in the window. Earlier civil-liberties analysis argues that the deal clashes with EU data-protection law. It warns that immigration violations could be treated as security risks, and that people would have weak means of redress against the US.",
+        "outlets": [
+          {
+            "name": "Statewatch",
+            "lean": "Civil-liberties watchdog",
+            "url": "https://www.statewatch.org/analyses/2026/eu-us-data-exchange-proposal-in-conflict-with-eu-laws/",
+            "note": "Earlier (May 2026) analysis of a draft text, arguing it would violate EU law."
+          },
+          {
+            "name": "EDRi",
+            "lean": "Digital-rights group",
+            "url": "https://edri.org/?p=63552",
+            "note": "Earlier campaign piece: argues the EU is trading sensitive data for visa-free travel."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage frames the deadline mainly as a show of US leverage over European governments on immigration security. It notes that the arrangements run both ways, and treats the privacy concerns as a secondary issue.",
+        "outlets": [
+          {
+            "name": "The National Pulse",
+            "lean": "Right",
+            "url": "https://thenationalpulse.com/2026/12/30/european-governments-face-deadline-to-meet-u-s-immigration-security-requirements",
+            "note": "Stresses Washington's leverage and the risk to countries that miss the deadline."
+          }
+        ]
+      },
+      "differ": "Civil-liberties voices on the left ask whether the EU is giving away fundamental rights; right-leaning coverage asks whether Europe will meet Washington's security demands in time.",
+      "sources": [
+        {
+          "name": "Immigration Analytics",
+          "url": "https://immigration-analytics.com/2026/12/20/eu-border-security-deal-visa-waiver/"
+        },
+        {
+          "name": "Bytes Europe",
+          "url": "https://www.byteseu.com/2601030/"
+        },
+        {
+          "name": "European Parliament Research Service",
+          "url": "https://research.europarl.europa.eu/EPRS_BRI(2026)785725"
+        }
+      ]
+    },
+    {
+      "topic": "EU institutions · Council presidency",
+      "title": "Lithuania takes over the EU Council presidency with the budget and Ukraine at the top of its agenda",
+      "summary": "Lithuania takes over the rotating presidency of the Council of the EU on 1 January for six months, its second turn since joining in 2004. Its stated priorities are security and defence, competitiveness, enlargement, the 2028–2034 EU budget and the social agenda; it will handle about 430 files. A budget summit is planned for 21 January, where leaders are also expected to discuss further funding for Ukraine. Lithuania, which now spends over 5% of GDP on defence, also wants frozen Russian assets back on the table. President Gitanas Nausėda calls the presidency an honour, and has flagged that getting the budget approved by the European Parliament will be a considerable challenge.",
+      "why": "The presidency chairs Council talks for the next six months, so a Kremlin-critical frontline state will be steering the budget fight and Ukraine's and Moldova's accession talks.",
+      "left": {
+        "angle": "We found no left-leaning take on the presidency in the window; coverage so far is mainly from agencies, Lithuanian public media and Euronews.",
+        "outlets": []
+      },
+      "right": {
+        "angle": "We found no right-leaning take on the presidency in the window either. Agency reporting does note friction with net payers, such as Austria, over the size of the budget.",
+        "outlets": []
+      },
+      "differ": "There is no clear partisan split yet. The coverage that exists treats the budget talks and Ukraine funding as the main risks.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/08/security-competitiveness-and-ukraine-lithuanias-agenda-for-europe"
+        },
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda"
+        },
+        {
+          "name": "VOL.AT (APA)",
+          "url": "https://www.vol.at/litauens-eu-vorsitz-im-zeichen-von-budgetstreit-und-ukraine/11700944"
+        },
+        {
+          "name": "Sigmalive",
+          "url": "https://en.sigmalive.com/lithuania-to-take-over-eu-council-presidency-on-1-january/"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [],
+    "right": []
+  }
+}
