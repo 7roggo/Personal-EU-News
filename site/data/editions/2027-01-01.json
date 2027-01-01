@@ -1,0 +1,146 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T05:36:15Z",
+  "mode": "written",
+  "topline": "Ukraine's New Year truce largely holds as the Kremlin floats January talks in Abu Dhabi; Macron gives his last New Year address before France's 2027 election; and Merz tells Germans more welfare reforms are coming.",
+  "stories": [
+    {
+      "topic": "Ukraine · Truce and talks",
+      "title": "New Year truce largely holds as Moscow and Kyiv swap prisoners and the Kremlin points to January talks",
+      "summary": "The second of three US-brokered holiday pauses began late on 31 December and covers all of Ukraine and the Black Sea, according to Ukraine's General Staff. Russia and Ukraine exchanged 350 prisoners each on both 30 and 31 December at the Belarus border; Kyiv says about 500 more each could follow around 7 January, which Moscow has not confirmed. Russia's defence ministry claimed 420 Ukrainian violations while conceding fighting had eased, and a drone strike in Kharkiv killed a child. Kremlin aide Yuri Ushakov said after a Putin–Trump call that a new trilateral round could be held in Abu Dhabi in January; neither Washington nor Kyiv has confirmed it. The truce came after a night in which Zelensky said Russia fired over 50 missiles and about 350 drones, and Russia blamed a Ukrainian strike for deaths in Lgov, Kursk region.",
+      "why": "Europe is funding and arming Kyiv but still has no seat at the US-led talks, so whether the holiday pauses turn into a negotiating track shapes EU planning on security guarantees, reconstruction and sanctions.",
+      "left": {
+        "angle": "Left-leaning coverage leads with mutual accusations of truce breaches and civilian harm, stressing that the front has calmed but diplomacy remains stalled. It highlights Russia's demand for a 'comprehensive' settlement and Kyiv's refusal to give up the rest of Donbas, and treats the Kremlin's talks announcement with caution.",
+        "outlets": [
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners",
+            "note": "Opens on claims of violations and a child killed in Kharkiv; calls peace efforts stalled."
+          },
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says",
+            "note": "Reports the Kremlin's Abu Dhabi plan alongside Zelensky's view that strikes empty diplomacy of meaning."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage frames the pause and the swaps as progress under Donald Trump's mediation, leading with the size of the exchange and Trump's statements that Putin wants to end the war. It gives Zelensky's thanks to the US prominence and notes, pointedly, that Europe sits on the sidelines of the process.",
+        "outlets": [
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/russia-and-ukraine-begin-new-year-truce/",
+            "note": "Centres Trump's Truth Social post and the US role as the main political signal."
+          },
+          {
+            "name": "Brussels Signal",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/12/russia-and-ukraine-free-hundreds-more-prisoners-in-largest-swap-of-the-war/",
+            "note": "Calls it the largest swap of the war and counts progress toward Trump's announced total."
+          }
+        ]
+      },
+      "differ": "Left-leaning outlets stress the violations, civilian deaths and stalled diplomacy; right-leaning ones stress the prisoner numbers and credit Washington's brokering.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold"
+        },
+        {
+          "name": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/31/kremlin-says-new-round-of-ukraine-talks-could-be-held-in-abu-dhabi-in-january/"
+        }
+      ]
+    },
+    {
+      "topic": "France · Presidency",
+      "title": "Macron admits failures and urges unity in his last New Year address before leaving office",
+      "summary": "Emmanuel Macron gave his final New Year address as president on 31 December; his term ends in May after the spring 2027 election. He listed achievements including a doubled defence budget, more than 2.5 million jobs created, new nuclear reactors and constitutional protection for abortion, while conceding he had not convinced the country on longer working lives, restoring public finances or independence. He called unity France's most precious asset and urged voters to resist a 'spirit of defeat', describing voting as an act of resistance. He defended military and financial support for Ukraine, calling for a just and lasting peace and saying Europe's security is at stake.",
+      "why": "France is one of the EU's two main engines, and the race to succeed Macron, with the far right strong in polls, will decide Paris's line on Ukraine, defence, the EU budget and trade.",
+      "left": {
+        "angle": "We could not find a published take from a left-leaning outlet on the speech at the time of writing. Regional and public-service coverage was more critical than the speech itself, weighing promises kept against promises broken, such as his 2017 pledge on homelessness.",
+        "outlets": []
+      },
+      "right": {
+        "angle": "Right-leaning broadcasters and weeklies covered the speech as the end of an era, leading with Macron's decade-long record and his farewell tone, and noting that would-be heirs are already keeping their distance. Live coverage was largely descriptive, with more critical opinion pieces linked alongside.",
+        "outlets": [
+          {
+            "name": "Europe 1",
+            "lean": "Right",
+            "url": "https://www.europe1.fr/politique/en-direct-ce-quil-faut-retenir-des-derniers-voeux-demmanuel-macron-1266787",
+            "note": "Live blog led by his ten-year record and the 'changed world' theme; notes his heirs' distance."
+          },
+          {
+            "name": "Le JDD",
+            "lean": "Right",
+            "url": "https://www.lejdd.fr/politique/nouvel-an-2027-emmanuel-macron-adresse-ses-derniers-voeux-a-la-nation-192561",
+            "note": "Followed the 'last wishes' live as a farewell moment for the president."
+          }
+        ]
+      },
+      "differ": "Right-leaning outlets framed the night as a valedictory stock-take of Macron's decade; no left-leaning take was available, though critical mainstream coverage focused on unkept promises.",
+      "sources": [
+        {
+          "name": "AFP via Bluewin",
+          "url": "https://www.bluewin.ch/fr/infos/monde/macron-a-prononce-ses-derniers-voeux-de-nouvel-an-ce-qu-il-faut-retenir-li.3736068"
+        },
+        {
+          "name": "Ouest-France",
+          "url": "https://www.ouest-france.fr/politique/emmanuel-macron/video-voeux-d-emmanuel-macron-ce-qu-il-reste-des-neuf-discours-du-31-decembre-d-un-president-aujourd-hui-sur-le-depart-d826306a-e43e-4bf2-968c-7c7da36ecc5a"
+        }
+      ]
+    },
+    {
+      "topic": "Germany · Chancellor",
+      "title": "Merz's New Year address promises further health, care and pension reforms and warns against division",
+      "summary": "Chancellor Friedrich Merz used his New Year address to say his government will keep its reform course in 2027, with relief for business and changes to health, long-term care and pensions, arguing the welfare state would otherwise become unaffordable for the next generation. He acknowledged Germany is not yet where it wants to be but said the economy is growing again and investment is flowing in. Without naming the AfD, he referred to the recent change of government in Saxony-Anhalt and said Germany's institutions are alert and able to defend themselves. He called for patience, confidence and no room for hate or antisemitism, and backed efforts to end the war in Ukraine. Higher co-payments for medicines and hospital stays take effect on 1 January.",
+      "why": "Germany's economic recovery and domestic stability underpin EU decisions on budgets, defence spending and Ukraine aid, and the AfD's first state premiership is a new test for Europe's largest member.",
+      "left": {
+        "angle": "Left-leaning coverage leads with the planned social cuts and rising costs for households, pairing the speech with Merz's record-low approval. Commentary argues his call for unity clashes with policies it says deepen divisions, and faults him for not naming the AfD.",
+        "outlets": [
+          {
+            "name": "taz",
+            "lean": "Left",
+            "url": "https://taz.de/Neujahrsansprache-des-Bundeskanzlers/!6242310/",
+            "note": "News report headlined on decisive social cuts, with context on low popularity."
+          },
+          {
+            "name": "taz",
+            "lean": "Left",
+            "url": "https://taz.de/Merz-Rede-zum-neuen-Jahr/!6242323/",
+            "note": "Opinion: casts Merz as a chancellor who divides rather than builds bridges."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage focuses on his admission that Germany is not where it should be and on his veiled message to Saxony-Anhalt, treating the self-criticism as superficial. It notes the reform promises come without concrete next steps.",
+        "outlets": [
+          {
+            "name": "Apollo News",
+            "lean": "Right",
+            "url": "https://apollo-news.net/nicht-da-wo-wir-sein-wollen-merz-schwoert-deutschland-auf-reformkurs-ein-und-spricht-zu-neujahr/",
+            "note": "Leads with 'not where we want to be' and calls the self-criticism superficial."
+          }
+        ]
+      },
+      "differ": "The left attacks the reforms as welfare cuts that split society; the right doubts Merz will deliver real reform and reads his Saxony-Anhalt remarks as a swipe at voters' choice.",
+      "sources": [
+        {
+          "name": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html"
+        },
+        {
+          "name": "German Federal Government",
+          "url": "https://www.bundesregierung.de/breg-en/media-center/newyearsaddress-chancellor-2027-2467802"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [],
+    "right": []
+  }
+}
