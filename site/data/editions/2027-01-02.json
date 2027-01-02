@@ -1,0 +1,215 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T05:38:16Z",
+  "mode": "written",
+  "topline": "The US and Israel resume large-scale strikes on Iran; the EU's ban on Russian LNG takes full effect; Greece becomes the first EU state to enforce an under-15 social media ban; and Lithuania takes over the EU Council presidency with Ukraine and the budget at the top of its list.",
+  "stories": [
+    {
+      "topic": "Defence · Iran",
+      "title": "US and Israel launch a new wave of strikes on Iran over New Year, raising fresh risks for Europe",
+      "summary": "After unexplained explosions in Iran on New Year's night, President Trump confirmed that the United States and Israel had launched joint strikes, which the Israeli military called 'Operation True Alliance' and said were aimed at degrading Iran's nuclear programme. Explosions were reported in Tehran, Mashhad and Isfahan, and US reporting said leadership figures and suspected chemical-weapons sites were among the targets. Trump warned Tehran that any attack on regional energy infrastructure would be met with the destruction of Iran's own. Iran said it fired missiles at Israel in response, with explosions reported over Tel Aviv and Jerusalem. By early Saturday no formal joint reaction from EU institutions had been published; the UK government held crisis talks.",
+      "why": "A renewed Gulf war threatens Europe's energy prices and shipping just as the EU cuts off Russian LNG, and it reopens the split among European capitals that marked last year's Iran conflict.",
+      "left": {
+        "angle": "Left-leaning outlets lead with the scale of the attacks and the escalation they trigger, giving prominence to Iran's retaliation and to the targeting of Iran's top leadership. Their coverage centres on the human and regional consequences more than on the stated rationale.",
+        "outlets": [
+          {
+            "name": "CNN",
+            "lean": "Lean left",
+            "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+            "note": "Live coverage headlined on attacks aimed at Iran's top leaders and suspected chemical-weapons sites."
+          },
+          {
+            "name": "Al Jazeera",
+            "lean": "Lean left",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes",
+            "note": "Foregrounds Iran's missile retaliation and its reach into Israeli cities."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning outlets frame the operation around allied resolve and Trump's warnings to Tehran, stressing the military firepower used and his signal that the campaign will be long. British right-leaning coverage ties it to the pressure on the UK government to respond.",
+        "outlets": [
+          {
+            "name": "GB News",
+            "lean": "Right",
+            "url": "https://www.gbnews.com/news/world/iran-donald-trump-strikes-andy-burnham-talks",
+            "note": "Pairs the launch of 'Operation True Alliance' with Britain's crisis talks."
+          },
+          {
+            "name": "GB News",
+            "lean": "Right",
+            "url": "https://www.gbnews.com/news/iran-war-donald-trump-israel-us-andy-burnham-tehran",
+            "note": "Live blog leading on Trump saying the strikes will go on a long time and the heavy bombs used on the IRGC."
+          },
+          {
+            "name": "Townhall",
+            "lean": "Right",
+            "url": "https://townhall.com/news/cameron-arcand/2027/01/01/united-states-israel-are-back-to-striking-iran-n2689028",
+            "note": "US conservative site presents the strikes as a return to pressure on Tehran."
+          }
+        ]
+      },
+      "differ": "Left-leaning coverage emphasises escalation and retaliation; right-leaning coverage emphasises the strikes' purpose, Trump's deterrent warnings and whether allies like Britain will stand alongside Washington.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"
+        },
+        {
+          "name": "Euronews (earlier)",
+          "url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+        }
+      ]
+    },
+    {
+      "topic": "Energy · Russian LNG",
+      "title": "EU ban on Russian liquefied natural gas takes full effect",
+      "summary": "From 1 January the EU no longer allows imports of Russian LNG, ending the long-term contracts that had been allowed to run after short-term deals were banned in April 2026. Russian LNG has made up roughly 13–14% of EU LNG imports, and deliveries in 2026 were worth around €10bn, a record driven largely by Arctic cargoes from the Yamal project. Pipeline gas under long-term contracts, mainly to landlocked Hungary and Slovakia, follows a separate timetable and must end by 30 September 2027, with a possible extension to November. A temporary exemption for some transhipments to third countries runs until July 2027, and analysts such as Bruegel do not expect a supply crunch despite low storage levels.",
+      "why": "It is the biggest step yet in the EU's plan to end Russian gas imports by the end of 2027, and it tests whether the bloc can hold the line on sanctions while storage is low and a new Gulf crisis threatens prices.",
+      "left": {
+        "angle": "Left-leaning coverage welcomes the ban as a blow to Russia's LNG business but focuses on whether it will hold, warning that Brussels could use emergency clauses or exemptions because storage is low. It leans heavily on campaign groups and criticism of Slovakia and Hungary for continuing pipeline imports.",
+        "outlets": [
+          {
+            "name": "taz",
+            "lean": "Left",
+            "url": "https://taz.de/Sanktionen-gegen-Russland/!6241740/",
+            "note": "Asks how robust the 'gas embargo' is and quotes NGOs fearing last-minute loopholes."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning outlets have long stressed how much the EU kept paying Moscow before the deadline, casting earlier pledges as hypocritical, and on the day itself stress the practical constraint on supply for member states. Their fresh coverage is thin and mostly factual.",
+        "outlets": [
+          {
+            "name": "Le JDD",
+            "lean": "Right",
+            "url": "https://www.lejdd.fr/International/les-pays-de-lunion-europeenne-ne-peuvent-plus-sapprovisionner-en-gaz-naturel-liquefie-russe-192624",
+            "note": "Frames the change as EU countries no longer being able to buy Russian LNG."
+          },
+          {
+            "name": "Brussels Signal (earlier, Oct 2026)",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/10/eu-buys-record-volumes-of-russian-arctic-lng-in-final-year-before-import-ban/",
+            "note": "Earlier coverage: record Arctic LNG purchases in the last year before the ban."
+          },
+          {
+            "name": "The Telegraph (earlier, Jul 2026, via Yahoo)",
+            "lean": "Centre-right",
+            "url": "https://uk.news.yahoo.com/europe-hypocrisy-over-russian-energy-155719565.html",
+            "note": "Earlier opinion column calling Europe's Russian energy purchases hypocritical."
+          }
+        ]
+      },
+      "differ": "The left worries the ban will be watered down and wants it enforced strictly; the right has dwelt on the EU's record purchases before the deadline and on what the cut-off means for supply.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2027/01/01/eus-russian-lng-ban-marks-historic-break-with-moscow-but-energy-bills-will-remain-high"
+        },
+        {
+          "name": "European Pravda via Yahoo",
+          "url": "https://www.yahoo.com/news/world/articles/full-ban-russian-liquefied-natural-120000199.html"
+        }
+      ]
+    },
+    {
+      "topic": "Digital · Child online safety",
+      "title": "Greece starts enforcing a social media ban for under-15s, a first in the EU",
+      "summary": "Greece's ban on social media accounts for children under 15 took effect on 1 January, covering both new and existing accounts with no parental-consent exception. Access is set by birth year, so children born in 2012 become eligible this year. Meta and TikTok have committed to begin deactivating under-age accounts in January and finish by the end of February, reporting every two weeks; messaging apps are excluded. Enforcement runs through the EU's Digital Services Act, with fines of up to 6% of global turnover falling on platforms rather than families. Parliament passed the law in October with only the governing New Democracy party voting in favour.",
+      "why": "Greece is a test case while Brussels negotiates an EU-wide Kids Act and has frozen other national bans for a year to avoid fragmenting the single market.",
+      "left": {
+        "angle": "Left-leaning coverage reports the ban as a straightforward government initiative built on a state age-check app, but has also given space to opposition parties who call a blanket ban heavy-handed. It raises the argument that protecting children should not mean shutting them out.",
+        "outlets": [
+          {
+            "name": "taz (earlier, Oct 2026)",
+            "lean": "Left",
+            "url": "https://taz.de/Abstimmung-im-Parlament/!6224079/",
+            "note": "Earlier coverage of the vote, highlighting the opposition split and Syriza's criticism."
+          },
+          {
+            "name": "elDiario.es (earlier, Apr 2026)",
+            "lean": "Left",
+            "url": "https://www.eldiario.es/internacional/grecia-prohibira-acceso-redes-sociales-menores-15-anos-partir-2027_1_13126830.html",
+            "note": "Earlier wire report on the announcement and the Kids Wallet app."
+          }
+        ]
+      },
+      "right": {
+        "angle": "Right-leaning coverage frames the Greek ban through the lens of national sovereignty versus Brussels, noting that Greece got in just before the Commission froze national rules. It also stresses that only the governing party backed the law.",
+        "outlets": [
+          {
+            "name": "Brussels Signal (earlier, Oct 2026)",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/10/greece-bans-social-media-for-under-15s-ahead-of-eu-rules/",
+            "note": "Earlier coverage: Greece moves 'ahead of EU rules' with a one-party vote."
+          },
+          {
+            "name": "Brussels Signal (earlier, Oct 2026)",
+            "lean": "Right",
+            "url": "https://brusselssignal.eu/2026/10/brussels-freezes-national-social-media-bans-for-children/",
+            "note": "Earlier coverage: the Commission puts other national bans on hold."
+          }
+        ]
+      },
+      "differ": "The left's debate is about whether a blanket ban excludes children; the right's is about whether Brussels should be allowed to override national governments on it.",
+      "sources": [
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit"
+        },
+        {
+          "name": "dpa via Yahoo",
+          "url": "https://www.yahoo.com/news/politics/articles/ways-scale-back-social-media-101818697.html"
+        }
+      ]
+    },
+    {
+      "topic": "EU institutions · Council presidency",
+      "title": "Lithuania takes over the EU Council presidency with Ukraine, defence and the budget in focus",
+      "summary": "Lithuania took the rotating presidency of the Council of the EU from Ireland on 1 January and will hold it until 30 June, when Greece takes over. Its priorities are security and defence, enlargement (Ukraine, Moldova, Albania and Montenegro), competitiveness and talks on the 2028–2034 long-term budget. President Nausėda has called getting the budget agreed a major challenge, and budget talks were pushed to late January after the planned December summit was cancelled. Vilnius wants to speed up Ukraine's accession talks, though Ukrainian reporting in December said about half of member states did not yet back opening its remaining negotiating clusters.",
+      "why": "The presidency sets the Council's agenda for six months in which the EU must negotiate its next seven-year budget and decide how fast Ukraine's accession can move.",
+      "left": {
+        "angle": "No distinct left-leaning take on the handover was found in the last 36 hours; coverage so far comes mainly from Lithuanian public media, Ukrainian outlets and wire summaries.",
+        "outlets": []
+      },
+      "right": {
+        "angle": "No fresh right-leaning take on the handover was found. Earlier right-leaning coverage of plans to fast-track Ukraine's accession treated them as hinging on sidelining Hungary's objections.",
+        "outlets": [
+          {
+            "name": "Hungarian Conservative (earlier)",
+            "lean": "Right",
+            "url": "https://www.hungarianconservative.com/articles/current/ukraine-eu-accession-five-step-manual-politico-brussels-viktor-orban-hungary-election-2026/",
+            "note": "Earlier piece casting a fast-track accession plan as banking on Orbán's defeat."
+          }
+        ]
+      },
+      "differ": "Partisan framing is limited so far; the live argument is between Vilnius's push to accelerate Ukraine's path and sceptics who question the pace.",
+      "sources": [
+        {
+          "name": "LRT",
+          "url": "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda"
+        },
+        {
+          "name": "European Pravda via Yahoo",
+          "url": "https://www.yahoo.com/news/politics/articles/lithuania-sets-priorities-eu-council-171100933.html"
+        },
+        {
+          "name": "Kyiv Independent",
+          "url": "https://kyivindependent.com/lithuania-to-accelerate-ukraines-eu-accession-during-its-2027-presidency-but-kyiv-must-still-pass-reforms/"
+        }
+      ]
+    }
+  ],
+  "oneSided": {
+    "left": [],
+    "right": []
+  }
+}
